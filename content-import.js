@@ -2299,12 +2299,12 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
         },
         {
           "type": "table",
-          "headers": ["Potongan Ayat", "Arti"],
+          "headers": ["No", "Potongan Ayat", "Arti"],
           "rows": [
-            ["(1) ِﺲْﻧِْ اﻻَو ﻦﱢِﺠْاﻟ َﺮَﺸْﻌَﻤٰﯾ", "(a) kecuali dengan kekuatan (ilmu pengetahuan)"],
-            ["(2) اْوُﺬُﻔْﻨَﺗ ْنَا ْﻢُﺘْﻌَﻄَﺘْاﺳ ِنِا", "(b) Wahai golongan jin dan manusia"],
-            ["(3) ِضْرَْ اﻻَو ِتٰﻮٰاﻟﺴﱠﻤ ِﺎرَﻄْﻗَا ْﻦِﻣ", "(c) dari penjuru langit dan bumi"],
-            ["(4) ٍﻦٰﻄْﻠُﺴِﺑ ﻻﱠِا", "(d) jika kamu sanggup menembus (melintasi)"]
+            ["(1)", "ِﺲْﻧِْ اﻻَو ﻦﱢِﺠْاﻟ َﺮَﺸْﻌَﻤٰﯾ", "(a) kecuali dengan kekuatan (ilmu pengetahuan)"],
+            ["(2)", "اْوُﺬُﻔْﻨَﺗ ْنَا ْﻢُﺘْﻌَﻄَﺘْاﺳ ِنِا", "(b) Wahai golongan jin dan manusia"],
+            ["(3)", "ِضْرَْ اﻻَو ِتٰﻮٰاﻟﺴﱠﻤ ِﺎرَﻄْﻗَا ْﻦِﻣ", "(c) dari penjuru langit dan bumi"],
+            ["(4)", "ٍﻦٰﻄْﻠُﺴِﺑ ﻻﱠِا", "(d) jika kamu sanggup menembus (melintasi)"]
           ]
         }
       ],

@@ -30,6 +30,11 @@
     return `<a class="md-link" href="${escapeHtml(href)}" rel="noopener noreferrer" target="_blank">${label}</a>`;
   }
 
+  function wrapArabic(text) {
+    const arabicRegex = /([\u0600-\u06FF\uFB50-\uFDFF\uFE70-\uFEFF]+(?:\s+[\u0600-\u06FF\uFB50-\uFDFF\uFE70-\uFEFF]+)*)/g;
+    return String(text || "").replace(arabicRegex, '<span class="ar" dir="rtl" lang="ar">$1</span>');
+  }
+
   function inlineHtml(value) {
     const parts = clean(value).split(/(`[^`\n]+`)/g);
     return parts.map((part) => {
@@ -51,6 +56,7 @@
         return `\u0000${stored.length - 1}\u0000`;
       });
       html = html.replace(/\u0000(\d+)\u0000/g, (_match, index) => stored[Number(index)] || "");
+      html = wrapArabic(html);
       return html.replace(/\n/g, "<br>");
     }).join("");
   }

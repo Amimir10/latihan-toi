@@ -1,5 +1,13 @@
 @layer utilities;
 
+.ar {
+  direction: rtl;
+  unicode-bidi: isolate;
+  font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+  font-size: 1.35rem;
+  line-height: 2;
+}
+
 .font-bacaan,
 .stimulus-text {
   font-family: var(--serif);

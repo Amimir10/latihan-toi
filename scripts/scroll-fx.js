@@ -127,14 +127,26 @@
   let progressEl = null;
   let backEl = null;
   let ticking = false;
+  let stickyTopbar = null;
+  let stickyBars = [];
+  let lastY = 0;
+  let scrollDirection = "up";
+  let stickyHidden = false;
+  let stickyTopbarHeight = 0;
+  let stickyBarHeight = 0;
+  let stickyViewportWidth = -1;
+  let stickyOffsetValue = -1;
+  let mobileQuery = null;
+  let wideQuery = null;
+  let parallaxEnabled = false;
 
   function buildScrollUI() {
-    const topbar = document.querySelector(".topbar");
-    if (topbar && !topbar.querySelector("[data-fx-progress]")) {
+    stickyTopbar = document.querySelector(".topbar");
+    if (stickyTopbar && !stickyTopbar.querySelector("[data-fx-progress]")) {
       progressEl = el("div", "scroll-progress");
       progressEl.setAttribute("data-fx-progress", "");
       progressEl.setAttribute("aria-hidden", "true");
-      topbar.appendChild(progressEl);
+      stickyTopbar.appendChild(progressEl);
     }
     if (!document.querySelector("[data-fx-back-to-top]")) {
       backEl = el("button", "back-to-top", "\u2191");
@@ -148,21 +160,80 @@
     }
   }
 
+  function measureSticky() {
+    stickyBars = Array.from(document.querySelectorAll(".exam-topbar.glass, .subjects-toolbar"));
+    stickyTopbarHeight = Math.ceil(stickyTopbar?.getBoundingClientRect?.().height || 0);
+    if (stickyTopbarHeight) document.documentElement.style.setProperty("--topbar-h", `${stickyTopbarHeight}px`);
+    stickyViewportWidth = window.innerWidth;
+  }
+
+  function updateStickyOffset() {
+    const header = stickyHidden ? 0 : (stickyTopbarHeight || readToken("--topbar-h", 64));
+    const offset = Math.round(header + stickyBarHeight);
+    if (offset === stickyOffsetValue) return;
+    stickyOffsetValue = offset;
+    document.documentElement.style.setProperty("--sticky-offset", `${offset}px`);
+  }
+
+  function applySticky(hidden) {
+    if (!stickyTopbar || stickyHidden === hidden) return;
+    stickyHidden = hidden;
+    document.documentElement.toggleAttribute("data-sticky-hidden", hidden);
+    stickyTopbar.inert = hidden;
+  }
+
+  function showSticky() {
+    lastY = window.scrollY || document.documentElement.scrollTop || 0;
+    scrollDirection = "up";
+    applySticky(false);
+  }
+
+  function applyParallax() {
+    if (!wideQuery || !wideQuery.matches) return;
+    document.querySelectorAll("[data-fx-parallax]").forEach((node) => {
+      const depth = Number(node.dataset.fxParallax) || 0.2;
+      const rect = node.getBoundingClientRect();
+      const offset = Math.max(-40, Math.min(40, (rect.top - window.innerHeight / 2) * depth * -1));
+      node.style.transform = `translate3d(0, ${offset.toFixed(1)}px, 0)`;
+    });
+  }
+
   function onScroll() {
     ticking = false;
     const y = window.scrollY || document.documentElement.scrollTop || 0;
     const max = document.documentElement.scrollHeight - document.documentElement.clientHeight;
     const ratio = max > 0 ? Math.min(1, Math.max(0, y / max)) : 0;
 
+    if (window.innerWidth !== stickyViewportWidth) measureSticky();
+    stickyBarHeight = stickyBars.reduce((tallest, node) => {
+      if (!node.getClientRects().length) return tallest;
+      return Math.max(tallest, Math.ceil(node.getBoundingClientRect().height || 0));
+    }, 0);
+
+    const atTop = y < 80;
+    const atBottom = max - y <= 24;
+    const focusedInHeader = !!(document.activeElement && document.activeElement.closest && document.activeElement.closest(".topbar"));
+    const overlayOpen = !!document.querySelector('[aria-expanded="true"], [role="dialog"]:not(.hidden), .modal-backdrop:not(.hidden)');
+    const canHide = !reducedMotion() && !!mobileQuery && mobileQuery.matches && !!stickyTopbar
+      && !atTop && !atBottom && scrollDirection === "down" && !focusedInHeader && !overlayOpen;
+    applySticky(canHide);
+    updateStickyOffset();
+
     if (progressEl) progressEl.style.transform = `scaleX(${ratio.toFixed(4)})`;
-    const topbar = document.querySelector(".topbar");
-    if (topbar) topbar.classList.toggle("is-scrolled", y > 8);
+    if (stickyTopbar) stickyTopbar.classList.toggle("is-scrolled", y > 8);
     if (backEl) backEl.classList.toggle("is-visible", y > 600);
+    if (parallaxEnabled) applyParallax();
   }
 
   function attachScroll() {
     if (typeof window.addEventListener !== "function") return;
     window.addEventListener("scroll", () => {
+      const y = window.scrollY || document.documentElement.scrollTop || 0;
+      const delta = y - lastY;
+      if (Math.abs(delta) >= 8) {
+        scrollDirection = delta > 0 ? "down" : "up";
+        lastY = y;
+      }
       if (ticking) return;
       ticking = true;
       window.requestAnimationFrame(onScroll);
@@ -196,6 +267,7 @@
   /* ---------- focus safety ---------- */
   function ensureFocusVisible() {
     document.addEventListener("focusin", (event) => {
+      showSticky();
       const target = event.target;
       if (!target || !target.closest) return;
       const node = target.closest("[data-reveal]");
@@ -248,33 +320,19 @@
     const canTransform = canObserve && !reducedMotion();
     if (canObserve) document.documentElement.classList.add("fx-ready");
 
+    if (typeof window.matchMedia === "function") {
+      mobileQuery = window.matchMedia("(max-width: 768px)");
+      wideQuery = window.matchMedia("(min-width: 1024px)");
+    }
+    parallaxEnabled = canTransform && !!wideQuery;
+
     buildScrollUI();
+    measureSticky();
+    lastY = window.scrollY || document.documentElement.scrollTop || 0;
     attachScroll();
     ensureFocusVisible();
     attachMutation();
     refresh();
-
-    // Parallax dekoratif hero (desktop >= 1024px, nonaktif saat gerak dikurangi)
-    if (canTransform && typeof window.matchMedia === "function") {
-      const wide = window.matchMedia("(min-width: 1024px)");
-      const apply = () => {
-        const glows = document.querySelectorAll("[data-fx-parallax]");
-        glows.forEach((node) => {
-          const depth = Number(node.dataset.fxParallax) || 0.2;
-          const rect = node.getBoundingClientRect();
-          const offset = Math.max(-40, Math.min(40, (rect.top - window.innerHeight / 2) * depth * -1));
-          node.style.transform = `translate3d(0, ${offset.toFixed(1)}px, 0)`;
-        });
-      };
-      if (typeof window.requestAnimationFrame === "function") {
-        window.addEventListener("scroll", () => {
-          if (!wide.matches) return;
-          if (ticking) return;
-          ticking = true;
-          window.requestAnimationFrame(() => { apply(); ticking = false; });
-        }, { passive: true });
-      }
-    }
   }
 
   window.ASAS_FX = { init, refresh, countUp, revealElement };

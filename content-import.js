@@ -1072,7 +1072,7 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
     "materiRingkas": [
       {
         "judul": "Berpikir Kritis & Mencintai Iptek",
-        "isi": "A. Berpikir Kritis & Mencintai Iptek (Soal No. 1 – 13) Q.S. Ali 'Imran/3: 190–191 (Berpikir Kritis & Tanda Ulil Albab): Ayat 190 menegaskan bahwa dalam penciptaan langit dan bumi serta pergantian malam dan siang terdapat tanda-tanda kebesaran Allah bagi Ulil Albab (orang-orang yang berakal sehat dan jernih). Ayat 191 menjelaskan ciri utama Ulil Albab, yaitu senantiasa berzikir mengingat Allah dalam keadaan berdiri, duduk, maupun berbaring, serta memikirkan (tafakkur) penciptaan langit dan bumi seraya menyimpulkan bahwa tidak ada satu pun ciptaan Allah yang sia-sia. Hukum Tajwid Penting pada Q.S. Ali 'Imran/3: 190–191 (Soal 3): Alif Lam Syamsiyah (Idgham Syamsiyah): Pada lafaz ِتٰﻮٰاﻟﺴﱠﻤ ِﻖْﻠَﺧ ﻲِﻓ( huruf lam tidak dibaca, langsung masuk ke huruf sin bertasydid). Alif Lam Qamariyah (Izhar Qamariyah): Pada lafaz ِضْرَْ اﻻَو dan ِﺎبَﺒْﻟَْ اﻻ( huruf lam sukun dibaca jelas). Ghunnah Musyaddadah: Pada lafaz نﱠِا( huruf nun bertasydid dibaca dengung 2 harakat). Mad Thabi'i / Mad Asli: Pada lafaz ِفَﻼِﺘْاﺧَو ,ِﺎرَاﻟﻨﱠﮭَو ِﻞْاﻟﱠﯿ. Qalqalah Sughra: Pada lafaz ِﻖْﻠَﺧ( huruf qaf kasrah berada di tengah bacaan; jika diwakafkan menjadi Qalqalah Kubra) dan َﻚَﻨٰﺤْﺒُﺳ( huruf ba sukun di tengah kata). Q.S. ar-Rahman/55: 33 & Hadis tentang Iptek (Soal 2, 4–6, 8, 10): Q.S. ar-Rahman/55: 33 menyeru golongan jin dan manusia (ِﺲْﻧِْ اﻻَو ﻦﱢِﺠْاﻟ َﺮَﺸْﻌَﻤٰﯾ )bahwa apabila mereka sanggup menembus penjuru langit dan bumi, silakan menembusnya, namun mereka tidak akan mampu menembusnya kecuali dengan kekuatan/kekuasaan ( ٍﻦٰﻄْﻠُﺴِﺑ ﻻﱠِا ,)yang ditafsirkan para ulama sebagai kekuatan ilmu pengetahuan dan teknologi yang diridai Allah. Hadis Nabi saw. juga menegaskan kewajiban menuntut ilmu: \"Thalabul 'ilmi faridhatun 'ala kulli muslim\" (Menuntut ilmu itu wajib atas setiap muslim) serta hadis riwayat Muslim bahwa barang siapa menempuh jalan untuk mencari ilmu, Allah akan memudahkan baginya jalan menuju surga. Etika & Dampak Negatif Berpikir Kritis yang Keliru (Soal 7, 9, 13): Berpikir kritis dalam Islam harus dibingkai iman dan adab. Apabila berpikir kritis tidak dilandasi akhlak dan petunjuk wahyu, dampak negatifnya antara lain munculnya sikap sombong merasa paling pintar, mudah meremehkan pendapat orang lain, perdebatan tanpa solusi, hingga keraguan terhadap kebenaran agama."
+        "isi": "A. Berpikir Kritis & Mencintai Iptek (Soal No. 1 – 13) Q.S. Ali 'Imran/3: 190–191 (Berpikir Kritis & Tanda Ulil Albab): Ayat 190 menegaskan bahwa dalam penciptaan langit dan bumi serta pergantian malam dan siang terdapat tanda-tanda kebesaran Allah bagi Ulil Albab (orang-orang yang berakal sehat dan jernih). Ayat 191 menjelaskan ciri utama Ulil Albab, yaitu senantiasa berzikir mengingat Allah dalam keadaan berdiri, duduk, maupun berbaring, serta memikirkan (tafakkur) penciptaan langit dan bumi seraya menyimpulkan bahwa tidak ada satu pun ciptaan Allah yang sia-sia. Hukum Tajwid Penting pada Q.S. Ali 'Imran/3: 190–191 (Soal 3): Alif Lam Syamsiyah (Idgham Syamsiyah): Pada lafaz ِتٰﻮٰاﻟﺴﱠﻤ ِﻖْﻠَﺧ ﻲِﻓ( huruf lam tidak dibaca, langsung masuk ke huruf sin bertasydid). Alif Lam Qamariyah (Izhar Qamariyah): Pada lafaz ِضْرَْ اﻻَو dan ِﺎبَﺒْﻟَْ اﻻ( huruf lam sukun dibaca jelas). Ghunnah Musyaddadah: Pada lafaz نﱠِا( huruf nun bertasydid dibaca dengung 2 harakat). Mad Thabi'i / Mad Asli: Pada lafaz ِفَﻼِﺘْاﺧَو ,ِﺎرَاﻟﻨﱠﮭَو ِﻞْاﻟﱠﯿ. Qalqalah Sughra: Pada lafaz ِﻖْﻠَﺧ( huruf qaf kasrah berada di tengah bacaan; jika diwakafkan menjadi Qalqalah Kubra) dan َﻚَﻨٰﺤْﺒُﺳ( huruf ba sukun di tengah kata). Q.S. ar-Rahman/55: 33 & Hadis tentang Iptek (Soal 2, 4–6, 8, 10): Q.S. ar-Rahman/55: 33 menyeru golongan jin dan manusia (یٰمَعْشَرَ لاْجِ ِّن وَلاا ِْنْسِ )bahwa apabila mereka sanggup menembus penjuru langit dan bumi, silakan menembusnya, namun mereka tidak akan mampu menembusnya kecuali dengan kekuatan/kekuasaan ( اِ َّلا بِسُلْطٰنٍ ,)yang ditafsirkan para ulama sebagai kekuatan ilmu pengetahuan dan teknologi yang diridai Allah. Hadis Nabi saw. juga menegaskan kewajiban menuntut ilmu: \"Thalabul 'ilmi faridhatun 'ala kulli muslim\" (Menuntut ilmu itu wajib atas setiap muslim) serta hadis riwayat Muslim bahwa barang siapa menempuh jalan untuk mencari ilmu, Allah akan memudahkan baginya jalan menuju surga. Etika & Dampak Negatif Berpikir Kritis yang Keliru (Soal 7, 9, 13): Berpikir kritis dalam Islam harus dibingkai iman dan adab. Apabila berpikir kritis tidak dilandasi akhlak dan petunjuk wahyu, dampak negatifnya antara lain munculnya sikap sombong merasa paling pintar, mudah meremehkan pendapat orang lain, perdebatan tanpa solusi, hingga keraguan terhadap kebenaran agama."
       },
       {
         "judul": "Cabang-Cabang Iman / Syu'abul Iman",
@@ -2273,13 +2273,13 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
       "topik": "Berpikir Kritis & Mencintai Iptek",
       "subtopik": "",
       "level": "Pilihan Ganda",
-      "question": "Perhatikan kutipan Q.S. Ali 'Imran/3: 190 berikut! .......... ٍﺖٰﯾَٰ ﻻ ِﺎرَاﻟﻨﱠﮭَو ِﻞْاﻟﱠﯿ ِفَﻼِﺘْاﺧَو ِضْرَْ اﻻَو ِتٰﻮٰاﻟﺴﱠﻤ ِﻖْﻠَﺧ ْﻲِﻓ نﱠِا Lafaz yang paling tepat untuk melengkapi akhir ayat tersebut adalah ....",
+      "question": "Perhatikan kutipan Q.S. Ali 'Imran/3: 190 berikut! .......... إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالأَرْضِ وَاخْتِلافِ اللَّيْلِ وَالنَّهَارِ لآيَاتٍ Lafaz yang paling tepat untuk melengkapi akhir ayat tersebut adalah ....",
       "options": {
-        "A": "َنْﻮُﻠِﻘْﯾﱠﻌ ٍمْﻮَﻟﱢﻘ",
-        "B": "ِﺎبَﺒْﻟَْ اﻻ ﻰِوﻟُﻻﱢ",
-        "C": "َنْوُﻜﱠﺮَﻔَﯾﱠﺘ ٍمْﻮَﻟﱢﻘ",
-        "D": "َﻦْﯿِﺘﱠﻘُﻤْﻟﱢﻠ",
-        "E": "َنْﻮُﻨِﻣْﯾﱡﺆ ٍمْﻮَﻟﱢﻘ"
+        "A": "لِقَوْمٍ يَعْقِلُونَ",
+        "B": "لِأُولِي الأَلْبَابِ",
+        "C": "لِقَوْمٍ يَتَفَكَّرُونَ",
+        "D": "لِلْمُتَّقِينَ",
+        "E": "لِقَوْمٍ يُؤْمِنُونَ"
       },
       "answer": "B",
       "explanation": "Kunci jawaban resmi: B.",
@@ -2301,14 +2301,13 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
           "type": "table",
           "headers": ["No", "Potongan Ayat", "Arti"],
           "rows": [
-            ["(1)", "ِﺲْﻧِْ اﻻَو ﻦﱢِﺠْاﻟ َﺮَﺸْﻌَﻤٰﯾ", "(a) kecuali dengan kekuatan (ilmu pengetahuan)"],
-            ["(2)", "اْوُﺬُﻔْﻨَﺗ ْنَا ْﻢُﺘْﻌَﻄَﺘْاﺳ ِنِا", "(b) Wahai golongan jin dan manusia"],
-            ["(3)", "ِضْرَْ اﻻَو ِتٰﻮٰاﻟﺴﱠﻤ ِﺎرَﻄْﻗَا ْﻦِﻣ", "(c) dari penjuru langit dan bumi"],
-            ["(4)", "ٍﻦٰﻄْﻠُﺴِﺑ ﻻﱠِا", "(d) jika kamu sanggup menembus (melintasi)"]
+            ["(1)", "يَا مَعْشَرَ الْجِنِّ وَالإِنْسِ", "(b) Wahai golongan jin dan manusia"],
+            ["(2)", "إِنِ اسْتَطَعْتُمْ أَنْ تَنْفُذُوا", "(d) jika kamu sanggup menembus (melintasi)"],
+            ["(3)", "مِنْ أَقْطَارِ السَّمَاوَاتِ وَالأَرْضِ", "(c) dari penjuru langit dan bumi"],
+            ["(4)", "إِلا بِسُلْطَانٍ", "(a) kecuali dengan kekuatan (ilmu pengetahuan)"]
           ]
         }
-      ],
-      "question": "Pasangan potongan ayat dan arti yang paling tepat ditunjukkan oleh nomor ....",
+      ],"question": "Pasangan potongan ayat dan arti yang paling tepat ditunjukkan oleh nomor ....",
       "options": {
         "A": "(1)-(a), (2)-(b), (3)-(c), (4)-(d)",
         "B": "(1)-(b), (2)-(d), (3)-(c), (4)-(a)",
@@ -2327,7 +2326,7 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
       "topik": "Berpikir Kritis & Mencintai Iptek",
       "subtopik": "",
       "level": "Pilihan Ganda",
-      "question": "Perhatikan potongan Q.S. Ali 'Imran/3: 190 berikut! ِﺎبَﺒْﻟَْ اﻻ ﻰِوﻟُﻻﱢ ٍﺖٰﯾَٰ ﻻ ِﺎرَاﻟﻨﱠﮭَو ِﻞْاﻟﱠﯿ ِفَﻼِﺘْاﺧَو ِضْرَْ اﻻَو ِتٰﻮٰاﻟﺴﱠﻤ ِﻖْﻠَﺧ ْﻲِﻓ نﱠِا Hukum bacaan tajwid pada lafaz yang bergaris bawah secara berurutan dari kanan ke kiri adalah ....",
+      "question": "Perhatikan potongan Q.S. Ali 'Imran/3: 190 berikut! إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالأَرْضِ وَاخْتِلافِ اللَّيْلِ وَالنَّهَارِ لآيَاتٍ لِأُولِي الأَلْبَابِ Hukum bacaan tajwid pada lafaz yang bergaris bawah secara berurutan dari kanan ke kiri adalah ....",
       "options": {
         "A": "Ghunnah musyaddadah, Alif Lam Syamsiyah, Alif Lam Qamariyah",
         "B": "Idgham Bighunnah, Alif Lam Qamariyah, Alif Lam Syamsiyah",
@@ -2346,13 +2345,13 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
       "topik": "Berpikir Kritis & Mencintai Iptek",
       "subtopik": "",
       "level": "Pilihan Ganda",
-      "question": "Perhatikan kutipan hadis riwayat Muslim tentang keutamaan menuntut ilmu berikut! .......... ﺎًﻘْﯾِﺮَط ِﮫِﺑ ُﮫَﻟ ُٰ ّﷲ َﮭﱠﻞَﺳ ﺎًﻤْﻠِﻋ ِﮫْﯿِﻓ ُﺲِﻤَﺘْﻠَﯾ ﺎًﻘْﯾِﺮَط َﻚَﻠَﺳ ْﻦَﻣ Lafaz yang tepat untuk melengkapi potongan hadis tersebut adalah ....",
+      "question": "Perhatikan kutipan hadis riwayat Muslim tentang keutamaan menuntut ilmu berikut! .......... مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللهُ لَهُ بِهِ طَرِيقًا Lafaz yang tepat untuk melengkapi potongan hadis tersebut adalah ....",
       "options": {
-        "A": "ِﺪِﺠْﺴَﻤْاﻟ ﻰَﻟِا",
-        "B": "ِﻨﱠﺔَﺠْاﻟ ﻰَﻟِا",
-        "C": "ِقْاﻟﺮﱢز ﻰَﻟِا",
-        "D": "ِﺮْﯿَﺨْاﻟ ﻰَﻟِا",
-        "E": "ﺎَﯿْاﻟﺪﱡﻧ ﻰَﻟِا"
+        "A": "إِلَى الْمَسْجِدِ",
+        "B": "إِلَى الْجَنَّةِ",
+        "C": "إِلَى الرِّزْقِ",
+        "D": "إِلَى الْخَيْرِ",
+        "E": "إِلَى الدُّنْيَا"
       },
       "answer": "B",
       "explanation": "Kunci jawaban resmi: B.",
@@ -2403,7 +2402,7 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
       "topik": "Berpikir Kritis & Mencintai Iptek",
       "subtopik": "",
       "level": "Pilihan Ganda",
-      "question": "Perhatikan pernyataan-pernyataan mengenai aktivitas berpikir manusia berikut! (1) Mengamati keteraturan rotasi bumi dan pergantian siang-malam untuk semakin meyakini keagungan Allah Swt. (2) Memikirkan dzat dan wujud fisik Allah Swt. secara bebas menggunakan logika manusia semata. (3) Menganalisis penyebab kerusakan lingkungan sekitar untuk merancang alat penyaring air sederhana. (4) Menggunakan kecerdasan logika untuk mencari celah aturan hukum demi keuntungan pribadi. Aktivitas berpikir yang sesuai dengan ajaran Islam ditunjukkan oleh nomor ....",
+      "question": "Perhatikan pernyataan-pernyataan mengenai aktivitas berpikir manusia berikut!\n\n(1) Mengamati keteraturan rotasi bumi dan pergantian siang-malam untuk semakin meyakini keagungan Allah Swt.\n(2) Memikirkan dzat dan wujud fisik Allah Swt. secara bebas menggunakan logika manusia semata.\n(3) Menganalisis penyebab kerusakan lingkungan sekitar untuk merancang alat penyaring air sederhana.\n(4) Menggunakan kecerdasan logika untuk mencari celah aturan hukum demi keuntungan pribadi.\n\nAktivitas berpikir yang sesuai dengan ajaran Islam ditunjukkan oleh nomor ....",
       "options": {
         "A": "(1) dan (2)",
         "B": "(1) dan (3)",
@@ -2460,7 +2459,7 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
       "topik": "Berpikir Kritis & Mencintai Iptek",
       "subtopik": "",
       "level": "Pilihan Ganda",
-      "question": "Perhatikan potongan Q.S. ar-Rahman/55: 33 berikut: ٍﻦٰﻄْﻠُﺴِﺑ ﻻﱠِا َنْوُﺬُﻔْﻨَﺗ َﻻ .Isi kandungan pokok yang terkandung pada potongan ayat tersebut adalah ....",
+      "question": "Perhatikan potongan Q.S. ar-Rahman/55: 33 berikut: لا تَنْفُذُونَ إِلا بِسُلْطَانٍ .Isi kandungan pokok yang terkandung pada potongan ayat tersebut adalah ....",
       "options": {
         "A": "larangan bagi manusia untuk mempelajari ilmu astronomi dan kelautan",
         "B": "penegasan bahwa manusia tidak akan sanggup menembus batas penjuru langit dan bumi kecuali dengan kekuatan ilmu pengetahuan dan kekuasaan dari Allah Swt.",
@@ -2479,7 +2478,7 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
       "topik": "Berpikir Kritis & Mencintai Iptek",
       "subtopik": "",
       "level": "Pilihan Ganda",
-      "question": "Perhatikan potongan Q.S. Ali 'Imran/3: 191 berikut! ِاﻟﻨﱠﺎر َابَﺬَﻋ ﺎَﻨِﻘَﻓ َﻚَﻨٰﺤْﺒُﺳ ًۚ ﻼِﺎطَﺑ اَﺬٰھ َﺖْﻘَﻠَﺧ ﺎَﻣ ﺎَﺑﱠﻨَر Isi kandungan utama dari penggalan doa Ulil Albab tersebut adalah ....",
+      "question": "Perhatikan potongan Q.S. Ali 'Imran/3: 191 berikut! رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلا سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ Isi kandungan utama dari penggalan doa Ulil Albab tersebut adalah ....",
       "options": {
         "A": "permohonan agar diberikan kekayaan harta melimpah di dunia",
         "B": "pengakuan bahwa tidak ada satu pun ciptaan Allah yang sia-sia, menyucikan Allah, serta memohon perlindungan dari siksa neraka",
@@ -2897,7 +2896,7 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
       "topik": "Menghindari Perkelahian Pelajar, Perjudian, Khamr, & Narkoba",
       "subtopik": "",
       "level": "Pilihan Ganda",
-      "question": "Perhatikan pernyataan aktivitas berikut! (1) Mengikuti lomba karya ilmiah remaja dengan membayar biaya pendaftaran untuk operasional panitia. (2) Bermain gim daring dengan menyetorkan sejumlah uang taruhan di mana pemenang mengambil seluruh uang peserta yang kalah. (3) Membeli kupon undian berhadiah dengan cara menebak skor pertandingan sepak bola berbayar. (4) Menabung secara rutin di koperasi sekolah untuk mendapatkan sisa hasil usaha di akhir tahun. Aktivitas yang mengandung unsur perjudian (maysir) ditunjukkan oleh nomor ....",
+      "question": "Perhatikan pernyataan aktivitas berikut!\n\n(1) Mengikuti lomba karya ilmiah remaja dengan membayar biaya pendaftaran untuk operasional panitia.\n(2) Bermain gim daring dengan menyetorkan sejumlah uang taruhan di mana pemenang mengambil seluruh uang peserta yang kalah.\n(3) Membeli kupon undian berhadiah dengan cara menebak skor pertandingan sepak bola berbayar.\n(4) Menabung secara rutin di koperasi sekolah untuk mendapatkan sisa hasil usaha di akhir tahun.\n\nAktivitas yang mengandung unsur perjudian (maysir) ditunjukkan oleh nomor ....",
       "options": {
         "A": "(1) dan (2)",
         "B": "(1) dan (3)",

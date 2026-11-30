@@ -1,0 +1,37 @@
+{
+  "phase": "fase2",
+  "files": [
+    {
+      "file": "style.css",
+      "sha256": "7026522e8787109ea144ddf01aa0ccb59197ac0a98f8bd77558f04f87ed21c04"
+    },
+    {
+      "file": "styles/main.css",
+      "sha256": "eec67bb3caced0edce49a2141f79f8ba7bda8f33dc0bc4c61897629b1c5f6a2b"
+    },
+    {
+      "file": "styles/tokens.css",
+      "sha256": "fb215d5a05391752e400da54d717656c31213d3e03b27d2aa40682522da65964"
+    },
+    {
+      "file": "styles/themes.css",
+      "sha256": "a5d5908730099e6d0a204dc04ec898b34af7cc728da19eac449fca3946d75064"
+    },
+    {
+      "file": "styles/base.css",
+      "sha256": "6e377ee00fbe88fc6c9a1ecdb3c831e87393e34e60d92f46d0c7c577da7ab244"
+    },
+    {
+      "file": "index.html",
+      "sha256": "4f0e464401d7d2c0f74357e8140b21e942c6745feb58dd259ea10ca30c69b62e"
+    },
+    {
+      "file": "app.js",
+      "sha256": "0ea6d6f1f47defa408abd971371e620222a5b95599594f042162639fb235b4ad"
+    },
+    {
+      "file": "aiTutor.js",
+      "sha256": "f65fca58df72902003d4c92128cf8e1d237f79189b821961d042503d8c31c7c9"
+    }
+  ]
+}

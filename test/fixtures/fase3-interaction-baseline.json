@@ -1,0 +1,1703 @@
+{
+  "phase": "fase2",
+  "viewports": [
+    375,
+    640,
+    768,
+    1280
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "scenarios": [
+    {
+      "name": "interaksi@375@light",
+      "width": 375,
+      "theme": "light",
+      "stubEndpoint": "/v1/ai/tutor",
+      "stubContract": "Fetch.fulfillRequest",
+      "tutorInput": "aiTutorInput",
+      "finishButton": "finishBtn",
+      "resultView": "resultView",
+      "steps": [
+        {
+          "name": "landing",
+          "state": {
+            "hash": "#/",
+            "page": "landing",
+            "landingHidden": false,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "mapel",
+          "state": {
+            "hash": "#/mapel",
+            "page": "subjects",
+            "landingHidden": true,
+            "subjectsHidden": false,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "intro",
+          "state": {
+            "hash": "#/mapel/bahasa-jawa",
+            "page": "intro",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": false,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "modes",
+          "state": {
+            "hash": "#/mapel/bahasa-jawa/mode",
+            "page": "modes",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": false,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "latihan",
+          "state": {
+            "hash": "#/ruang/bahasa-jawa/latihan",
+            "page": "room",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "tutor",
+          "state": {
+            "hash": "#/ruang/bahasa-jawa/latihan",
+            "page": "room",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 2,
+            "aiStubVisible": true,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "jawab",
+          "state": {
+            "hash": "#/ruang/bahasa-jawa/latihan",
+            "page": "room",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 2,
+            "aiStubVisible": true,
+            "optionCount": 5,
+            "selectedOption": "A\n          Nolak dhawuh amarga ora setu",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "navigasiSoal",
+          "before": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, ",
+          "after": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        }
+      ],
+      "resultTransition": {
+        "before": {
+          "hash": "#/ruang/bahasa-jawa/latihan",
+          "page": "room",
+          "landingHidden": true,
+          "subjectsHidden": true,
+          "introHidden": true,
+          "modesHidden": true,
+          "roomHidden": false,
+          "quizHidden": false,
+          "resultHidden": true,
+          "reviewHidden": false,
+          "aiMessages": 2,
+          "aiStubVisible": true,
+          "optionCount": 5,
+          "selectedOption": "",
+          "questionText": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        },
+        "afterFinish": {
+          "hash": "#/ruang/bahasa-jawa/latihan",
+          "page": "room",
+          "landingHidden": true,
+          "subjectsHidden": true,
+          "introHidden": true,
+          "modesHidden": true,
+          "roomHidden": false,
+          "quizHidden": true,
+          "resultHidden": false,
+          "reviewHidden": false,
+          "aiMessages": 2,
+          "aiStubVisible": true,
+          "optionCount": 5,
+          "selectedOption": "",
+          "questionText": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        },
+        "afterBack": {
+          "hash": "#/mapel/bahasa-jawa/mode",
+          "page": "modes",
+          "landingHidden": true,
+          "subjectsHidden": true,
+          "introHidden": true,
+          "modesHidden": false,
+          "roomHidden": false,
+          "quizHidden": true,
+          "resultHidden": false,
+          "reviewHidden": false,
+          "aiMessages": 2,
+          "aiStubVisible": true,
+          "optionCount": 5,
+          "selectedOption": "",
+          "questionText": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        }
+      },
+      "tutorCalls": 1
+    },
+    {
+      "name": "interaksi@640@light",
+      "width": 640,
+      "theme": "light",
+      "stubEndpoint": "/v1/ai/tutor",
+      "stubContract": "Fetch.fulfillRequest",
+      "tutorInput": "aiTutorInput",
+      "finishButton": "finishBtn",
+      "resultView": "resultView",
+      "steps": [
+        {
+          "name": "landing",
+          "state": {
+            "hash": "#/",
+            "page": "landing",
+            "landingHidden": false,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "mapel",
+          "state": {
+            "hash": "#/mapel",
+            "page": "subjects",
+            "landingHidden": true,
+            "subjectsHidden": false,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "intro",
+          "state": {
+            "hash": "#/mapel/bahasa-jawa",
+            "page": "intro",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": false,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "modes",
+          "state": {
+            "hash": "#/mapel/bahasa-jawa/mode",
+            "page": "modes",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": false,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "latihan",
+          "state": {
+            "hash": "#/ruang/bahasa-jawa/latihan",
+            "page": "room",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "tutor",
+          "state": {
+            "hash": "#/ruang/bahasa-jawa/latihan",
+            "page": "room",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 2,
+            "aiStubVisible": true,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "jawab",
+          "state": {
+            "hash": "#/ruang/bahasa-jawa/latihan",
+            "page": "room",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 2,
+            "aiStubVisible": true,
+            "optionCount": 5,
+            "selectedOption": "A\n          Nolak dhawuh amarga ora setu",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "navigasiSoal",
+          "before": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, ",
+          "after": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        }
+      ],
+      "resultTransition": {
+        "before": {
+          "hash": "#/ruang/bahasa-jawa/latihan",
+          "page": "room",
+          "landingHidden": true,
+          "subjectsHidden": true,
+          "introHidden": true,
+          "modesHidden": true,
+          "roomHidden": false,
+          "quizHidden": false,
+          "resultHidden": true,
+          "reviewHidden": false,
+          "aiMessages": 2,
+          "aiStubVisible": true,
+          "optionCount": 5,
+          "selectedOption": "",
+          "questionText": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        },
+        "afterFinish": {
+          "hash": "#/ruang/bahasa-jawa/latihan",
+          "page": "room",
+          "landingHidden": true,
+          "subjectsHidden": true,
+          "introHidden": true,
+          "modesHidden": true,
+          "roomHidden": false,
+          "quizHidden": true,
+          "resultHidden": false,
+          "reviewHidden": false,
+          "aiMessages": 2,
+          "aiStubVisible": true,
+          "optionCount": 5,
+          "selectedOption": "",
+          "questionText": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        },
+        "afterBack": {
+          "hash": "#/mapel/bahasa-jawa/mode",
+          "page": "modes",
+          "landingHidden": true,
+          "subjectsHidden": true,
+          "introHidden": true,
+          "modesHidden": false,
+          "roomHidden": false,
+          "quizHidden": true,
+          "resultHidden": false,
+          "reviewHidden": false,
+          "aiMessages": 2,
+          "aiStubVisible": true,
+          "optionCount": 5,
+          "selectedOption": "",
+          "questionText": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        }
+      },
+      "tutorCalls": 1
+    },
+    {
+      "name": "interaksi@768@light",
+      "width": 768,
+      "theme": "light",
+      "stubEndpoint": "/v1/ai/tutor",
+      "stubContract": "Fetch.fulfillRequest",
+      "tutorInput": "aiTutorInput",
+      "finishButton": "finishBtn",
+      "resultView": "resultView",
+      "steps": [
+        {
+          "name": "landing",
+          "state": {
+            "hash": "#/",
+            "page": "landing",
+            "landingHidden": false,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "mapel",
+          "state": {
+            "hash": "#/mapel",
+            "page": "subjects",
+            "landingHidden": true,
+            "subjectsHidden": false,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "intro",
+          "state": {
+            "hash": "#/mapel/bahasa-jawa",
+            "page": "intro",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": false,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "modes",
+          "state": {
+            "hash": "#/mapel/bahasa-jawa/mode",
+            "page": "modes",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": false,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "latihan",
+          "state": {
+            "hash": "#/ruang/bahasa-jawa/latihan",
+            "page": "room",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "tutor",
+          "state": {
+            "hash": "#/ruang/bahasa-jawa/latihan",
+            "page": "room",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 2,
+            "aiStubVisible": true,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "jawab",
+          "state": {
+            "hash": "#/ruang/bahasa-jawa/latihan",
+            "page": "room",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 2,
+            "aiStubVisible": true,
+            "optionCount": 5,
+            "selectedOption": "A\n          Nolak dhawuh amarga ora setu",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "navigasiSoal",
+          "before": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, ",
+          "after": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        }
+      ],
+      "resultTransition": {
+        "before": {
+          "hash": "#/ruang/bahasa-jawa/latihan",
+          "page": "room",
+          "landingHidden": true,
+          "subjectsHidden": true,
+          "introHidden": true,
+          "modesHidden": true,
+          "roomHidden": false,
+          "quizHidden": false,
+          "resultHidden": true,
+          "reviewHidden": false,
+          "aiMessages": 2,
+          "aiStubVisible": true,
+          "optionCount": 5,
+          "selectedOption": "",
+          "questionText": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        },
+        "afterFinish": {
+          "hash": "#/ruang/bahasa-jawa/latihan",
+          "page": "room",
+          "landingHidden": true,
+          "subjectsHidden": true,
+          "introHidden": true,
+          "modesHidden": true,
+          "roomHidden": false,
+          "quizHidden": true,
+          "resultHidden": false,
+          "reviewHidden": false,
+          "aiMessages": 2,
+          "aiStubVisible": true,
+          "optionCount": 5,
+          "selectedOption": "",
+          "questionText": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        },
+        "afterBack": {
+          "hash": "#/mapel/bahasa-jawa/mode",
+          "page": "modes",
+          "landingHidden": true,
+          "subjectsHidden": true,
+          "introHidden": true,
+          "modesHidden": false,
+          "roomHidden": false,
+          "quizHidden": true,
+          "resultHidden": false,
+          "reviewHidden": false,
+          "aiMessages": 2,
+          "aiStubVisible": true,
+          "optionCount": 5,
+          "selectedOption": "",
+          "questionText": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        }
+      },
+      "tutorCalls": 1
+    },
+    {
+      "name": "interaksi@1280@light",
+      "width": 1280,
+      "theme": "light",
+      "stubEndpoint": "/v1/ai/tutor",
+      "stubContract": "Fetch.fulfillRequest",
+      "tutorInput": "aiTutorInput",
+      "finishButton": "finishBtn",
+      "resultView": "resultView",
+      "steps": [
+        {
+          "name": "landing",
+          "state": {
+            "hash": "#/",
+            "page": "landing",
+            "landingHidden": false,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "mapel",
+          "state": {
+            "hash": "#/mapel",
+            "page": "subjects",
+            "landingHidden": true,
+            "subjectsHidden": false,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "intro",
+          "state": {
+            "hash": "#/mapel/bahasa-jawa",
+            "page": "intro",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": false,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "modes",
+          "state": {
+            "hash": "#/mapel/bahasa-jawa/mode",
+            "page": "modes",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": false,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "latihan",
+          "state": {
+            "hash": "#/ruang/bahasa-jawa/latihan",
+            "page": "room",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "tutor",
+          "state": {
+            "hash": "#/ruang/bahasa-jawa/latihan",
+            "page": "room",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 2,
+            "aiStubVisible": true,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "jawab",
+          "state": {
+            "hash": "#/ruang/bahasa-jawa/latihan",
+            "page": "room",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 2,
+            "aiStubVisible": true,
+            "optionCount": 5,
+            "selectedOption": "A\n          Nolak dhawuh amarga ora setu",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "navigasiSoal",
+          "before": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, ",
+          "after": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        }
+      ],
+      "resultTransition": {
+        "before": {
+          "hash": "#/ruang/bahasa-jawa/latihan",
+          "page": "room",
+          "landingHidden": true,
+          "subjectsHidden": true,
+          "introHidden": true,
+          "modesHidden": true,
+          "roomHidden": false,
+          "quizHidden": false,
+          "resultHidden": true,
+          "reviewHidden": false,
+          "aiMessages": 2,
+          "aiStubVisible": true,
+          "optionCount": 5,
+          "selectedOption": "",
+          "questionText": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        },
+        "afterFinish": {
+          "hash": "#/ruang/bahasa-jawa/latihan",
+          "page": "room",
+          "landingHidden": true,
+          "subjectsHidden": true,
+          "introHidden": true,
+          "modesHidden": true,
+          "roomHidden": false,
+          "quizHidden": true,
+          "resultHidden": false,
+          "reviewHidden": false,
+          "aiMessages": 2,
+          "aiStubVisible": true,
+          "optionCount": 5,
+          "selectedOption": "",
+          "questionText": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        },
+        "afterBack": {
+          "hash": "#/mapel/bahasa-jawa/mode",
+          "page": "modes",
+          "landingHidden": true,
+          "subjectsHidden": true,
+          "introHidden": true,
+          "modesHidden": false,
+          "roomHidden": false,
+          "quizHidden": true,
+          "resultHidden": false,
+          "reviewHidden": false,
+          "aiMessages": 2,
+          "aiStubVisible": true,
+          "optionCount": 5,
+          "selectedOption": "",
+          "questionText": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        }
+      },
+      "tutorCalls": 1
+    },
+    {
+      "name": "interaksi@375@dark",
+      "width": 375,
+      "theme": "dark",
+      "stubEndpoint": "/v1/ai/tutor",
+      "stubContract": "Fetch.fulfillRequest",
+      "tutorInput": "aiTutorInput",
+      "finishButton": "finishBtn",
+      "resultView": "resultView",
+      "steps": [
+        {
+          "name": "landing",
+          "state": {
+            "hash": "#/",
+            "page": "landing",
+            "landingHidden": false,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "mapel",
+          "state": {
+            "hash": "#/mapel",
+            "page": "subjects",
+            "landingHidden": true,
+            "subjectsHidden": false,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "intro",
+          "state": {
+            "hash": "#/mapel/bahasa-jawa",
+            "page": "intro",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": false,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "modes",
+          "state": {
+            "hash": "#/mapel/bahasa-jawa/mode",
+            "page": "modes",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": false,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "latihan",
+          "state": {
+            "hash": "#/ruang/bahasa-jawa/latihan",
+            "page": "room",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "tutor",
+          "state": {
+            "hash": "#/ruang/bahasa-jawa/latihan",
+            "page": "room",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 2,
+            "aiStubVisible": true,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "jawab",
+          "state": {
+            "hash": "#/ruang/bahasa-jawa/latihan",
+            "page": "room",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 2,
+            "aiStubVisible": true,
+            "optionCount": 5,
+            "selectedOption": "A\n          Nolak dhawuh amarga ora setu",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "navigasiSoal",
+          "before": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, ",
+          "after": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        }
+      ],
+      "resultTransition": {
+        "before": {
+          "hash": "#/ruang/bahasa-jawa/latihan",
+          "page": "room",
+          "landingHidden": true,
+          "subjectsHidden": true,
+          "introHidden": true,
+          "modesHidden": true,
+          "roomHidden": false,
+          "quizHidden": false,
+          "resultHidden": true,
+          "reviewHidden": false,
+          "aiMessages": 2,
+          "aiStubVisible": true,
+          "optionCount": 5,
+          "selectedOption": "",
+          "questionText": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        },
+        "afterFinish": {
+          "hash": "#/ruang/bahasa-jawa/latihan",
+          "page": "room",
+          "landingHidden": true,
+          "subjectsHidden": true,
+          "introHidden": true,
+          "modesHidden": true,
+          "roomHidden": false,
+          "quizHidden": true,
+          "resultHidden": false,
+          "reviewHidden": false,
+          "aiMessages": 2,
+          "aiStubVisible": true,
+          "optionCount": 5,
+          "selectedOption": "",
+          "questionText": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        },
+        "afterBack": {
+          "hash": "#/mapel/bahasa-jawa/mode",
+          "page": "modes",
+          "landingHidden": true,
+          "subjectsHidden": true,
+          "introHidden": true,
+          "modesHidden": false,
+          "roomHidden": false,
+          "quizHidden": true,
+          "resultHidden": false,
+          "reviewHidden": false,
+          "aiMessages": 2,
+          "aiStubVisible": true,
+          "optionCount": 5,
+          "selectedOption": "",
+          "questionText": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        }
+      },
+      "tutorCalls": 1
+    },
+    {
+      "name": "interaksi@640@dark",
+      "width": 640,
+      "theme": "dark",
+      "stubEndpoint": "/v1/ai/tutor",
+      "stubContract": "Fetch.fulfillRequest",
+      "tutorInput": "aiTutorInput",
+      "finishButton": "finishBtn",
+      "resultView": "resultView",
+      "steps": [
+        {
+          "name": "landing",
+          "state": {
+            "hash": "#/",
+            "page": "landing",
+            "landingHidden": false,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "mapel",
+          "state": {
+            "hash": "#/mapel",
+            "page": "subjects",
+            "landingHidden": true,
+            "subjectsHidden": false,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "intro",
+          "state": {
+            "hash": "#/mapel/bahasa-jawa",
+            "page": "intro",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": false,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "modes",
+          "state": {
+            "hash": "#/mapel/bahasa-jawa/mode",
+            "page": "modes",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": false,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "latihan",
+          "state": {
+            "hash": "#/ruang/bahasa-jawa/latihan",
+            "page": "room",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "tutor",
+          "state": {
+            "hash": "#/ruang/bahasa-jawa/latihan",
+            "page": "room",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 2,
+            "aiStubVisible": true,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "jawab",
+          "state": {
+            "hash": "#/ruang/bahasa-jawa/latihan",
+            "page": "room",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 2,
+            "aiStubVisible": true,
+            "optionCount": 5,
+            "selectedOption": "A\n          Nolak dhawuh amarga ora setu",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "navigasiSoal",
+          "before": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, ",
+          "after": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        }
+      ],
+      "resultTransition": {
+        "before": {
+          "hash": "#/ruang/bahasa-jawa/latihan",
+          "page": "room",
+          "landingHidden": true,
+          "subjectsHidden": true,
+          "introHidden": true,
+          "modesHidden": true,
+          "roomHidden": false,
+          "quizHidden": false,
+          "resultHidden": true,
+          "reviewHidden": false,
+          "aiMessages": 2,
+          "aiStubVisible": true,
+          "optionCount": 5,
+          "selectedOption": "",
+          "questionText": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        },
+        "afterFinish": {
+          "hash": "#/ruang/bahasa-jawa/latihan",
+          "page": "room",
+          "landingHidden": true,
+          "subjectsHidden": true,
+          "introHidden": true,
+          "modesHidden": true,
+          "roomHidden": false,
+          "quizHidden": true,
+          "resultHidden": false,
+          "reviewHidden": false,
+          "aiMessages": 2,
+          "aiStubVisible": true,
+          "optionCount": 5,
+          "selectedOption": "",
+          "questionText": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        },
+        "afterBack": {
+          "hash": "#/mapel/bahasa-jawa/mode",
+          "page": "modes",
+          "landingHidden": true,
+          "subjectsHidden": true,
+          "introHidden": true,
+          "modesHidden": false,
+          "roomHidden": false,
+          "quizHidden": true,
+          "resultHidden": false,
+          "reviewHidden": false,
+          "aiMessages": 2,
+          "aiStubVisible": true,
+          "optionCount": 5,
+          "selectedOption": "",
+          "questionText": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        }
+      },
+      "tutorCalls": 1
+    },
+    {
+      "name": "interaksi@768@dark",
+      "width": 768,
+      "theme": "dark",
+      "stubEndpoint": "/v1/ai/tutor",
+      "stubContract": "Fetch.fulfillRequest",
+      "tutorInput": "aiTutorInput",
+      "finishButton": "finishBtn",
+      "resultView": "resultView",
+      "steps": [
+        {
+          "name": "landing",
+          "state": {
+            "hash": "#/",
+            "page": "landing",
+            "landingHidden": false,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "mapel",
+          "state": {
+            "hash": "#/mapel",
+            "page": "subjects",
+            "landingHidden": true,
+            "subjectsHidden": false,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "intro",
+          "state": {
+            "hash": "#/mapel/bahasa-jawa",
+            "page": "intro",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": false,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "modes",
+          "state": {
+            "hash": "#/mapel/bahasa-jawa/mode",
+            "page": "modes",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": false,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "latihan",
+          "state": {
+            "hash": "#/ruang/bahasa-jawa/latihan",
+            "page": "room",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "tutor",
+          "state": {
+            "hash": "#/ruang/bahasa-jawa/latihan",
+            "page": "room",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 2,
+            "aiStubVisible": true,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "jawab",
+          "state": {
+            "hash": "#/ruang/bahasa-jawa/latihan",
+            "page": "room",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 2,
+            "aiStubVisible": true,
+            "optionCount": 5,
+            "selectedOption": "A\n          Nolak dhawuh amarga ora setu",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "navigasiSoal",
+          "before": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, ",
+          "after": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        }
+      ],
+      "resultTransition": {
+        "before": {
+          "hash": "#/ruang/bahasa-jawa/latihan",
+          "page": "room",
+          "landingHidden": true,
+          "subjectsHidden": true,
+          "introHidden": true,
+          "modesHidden": true,
+          "roomHidden": false,
+          "quizHidden": false,
+          "resultHidden": true,
+          "reviewHidden": false,
+          "aiMessages": 2,
+          "aiStubVisible": true,
+          "optionCount": 5,
+          "selectedOption": "",
+          "questionText": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        },
+        "afterFinish": {
+          "hash": "#/ruang/bahasa-jawa/latihan",
+          "page": "room",
+          "landingHidden": true,
+          "subjectsHidden": true,
+          "introHidden": true,
+          "modesHidden": true,
+          "roomHidden": false,
+          "quizHidden": true,
+          "resultHidden": false,
+          "reviewHidden": false,
+          "aiMessages": 2,
+          "aiStubVisible": true,
+          "optionCount": 5,
+          "selectedOption": "",
+          "questionText": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        },
+        "afterBack": {
+          "hash": "#/mapel/bahasa-jawa/mode",
+          "page": "modes",
+          "landingHidden": true,
+          "subjectsHidden": true,
+          "introHidden": true,
+          "modesHidden": false,
+          "roomHidden": false,
+          "quizHidden": true,
+          "resultHidden": false,
+          "reviewHidden": false,
+          "aiMessages": 2,
+          "aiStubVisible": true,
+          "optionCount": 5,
+          "selectedOption": "",
+          "questionText": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        }
+      },
+      "tutorCalls": 1
+    },
+    {
+      "name": "interaksi@1280@dark",
+      "width": 1280,
+      "theme": "dark",
+      "stubEndpoint": "/v1/ai/tutor",
+      "stubContract": "Fetch.fulfillRequest",
+      "tutorInput": "aiTutorInput",
+      "finishButton": "finishBtn",
+      "resultView": "resultView",
+      "steps": [
+        {
+          "name": "landing",
+          "state": {
+            "hash": "#/",
+            "page": "landing",
+            "landingHidden": false,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "mapel",
+          "state": {
+            "hash": "#/mapel",
+            "page": "subjects",
+            "landingHidden": true,
+            "subjectsHidden": false,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "intro",
+          "state": {
+            "hash": "#/mapel/bahasa-jawa",
+            "page": "intro",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": false,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "modes",
+          "state": {
+            "hash": "#/mapel/bahasa-jawa/mode",
+            "page": "modes",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": false,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "latihan",
+          "state": {
+            "hash": "#/ruang/bahasa-jawa/latihan",
+            "page": "room",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 0,
+            "aiStubVisible": false,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "tutor",
+          "state": {
+            "hash": "#/ruang/bahasa-jawa/latihan",
+            "page": "room",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 2,
+            "aiStubVisible": true,
+            "optionCount": 5,
+            "selectedOption": "",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "jawab",
+          "state": {
+            "hash": "#/ruang/bahasa-jawa/latihan",
+            "page": "room",
+            "landingHidden": true,
+            "subjectsHidden": true,
+            "introHidden": true,
+            "modesHidden": true,
+            "roomHidden": false,
+            "quizHidden": false,
+            "resultHidden": true,
+            "reviewHidden": false,
+            "aiMessages": 2,
+            "aiStubVisible": true,
+            "optionCount": 5,
+            "selectedOption": "A\n          Nolak dhawuh amarga ora setu",
+            "questionText": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, "
+          }
+        },
+        {
+          "name": "navigasiSoal",
+          "before": "Gatekna pethikan Serat Tripama ing ngisor iki!“Kumbakarna tan ngingkari dhawuh, ",
+          "after": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        }
+      ],
+      "resultTransition": {
+        "before": {
+          "hash": "#/ruang/bahasa-jawa/latihan",
+          "page": "room",
+          "landingHidden": true,
+          "subjectsHidden": true,
+          "introHidden": true,
+          "modesHidden": true,
+          "roomHidden": false,
+          "quizHidden": false,
+          "resultHidden": true,
+          "reviewHidden": false,
+          "aiMessages": 2,
+          "aiStubVisible": true,
+          "optionCount": 5,
+          "selectedOption": "",
+          "questionText": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        },
+        "afterFinish": {
+          "hash": "#/ruang/bahasa-jawa/latihan",
+          "page": "room",
+          "landingHidden": true,
+          "subjectsHidden": true,
+          "introHidden": true,
+          "modesHidden": true,
+          "roomHidden": false,
+          "quizHidden": true,
+          "resultHidden": false,
+          "reviewHidden": false,
+          "aiMessages": 2,
+          "aiStubVisible": true,
+          "optionCount": 5,
+          "selectedOption": "",
+          "questionText": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        },
+        "afterBack": {
+          "hash": "#/mapel/bahasa-jawa/mode",
+          "page": "modes",
+          "landingHidden": true,
+          "subjectsHidden": true,
+          "introHidden": true,
+          "modesHidden": false,
+          "roomHidden": false,
+          "quizHidden": true,
+          "resultHidden": false,
+          "reviewHidden": false,
+          "aiMessages": 2,
+          "aiStubVisible": true,
+          "optionCount": 5,
+          "selectedOption": "",
+          "questionText": "Ing Serat Tripama, Kumbakarna digambarake minangka satriya sing duwe watak “tan "
+        }
+      },
+      "tutorCalls": 1
+    }
+  ]
+}

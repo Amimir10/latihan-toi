@@ -1518,6 +1518,9 @@ body[data-page="room"] .flow-page { display: none; }
   line-height: 1.7;
 }
 
+.markdown-content {
+  text-align: justify;
+}
 .markdown-content > :first-child { margin-top: 0; }
 .markdown-content > :last-child { margin-bottom: 0; }
 .markdown-content .md-paragraph { margin: 0.35rem 0; }

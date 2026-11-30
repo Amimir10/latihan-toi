@@ -1,0 +1,162 @@
+[
+  {
+    "id": "pai-bp-1",
+    "field": "question",
+    "asli": "Perhatikan kutipan Q.S. Ali 'Imran/3: 190 berikut! .......... ٍﺖٰﯾَٰ ﻻ ِﺎرَاﻟﻨﱠﮭَو ِﻞْاﻟﱠﯿ ِفَﻼِﺘْاﺧَو ِضْرَْ اﻻَو ِتٰﻮٰاﻟﺴﱠﻤ ِﻖْﻠَﺧ ْﻲِﻓ نﱠِا Lafaz yang paling tepat untuk melengkapi akhir ayat tersebut adalah ....",
+    "draf": "Perhatikan kutipan Q.S. Ali 'Imran/3: 190 berikut! .......... اِ َّن فِيْ خَلْقِ م َّسلاٰوٰتِ وَلاا َْرْضِ وَخاْتِلاَفِ ی َّلاْلِ وَھ َّنلاَراِ لا َٰیٰتٍ Lafaz yang paling tepat untuk melengkapi akhir ayat tersebut adalah ....",
+    "needsReview": false,
+    "approved": true
+  },
+  {
+    "id": "pai-bp-1",
+    "field": "options.A",
+    "asli": "َنْﻮُﻠِﻘْﯾﱠﻌ ٍمْﻮَﻟﱢﻘ",
+    "draf": "ق ِّلَوْمٍ ع َّیْقِلُوْنَ",
+    "needsReview": false,
+    "approved": true
+  },
+  {
+    "id": "pai-bp-1",
+    "field": "options.B",
+    "asli": "ِﺎبَﺒْﻟَْ اﻻ ﻰِوﻟُﻻﱢ",
+    "draf": " ِّلاُلوِى لاا َْلْبَباِ",
+    "needsReview": false,
+    "approved": true
+  },
+  {
+    "id": "pai-bp-1",
+    "field": "options.C",
+    "asli": "َنْوُﻜﱠﺮَﻔَﯾﱠﺘ ٍمْﻮَﻟﱢﻘ",
+    "draf": "ق ِّلَوْمٍ ت َّیَفَر َّكُوْنَ",
+    "needsReview": false,
+    "approved": true
+  },
+  {
+    "id": "pai-bp-1",
+    "field": "options.D",
+    "asli": "َﻦْﯿِﺘﱠﻘُﻤْﻟﱢﻠ",
+    "draf": "ل ِّلْمُق َّتِیْنَ",
+    "needsReview": false,
+    "approved": true
+  },
+  {
+    "id": "pai-bp-1",
+    "field": "options.E",
+    "asli": "َنْﻮُﻨِﻣْﯾﱡﺆ ٍمْﻮَﻟﱢﻘ",
+    "draf": "ق ِّلَوْمٍ ؤ ُّیْمِنُوْنَ",
+    "needsReview": false,
+    "approved": true
+  },
+  {
+    "id": "pai-bp-2",
+    "field": "stimulus[1].rows[0][1]",
+    "asli": "ِﺲْﻧِْ اﻻَو ﻦﱢِﺠْاﻟ َﺮَﺸْﻌَﻤٰﯾ",
+    "draf": "یٰمَعْشَرَ لاْجِ ِّن وَلاا ِْنْسِ",
+    "needsReview": false,
+    "approved": true
+  },
+  {
+    "id": "pai-bp-2",
+    "field": "stimulus[1].rows[1][1]",
+    "asli": "اْوُﺬُﻔْﻨَﺗ ْنَا ْﻢُﺘْﻌَﻄَﺘْاﺳ ِنِا",
+    "draf": "اِنِ ساْتَطَعْتُمْ اَنْ تَنْفُذُوْا",
+    "needsReview": false,
+    "approved": true
+  },
+  {
+    "id": "pai-bp-2",
+    "field": "stimulus[1].rows[2][1]",
+    "asli": "ِضْرَْ اﻻَو ِتٰﻮٰاﻟﺴﱠﻤ ِﺎرَﻄْﻗَا ْﻦِﻣ",
+    "draf": "مِنْ اَقْطَراِ م َّسلاٰوٰتِ وَلاا َْرْضِ",
+    "needsReview": false,
+    "approved": true
+  },
+  {
+    "id": "pai-bp-2",
+    "field": "stimulus[1].rows[3][1]",
+    "asli": "ٍﻦٰﻄْﻠُﺴِﺑ ﻻﱠِا",
+    "draf": "اِ َّلا بِسُلْطٰنٍ",
+    "needsReview": false,
+    "approved": true
+  },
+  {
+    "id": "pai-bp-3",
+    "field": "question",
+    "asli": "Perhatikan potongan Q.S. Ali 'Imran/3: 190 berikut! ِﺎبَﺒْﻟَْ اﻻ ﻰِوﻟُﻻﱢ ٍﺖٰﯾَٰ ﻻ ِﺎرَاﻟﻨﱠﮭَو ِﻞْاﻟﱠﯿ ِفَﻼِﺘْاﺧَو ِضْرَْ اﻻَو ِتٰﻮٰاﻟﺴﱠﻤ ِﻖْﻠَﺧ ْﻲِﻓ نﱠِا Hukum bacaan tajwid pada lafaz yang bergaris bawah secara berurutan dari kanan ke kiri adalah ....",
+    "draf": "Perhatikan potongan Q.S. Ali 'Imran/3: 190 berikut! اِ َّن فِيْ خَلْقِ م َّسلاٰوٰتِ وَلاا َْرْضِ وَخاْتِلاَفِ ی َّلاْلِ وَھ َّنلاَراِ لا َٰیٰتٍ  ِّلاُلوِى لاا َْلْبَباِ Hukum bacaan tajwid pada lafaz yang bergaris bawah secara berurutan dari kanan ke kiri adalah ....",
+    "needsReview": false,
+    "approved": true
+  },
+  {
+    "id": "pai-bp-4",
+    "field": "question",
+    "asli": "Perhatikan kutipan hadis riwayat Muslim tentang keutamaan menuntut ilmu berikut! .......... ﺎًﻘْﯾِﺮَط ِﮫِﺑ ُﮫَﻟ ُٰ ّﷲ َﮭﱠﻞَﺳ ﺎًﻤْﻠِﻋ ِﮫْﯿِﻓ ُﺲِﻤَﺘْﻠَﯾ ﺎًﻘْﯾِﺮَط َﻚَﻠَﺳ ْﻦَﻣ Lafaz yang tepat untuk melengkapi potongan hadis tersebut adalah ....",
+    "draf": "Perhatikan kutipan hadis riwayat Muslim tentang keutamaan menuntut ilmu berikut! .......... مَنْ سَلَكَ طَرِیْقًا یَلْتَمِسُ فِیْھِ عِلْمًا سَل َّھَ اللهّ ُٰ لَھُ بِھِ طَرِیْقًا Lafaz yang tepat untuk melengkapi potongan hadis tersebut adalah ....",
+    "needsReview": false,
+    "approved": true
+  },
+  {
+    "id": "pai-bp-4",
+    "field": "options.A",
+    "asli": "ِﺪِﺠْﺴَﻤْاﻟ ﻰَﻟِا",
+    "draf": "اِلَى لاْمَسْجِدِ",
+    "needsReview": false,
+    "approved": true
+  },
+  {
+    "id": "pai-bp-4",
+    "field": "options.B",
+    "asli": "ِﻨﱠﺔَﺠْاﻟ ﻰَﻟِا",
+    "draf": "اِلَى لاْجَة َّنِ",
+    "needsReview": false,
+    "approved": true
+  },
+  {
+    "id": "pai-bp-4",
+    "field": "options.C",
+    "asli": "ِقْاﻟﺮﱢز ﻰَﻟِا",
+    "draf": "اِلَى ز ِّرلاْقِ",
+    "needsReview": false,
+    "approved": true
+  },
+  {
+    "id": "pai-bp-4",
+    "field": "options.D",
+    "asli": "ِﺮْﯿَﺨْاﻟ ﻰَﻟِا",
+    "draf": "اِلَى لاْخَیْرِ",
+    "needsReview": false,
+    "approved": true
+  },
+  {
+    "id": "pai-bp-4",
+    "field": "options.E",
+    "asli": "ﺎَﯿْاﻟﺪﱡﻧ ﻰَﻟِا",
+    "draf": "اِلَى ن ُّدلاْیَا",
+    "needsReview": false,
+    "approved": true
+  },
+  {
+    "id": "pai-bp-10",
+    "field": "question",
+    "asli": "Perhatikan potongan Q.S. ar-Rahman/55: 33 berikut: ٍﻦٰﻄْﻠُﺴِﺑ ﻻﱠِا َنْوُﺬُﻔْﻨَﺗ َﻻ .Isi kandungan pokok yang terkandung pada potongan ayat tersebut adalah ....",
+    "draf": "Perhatikan potongan Q.S. ar-Rahman/55: 33 berikut: لاَ تَنْفُذُوْنَ اِ َّلا بِسُلْطٰنٍ .Isi kandungan pokok yang terkandung pada potongan ayat tersebut adalah ....",
+    "needsReview": false,
+    "approved": true
+  },
+  {
+    "id": "pai-bp-11",
+    "field": "question",
+    "asli": "Perhatikan potongan Q.S. Ali 'Imran/3: 191 berikut! ِاﻟﻨﱠﺎر َابَﺬَﻋ ﺎَﻨِﻘَﻓ َﻚَﻨٰﺤْﺒُﺳ ًۚ ﻼِﺎطَﺑ اَﺬٰھ َﺖْﻘَﻠَﺧ ﺎَﻣ ﺎَﺑﱠﻨَر Isi kandungan utama dari penggalan doa Ulil Albab tersebut adalah ....",
+    "draf": "Perhatikan potongan Q.S. Ali 'Imran/3: 191 berikut! رَن َّبَا مَا خَلَقْتَ ھٰذَا بَطاِلا ًۚ سُبْحٰنَكَ فَقِنَا عَذَباَ را َّنلاِ Isi kandungan utama dari penggalan doa Ulil Albab tersebut adalah ....",
+    "needsReview": false,
+    "approved": true
+  },
+  {
+    "id": "materi-0",
+    "field": "materiRingkas[0].isi",
+    "asli": "A. Berpikir Kritis & Mencintai Iptek (Soal No. 1 – 13) Q.S. Ali 'Imran/3: 190–191 (Berpikir Kritis & Tanda Ulil Albab): Ayat 190 menegaskan bahwa dalam penciptaan langit dan bumi serta pergantian malam dan siang terdapat tanda-tanda kebesaran Allah bagi Ulil Albab (orang-orang yang berakal sehat dan jernih). Ayat 191 menjelaskan ciri utama Ulil Albab, yaitu senantiasa berzikir mengingat Allah dalam keadaan berdiri, duduk, maupun berbaring, serta memikirkan (tafakkur) penciptaan langit dan bumi seraya menyimpulkan bahwa tidak ada satu pun ciptaan Allah yang sia-sia. Hukum Tajwid Penting pada Q.S. Ali 'Imran/3: 190–191 (Soal 3): Alif Lam Syamsiyah (Idgham Syamsiyah): Pada lafaz ِتٰﻮٰاﻟﺴﱠﻤ ِﻖْﻠَﺧ ﻲِﻓ( huruf lam tidak dibaca, langsung masuk ke huruf sin bertasydid). Alif Lam Qamariyah (Izhar Qamariyah): Pada lafaz ِضْرَْ اﻻَو dan ِﺎبَﺒْﻟَْ اﻻ( huruf lam sukun dibaca jelas). Ghunnah Musyaddadah: Pada lafaz نﱠِا( huruf nun bertasydid dibaca dengung 2 harakat). Mad Thabi'i / Mad Asli: Pada lafaz ِفَﻼِﺘْاﺧَو ,ِﺎرَاﻟﻨﱠﮭَو ِﻞْاﻟﱠﯿ. Qalqalah Sughra: Pada lafaz ِﻖْﻠَﺧ( huruf qaf kasrah berada di tengah bacaan; jika diwakafkan menjadi Qalqalah Kubra) dan َﻚَﻨٰﺤْﺒُﺳ( huruf ba sukun di tengah kata). Q.S. ar-Rahman/55: 33 & Hadis tentang Iptek (Soal 2, 4–6, 8, 10): Q.S. ar-Rahman/55: 33 menyeru golongan jin dan manusia (ِﺲْﻧِْ اﻻَو ﻦﱢِﺠْاﻟ َﺮَﺸْﻌَﻤٰﯾ )bahwa apabila mereka sanggup menembus penjuru langit dan bumi, silakan menembusnya, namun mereka tidak akan mampu menembusnya kecuali dengan kekuatan/kekuasaan ( ٍﻦٰﻄْﻠُﺴِﺑ ﻻﱠِا ,)yang ditafsirkan para ulama sebagai kekuatan ilmu pengetahuan dan teknologi yang diridai Allah. Hadis Nabi saw. juga menegaskan kewajiban menuntut ilmu: \"Thalabul 'ilmi faridhatun 'ala kulli muslim\" (Menuntut ilmu itu wajib atas setiap muslim) serta hadis riwayat Muslim bahwa barang siapa menempuh jalan untuk mencari ilmu, Allah akan memudahkan baginya jalan menuju surga. Etika & Dampak Negatif Berpikir Kritis yang Keliru (Soal 7, 9, 13): Berpikir kritis dalam Islam harus dibingkai iman dan adab. Apabila berpikir kritis tidak dilandasi akhlak dan petunjuk wahyu, dampak negatifnya antara lain munculnya sikap sombong merasa paling pintar, mudah meremehkan pendapat orang lain, perdebatan tanpa solusi, hingga keraguan terhadap kebenaran agama.",
+    "draf": "A. Berpikir Kritis & Mencintai Iptek (Soal No. 1 – 13) Q.S. Ali 'Imran/3: 190–191 (Berpikir Kritis & Tanda Ulil Albab): Ayat 190 menegaskan bahwa dalam penciptaan langit dan bumi serta pergantian malam dan siang terdapat tanda-tanda kebesaran Allah bagi Ulil Albab (orang-orang yang berakal sehat dan jernih). Ayat 191 menjelaskan ciri utama Ulil Albab, yaitu senantiasa berzikir mengingat Allah dalam keadaan berdiri, duduk, maupun berbaring, serta memikirkan (tafakkur) penciptaan langit dan bumi seraya menyimpulkan bahwa tidak ada satu pun ciptaan Allah yang sia-sia. Hukum Tajwid Penting pada Q.S. Ali 'Imran/3: 190–191 (Soal 3): Alif Lam Syamsiyah (Idgham Syamsiyah): Pada lafaz فِي خَلْقِ م َّسلاٰوٰتِ( huruf lam tidak dibaca, langsung masuk ke huruf sin bertasydid). Alif Lam Qamariyah (Izhar Qamariyah): Pada lafaz وَلاا َْرْضِ dan لاا َْلْبَباِ( huruf lam sukun dibaca jelas). Ghunnah Musyaddadah: Pada lafaz اِ َّن( huruf nun bertasydid dibaca dengung 2 harakat). Mad Thabi'i / Mad Asli: Pada lafaz وَخاْتِلاَفِ ,ی َّلاْلِ وَھ َّنلاَراِ. Qalqalah Sughra: Pada lafaz خَلْقِ( huruf qaf kasrah berada di tengah bacaan; jika diwakafkan menjadi Qalqalah Kubra) dan سُبْحٰنَكَ( huruf ba sukun di tengah kata). Q.S. ar-Rahman/55: 33 & Hadis tentang Iptek (Soal 2, 4–6, 8, 10): Q.S. ar-Rahman/55: 33 menyeru golongan jin dan manusia (یٰمَعْشَرَ لاْجِ ِّن وَلاا ِْنْسِ )bahwa apabila mereka sanggup menembus penjuru langit dan bumi, silakan menembusnya, namun mereka tidak akan mampu menembusnya kecuali dengan kekuatan/kekuasaan ( اِ َّلا بِسُلْطٰنٍ ,)yang ditafsirkan para ulama sebagai kekuatan ilmu pengetahuan dan teknologi yang diridai Allah. Hadis Nabi saw. juga menegaskan kewajiban menuntut ilmu: \"Thalabul 'ilmi faridhatun 'ala kulli muslim\" (Menuntut ilmu itu wajib atas setiap muslim) serta hadis riwayat Muslim bahwa barang siapa menempuh jalan untuk mencari ilmu, Allah akan memudahkan baginya jalan menuju surga. Etika & Dampak Negatif Berpikir Kritis yang Keliru (Soal 7, 9, 13): Berpikir kritis dalam Islam harus dibingkai iman dan adab. Apabila berpikir kritis tidak dilandasi akhlak dan petunjuk wahyu, dampak negatifnya antara lain munculnya sikap sombong merasa paling pintar, mudah meremehkan pendapat orang lain, perdebatan tanpa solusi, hingga keraguan terhadap kebenaran agama.",
+    "needsReview": false,
+    "approved": true
+  }
+]

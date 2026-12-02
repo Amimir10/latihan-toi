@@ -109,16 +109,13 @@ window.SUBJECT_GLOSSARY = {
     "Republik Indonesia Serikat (RIS)": "Bentuk negara federal hasil KMB sebelum Indonesia kembali ke NKRI pada 17 Agustus 1950."
   },
   "matematika": {
-    "Fungsi": "Relasi kang memetakan saben unsur himpunan menyang siji unsur himpunan liya.",
-    "Matriks": "Susunan bilangan ing baris lan kolom.",
-    "Determinan": "Nilai skalar kang nggambarake sifat matriks.",
-    "Turunan": "Ukuran laju owah-owahan fungsi.",
-    "Integral": "Proses nyalonake luas utawa akumulasi nilai.",
-    "Statistik": "Ilmu kang ngumpulake, ngolah, lan nafsirake data.",
-    "Peluang": "Ukuran kemungkinan kedadeyan sawijining prastawa.",
-    "Vektor": "Besar kang nduweni nilai lan arah.",
-    "Logaritma": "Pangowahan pangkat dadi angka kang luwih gampang diitung.",
-    "Barisan": "Deretan bilangan kang nduweni aturan tartamtu."
+    "Persamaan Kuadrat": "Persamaan polinomial berderajat dua dengan bentuk umum ax² + bx + c = 0.",
+    "Diskriminan": "Nilai D = b² − 4ac yang menentukan jenis akar persamaan kuadrat.",
+    "Fungsi Kuadrat": "Fungsi berderajat dua yang grafiknya berbentuk parabola.",
+    "Sumbu Simetri": "Garis x = −b/2a yang membagi parabola menjadi dua bagian simetris.",
+    "Fungsi Invers": "Fungsi f⁻¹ yang membalik pasangan domain dan kodomain fungsi f.",
+    "Komposisi Fungsi": "Penggabungan dua fungsi dengan mensubstitusikan hasil satu fungsi ke fungsi lain.",
+    "Korespondensi Satu-satu": "Relasi bijektif yang memasangkan setiap anggota domain dengan tepat satu anggota kodomain."
   },
   "pjok": {
     "Offside": "Posisi pemain kang nglanggar aturan garis offside nalika bola dimainake.",

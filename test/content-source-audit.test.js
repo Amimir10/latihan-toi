@@ -22,6 +22,7 @@ const expected = {
   "bahasa-jawa": "Ringkasan Materi Bahasa Jawa Kelas XI.txt",
   "pjok": "Ringkasan Materi & Latihan Soal PJOK Kelas XI.txt",
   "sejarah": "Ringkasan Materi & Latihan Soal Sejarah.txt",
+  "matematika": "Ringkasan Materi & Latihan Soal ASAS Matematika Kelas XI.pdf",
   "pendidikan-agama": "Ringkasan Materi & Latihan Soal PAI & BP Kelas XI.txt",
   "kreativitas-inovasi-kewirausahaan": "Ringkasan Materi & Latihan Soal PKK Kelas XI (Bab 1–3).txt"
 };
@@ -82,6 +83,36 @@ test("soal PAI & BP dan PKK mengikuti kunci tabel sumber", () => {
     "C", "B", "D", "B", "C", "B", "C", "B", "B", "D", "B", "B", "C", "D", "B",
     "B", "C", "A", "C", "B", "B", "B", "B", "A", "D"
   ]);
+});
+
+test("materi dan soal Matematika mengikuti PDF sumber", () => {
+  const win = loadContent();
+  const study = win.STUDY_CONTENT.matematika;
+  const topics = [
+    "Persamaan Kuadrat",
+    "Fungsi Kuadrat",
+    "Operasi Aljabar Fungsi",
+    "Fungsi Invers",
+    "Komposisi Fungsi & Invers Komposisi"
+  ];
+  assert.equal(study.status, "tersedia");
+  assert.match(study.sumber, /Ringkasan Materi & Latihan Soal ASAS Matematika Kelas XI\.pdf/);
+  assert.deepEqual(study.topik, topics);
+  assert.equal(study.materiRingkas.length, 5);
+  assert.equal(study.flashcards.length, 10);
+  assert.equal(study.poinPenting.length, 5);
+  assert.equal(study.istilahPenting.length, 7);
+
+  const list = win.QUESTION_BANK.matematika.latihan;
+  assert.equal(list.length, 30);
+  assert.deepEqual(list.map((item) => item.answer), [
+    "B", "A", "C", "C", "B", "A", "B", "B", "A", "B",
+    "B", "B", "A", "A", "B", "B", "A", "B", "C", "B",
+    "A", "D", "A", "A", "D", "C", "B", "B", "A", "A"
+  ]);
+  assert.match(list[0].question, /x² − 7x \+ 12 = 0/);
+  assert.match(list[25].question, /invers fungsi komposisi \(f ∘ g\)⁻¹\(x\)/);
+  assert.equal(list[25].answer, "C");
 });
 
 test("materi dan soal Sejarah mengikuti PDF sumber", () => {

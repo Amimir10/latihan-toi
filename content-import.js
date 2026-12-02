@@ -1335,6 +1335,201 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
       }
     ]
   },
+  "matematika": {
+    "status": "tersedia",
+    "sumber": "Disusun dari PDF sumber: Ringkasan Materi & Latihan Soal ASAS Matematika Kelas XI.pdf.",
+    "topik": [
+      "Persamaan Kuadrat",
+      "Fungsi Kuadrat",
+      "Operasi Aljabar Fungsi",
+      "Fungsi Invers",
+      "Komposisi Fungsi & Invers Komposisi"
+    ],
+    "materiRingkas": [
+      {
+        "judul": "Persamaan Kuadrat",
+        "isi": "Bentuk umum persamaan kuadrat adalah ax² + bx + c = 0 dengan a ≠ 0. Untuk a = 1, faktorkan x² + bx + c = (x + p)(x + q) dengan p + q = b dan p × q = c. Untuk a > 1, gunakan pemfaktoran dengan p + q = b dan p × q = a × c atau rumus ABC x₁,₂ = (−b ± √(b² − 4ac)) / 2a. Diskriminan D = b² − 4ac menentukan jenis akar: D > 0 dua akar real berbeda, D = 0 akar real kembar, dan D < 0 tidak memiliki akar real. Jumlah akar x₁ + x₂ = −b/a, hasil kali x₁x₂ = c/a, serta x₁² + x₂² = (x₁ + x₂)² − 2x₁x₂. Persamaan kuadrat baru dengan akar x₁ dan x₂ adalah (x − x₁)(x − x₂) = 0 atau x² − (x₁ + x₂)x + x₁x₂ = 0."
+      },
+      {
+        "judul": "Fungsi Kuadrat",
+        "isi": "Grafik f(x) = ax² + bx + c berbentuk parabola. Jika a > 0, parabola terbuka ke atas dan memiliki nilai minimum; jika a < 0, parabola terbuka ke bawah dan memiliki nilai maksimum. Grafik memotong sumbu Y di (0, c). Sumbu simetri x = −b/2a dan titik puncak P(−b/2a, −D/4a). Fungsi definit positif jika a > 0 dan D < 0, sedangkan definit negatif jika a < 0 dan D < 0. Persamaan fungsi kuadrat dapat disusun dari titik potong sumbu X, y = a(x − x₁)(x − x₂), atau dari titik puncak, y = a(x − xₚ)² + yₚ."
+      },
+      {
+        "judul": "Operasi Aljabar Fungsi",
+        "isi": "Operasi aljabar fungsi meliputi penjumlahan (f + g)(x) = f(x) + g(x), pengurangan (f − g)(x) = f(x) − g(x), serta kombinasi linear (af − bg)(x) = a·f(x) − b·g(x). Jika (f + g)(x) dan f(x) diketahui, fungsi g dapat dicari dengan g(x) = (f + g)(x) − f(x). Nilai operasi fungsi pada x = a diperoleh dengan menghitung nilai masing-masing fungsi terlebih dahulu, lalu melakukan operasi yang diminta."
+      },
+      {
+        "judul": "Fungsi Invers",
+        "isi": "Fungsi f memiliki invers f⁻¹ jika f merupakan fungsi bijektif atau korespondensi satu-satu, yaitu setiap anggota domain berpasangan dengan tepat satu anggota kodomain dan tidak ada nilai yang berulang. Invers fungsi linear f(x) = ax + b adalah f⁻¹(x) = (x − b)/a. Invers fungsi rasional f(x) = (ax + b)/(cx + d) adalah f⁻¹(x) = (−dx + b)/(cx − a) dengan syarat cx − a ≠ 0, sehingga x ≠ a/c. Untuk mencari nilai f⁻¹(k), selesaikan persamaan k = f(x)."
+      },
+      {
+        "judul": "Komposisi Fungsi & Invers Komposisi",
+        "isi": "Komposisi fungsi didefinisikan (f ∘ g)(x) = f(g(x)) dan (g ∘ f)(x) = g(f(x)); fungsi di sebelah kanan dikerjakan lebih dahulu. Pada himpunan pasangan berurutan, jika (a, b) ∈ g dan (b, c) ∈ f, maka (a, c) ∈ (f ∘ g). Jika (f ∘ g)(x) dan g(x) diketahui, misalkan p = g(x), nyatakan x = g⁻¹(p), lalu substitusikan ke (f ∘ g)(x). Sifat invers komposisi adalah (f ∘ g)⁻¹(x) = (g⁻¹ ∘ f⁻¹)(x)."
+      }
+    ],
+    "mindMap": {
+      "pusat": "Matematika",
+      "cabang": [
+        {
+          "judul": "Persamaan Kuadrat",
+          "topik": "Persamaan Kuadrat",
+          "anak": [
+            "Bentuk umum dan pemfaktoran",
+            "Rumus ABC",
+            "Jenis akar berdasarkan diskriminan",
+            "Jumlah dan hasil kali akar",
+            "Bentuk simetri akar",
+            "Menyusun persamaan kuadrat baru"
+          ]
+        },
+        {
+          "judul": "Fungsi Kuadrat",
+          "topik": "Fungsi Kuadrat",
+          "anak": [
+            "Arah bukaan parabola",
+            "Titik potong sumbu Y",
+            "Sumbu simetri dan titik puncak",
+            "Sifat definit positif dan definit negatif",
+            "Menyusun fungsi dari titik potong sumbu X",
+            "Menyusun fungsi dari titik puncak"
+          ]
+        },
+        {
+          "judul": "Operasi Aljabar Fungsi",
+          "topik": "Operasi Aljabar Fungsi",
+          "anak": [
+            "Penjumlahan (f + g)(x)",
+            "Pengurangan (f − g)(x)",
+            "Kombinasi linear (af − bg)(x)",
+            "Mencari fungsi pembentuk g(x)",
+            "Menghitung nilai operasi fungsi"
+          ]
+        },
+        {
+          "judul": "Fungsi Invers",
+          "topik": "Fungsi Invers",
+          "anak": [
+            "Syarat fungsi memiliki invers",
+            "Korespondensi satu-satu",
+            "Invers fungsi linear",
+            "Invers fungsi rasional",
+            "Daerah asal invers fungsi rasional",
+            "Menghitung nilai fungsi invers"
+          ]
+        },
+        {
+          "judul": "Komposisi Fungsi & Invers Komposisi",
+          "topik": "Komposisi Fungsi & Invers Komposisi",
+          "anak": [
+            "Definisi (f ∘ g)(x) dan (g ∘ f)(x)",
+            "Komposisi pada pasangan berurutan",
+            "Menentukan fungsi luar f(x)",
+            "Sifat invers komposisi",
+            "Invers fungsi komposisi"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "id": "matematika-fc-1",
+        "pertanyaan": "Apa bentuk umum persamaan kuadrat?",
+        "jawaban": "ax² + bx + c = 0 dengan a ≠ 0.",
+        "jenis": "Ringkasan"
+      },
+      {
+        "id": "matematika-fc-2",
+        "pertanyaan": "Bagaimana diskriminan menentukan jenis akar persamaan kuadrat?",
+        "jawaban": "D = b² − 4ac. Jika D > 0 akar real berbeda, D = 0 akar real kembar, dan D < 0 tidak memiliki akar real.",
+        "jenis": "Ringkasan"
+      },
+      {
+        "id": "matematika-fc-3",
+        "pertanyaan": "Bagaimana menentukan titik puncak fungsi kuadrat?",
+        "jawaban": "Titik puncak P(−b/2a, −D/4a) dengan D = b² − 4ac.",
+        "jenis": "Ringkasan"
+      },
+      {
+        "id": "matematika-fc-4",
+        "pertanyaan": "Kapan fungsi kuadrat bersifat definit positif atau definit negatif?",
+        "jawaban": "Definit positif jika a > 0 dan D < 0; definit negatif jika a < 0 dan D < 0.",
+        "jenis": "Ringkasan"
+      },
+      {
+        "id": "matematika-fc-5",
+        "pertanyaan": "Bagaimana mencari g(x) jika (f + g)(x) dan f(x) diketahui?",
+        "jawaban": "g(x) = (f + g)(x) − f(x).",
+        "jenis": "Ringkasan"
+      },
+      {
+        "id": "matematika-fc-6",
+        "pertanyaan": "Apa rumus kombinasi linear (af − bg)(x)?",
+        "jawaban": "(af − bg)(x) = a·f(x) − b·g(x).",
+        "jenis": "Ringkasan"
+      },
+      {
+        "id": "matematika-fc-7",
+        "pertanyaan": "Apa syarat suatu fungsi memiliki invers?",
+        "jawaban": "Fungsi harus bijektif atau berkorespondensi satu-satu.",
+        "jenis": "Ringkasan"
+      },
+      {
+        "id": "matematika-fc-8",
+        "pertanyaan": "Apa rumus invers fungsi linear f(x) = ax + b?",
+        "jawaban": "f⁻¹(x) = (x − b)/a.",
+        "jenis": "Ringkasan"
+      },
+      {
+        "id": "matematika-fc-9",
+        "pertanyaan": "Apa rumus invers fungsi rasional f(x) = (ax + b)/(cx + d)?",
+        "jawaban": "f⁻¹(x) = (−dx + b)/(cx − a) dengan x ≠ a/c.",
+        "jenis": "Ringkasan"
+      },
+      {
+        "id": "matematika-fc-10",
+        "pertanyaan": "Apa sifat invers komposisi fungsi?",
+        "jawaban": "(f ∘ g)⁻¹(x) = (g⁻¹ ∘ f⁻¹)(x).",
+        "jenis": "Ringkasan"
+      }
+    ],
+    "poinPenting": [
+      "Ubah persamaan ke bentuk baku ax² + bx + c = 0 sebelum menentukan nilai a, b, c atau menghitung diskriminan.",
+      "Periksa tanda a, nilai c, dan tanda diskriminan untuk menentukan arah bukaan, titik potong sumbu Y, serta jumlah titik potong sumbu X.",
+      "Gunakan g(x) = (f + g)(x) − f(x) untuk mencari fungsi pembentuk, lalu hitung nilai fungsi pada titik yang diminta secara terpisah.",
+      "Fungsi hanya memiliki invers jika berkorespondensi satu-satu; untuk fungsi rasional, tentukan juga syarat penyebut tidak nol.",
+      "Pada komposisi fungsi, kerjakan fungsi sebelah kanan terlebih dahulu dan ingat bahwa (f ∘ g)(x) umumnya tidak sama dengan (g ∘ f)(x)."
+    ],
+    "istilahPenting": [
+      {
+        "istilah": "Persamaan Kuadrat",
+        "arti": "Persamaan polinomial berderajat dua dengan bentuk umum ax² + bx + c = 0 dan a ≠ 0."
+      },
+      {
+        "istilah": "Diskriminan",
+        "arti": "Nilai D = b² − 4ac yang menentukan jenis akar persamaan kuadrat."
+      },
+      {
+        "istilah": "Fungsi Kuadrat",
+        "arti": "Fungsi berderajat dua yang grafiknya berbentuk parabola."
+      },
+      {
+        "istilah": "Sumbu Simetri",
+        "arti": "Garis x = −b/2a yang membagi parabola menjadi dua bagian simetris."
+      },
+      {
+        "istilah": "Fungsi Invers",
+        "arti": "Fungsi f⁻¹ yang membalik pasangan domain dan kodomain fungsi f."
+      },
+      {
+        "istilah": "Korespondensi Satu-satu",
+        "arti": "Relasi bijektif yang memasangkan setiap anggota domain dengan tepat satu anggota kodomain."
+      },
+      {
+        "istilah": "Komposisi Fungsi",
+        "arti": "Penggabungan dua fungsi dengan mensubstitusikan hasil satu fungsi ke fungsi lain."
+      }
+    ]
+  },
   "sejarah": {
     "status": "tersedia",
     "sumber": "Disusun dari PDF sumber: Ringkasan Materi & Latihan Soal Sejarah.txt.",
@@ -1504,6 +1699,578 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
 (function () {
   const bank = window.QUESTION_BANK || (window.QUESTION_BANK = {});
   const patches = {
+  "matematika": [
+    {
+      "id": "matematika-1",
+      "no": 1,
+      "topik": "Persamaan Kuadrat",
+      "subtopik": "Pemfaktoran",
+      "level": "Pilihan Ganda",
+      "question": "Akar-akar dari persamaan kuadrat x² − 7x + 12 = 0 adalah ....",
+      "options": {
+        "A": "x₁ = −3 atau x₂ = −4",
+        "B": "x₁ = 3 atau x₂ = 4",
+        "C": "x₁ = −2 atau x₂ = 6",
+        "D": "x₁ = 2 atau x₂ = −6",
+        "E": "x₁ = 1 atau x₂ = 12"
+      },
+      "answer": "B",
+      "explanation": "Kunci jawaban: B. x² − 7x + 12 = (x − 3)(x − 4), sehingga akar-akarnya adalah 3 dan 4.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-2",
+      "no": 2,
+      "topik": "Persamaan Kuadrat",
+      "subtopik": "Pemfaktoran",
+      "level": "Pilihan Ganda",
+      "question": "Himpunan penyelesaian dari persamaan kuadrat 2x² + 5x − 3 = 0 adalah ....",
+      "options": {
+        "A": "{−3, 1/2}",
+        "B": "{−1/2, 3}",
+        "C": "{−3, −1/2}",
+        "D": "{1/2, 3}",
+        "E": "{−2, 3/2}"
+      },
+      "answer": "A",
+      "explanation": "Kunci jawaban: A. 2x² + 5x − 3 = (2x − 1)(x + 3), sehingga x = 1/2 atau x = −3.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-3",
+      "no": 3,
+      "topik": "Persamaan Kuadrat",
+      "subtopik": "Jenis Akar",
+      "level": "Pilihan Ganda",
+      "question": "Diketahui persamaan (x + 2)² = 2x − 5. Setelah disederhanakan ke bentuk baku dan dihitung nilai diskriminannya, sifat akar-akar persamaan kuadrat tersebut adalah ....",
+      "options": {
+        "A": "memiliki dua akar real yang berbeda (D > 0)",
+        "B": "memiliki dua akar real yang kembar (D = 0)",
+        "C": "tidak memiliki akar real / imajiner (D < 0)",
+        "D": "memiliki dua akar rasional positif",
+        "E": "memiliki satu akar positif dan satu akar negatif"
+      },
+      "answer": "C",
+      "explanation": "Kunci jawaban: C. Bentuk bakunya x² + 2x + 9 = 0, sehingga D = 2² − 4(1)(9) = −32 < 0.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-4",
+      "no": 4,
+      "topik": "Persamaan Kuadrat",
+      "subtopik": "Simetri Akar",
+      "level": "Pilihan Ganda",
+      "question": "Jika x₁ dan x₂ adalah akar-akar dari persamaan kuadrat 2x² − 6x + 3 = 0, maka nilai dari 1/x₁ + 1/x₂ adalah ....",
+      "options": {
+        "A": "−2",
+        "B": "1/2",
+        "C": "2",
+        "D": "3",
+        "E": "6"
+      },
+      "answer": "C",
+      "explanation": "Kunci jawaban: C. x₁ + x₂ = 3 dan x₁x₂ = 3/2, sehingga 1/x₁ + 1/x₂ = (x₁ + x₂)/(x₁x₂) = 3/(3/2) = 2.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-5",
+      "no": 5,
+      "topik": "Persamaan Kuadrat",
+      "subtopik": "Simetri Akar",
+      "level": "Pilihan Ganda",
+      "question": "Diketahui akar-akar persamaan kuadrat x² − 5x + 4 = 0 adalah x₁ dan x₂. Nilai dari x₁² + x₂² adalah ....",
+      "options": {
+        "A": "13",
+        "B": "17",
+        "C": "21",
+        "D": "25",
+        "E": "33"
+      },
+      "answer": "B",
+      "explanation": "Kunci jawaban: B. x₁ + x₂ = 5 dan x₁x₂ = 4, sehingga x₁² + x₂² = 5² − 2(4) = 17.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-6",
+      "no": 6,
+      "topik": "Persamaan Kuadrat",
+      "subtopik": "Menyusun Persamaan Kuadrat Baru",
+      "level": "Pilihan Ganda",
+      "question": "Persamaan kuadrat baru yang memiliki akar-akar −3 dan 2/5 adalah ....",
+      "options": {
+        "A": "5x² + 13x − 6 = 0",
+        "B": "5x² − 13x − 6 = 0",
+        "C": "5x² + 13x + 6 = 0",
+        "D": "5x² − 17x + 6 = 0",
+        "E": "5x² + 17x − 6 = 0"
+      },
+      "answer": "A",
+      "explanation": "Kunci jawaban: A. Jumlah akar = −13/5 dan hasil kali akar = −6/5, sehingga persamaannya x² + (13/5)x − 6/5 = 0 atau 5x² + 13x − 6 = 0.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-7",
+      "no": 7,
+      "topik": "Persamaan Kuadrat",
+      "subtopik": "Menyusun Persamaan Kuadrat Baru",
+      "level": "Pilihan Ganda",
+      "question": "Persamaan kuadrat yang akar-akarnya 4 dan −6 adalah ....",
+      "options": {
+        "A": "x² − 2x − 24 = 0",
+        "B": "x² + 2x − 24 = 0",
+        "C": "x² + 2x + 24 = 0",
+        "D": "x² − 10x + 24 = 0",
+        "E": "x² + 10x − 24 = 0"
+      },
+      "answer": "B",
+      "explanation": "Kunci jawaban: B. (x − 4)(x + 6) = x² + 2x − 24 = 0.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-8",
+      "no": 8,
+      "topik": "Fungsi Kuadrat",
+      "subtopik": "Sifat Grafik dan Nilai Ekstrem",
+      "level": "Pilihan Ganda",
+      "question": "Perhatikan pernyataan-pernyataan mengenai fungsi kuadrat f(x) = x² − 4x + 7 berikut!\n(1) Grafik fungsi terbuka ke atas dan memiliki nilai minimum.\n(2) Nilai diskriminan fungsi tersebut adalah D = −12 (D < 0).\n(3) Fungsi tersebut bersifat definit negatif sehingga seluruh grafiknya di bawah sumbu X.\n(4) Nilai ekstrem (minimum) fungsi tersebut adalah 3.\nPernyataan yang benar ditunjukkan oleh nomor ....",
+      "options": {
+        "A": "(1), (2), dan (3)",
+        "B": "(1), (2), dan (4)",
+        "C": "(1), (3), dan (4)",
+        "D": "(2), (3), dan (4)",
+        "E": "semua benar"
+      },
+      "answer": "B",
+      "explanation": "Kunci jawaban: B. Grafik terbuka ke atas, D = 16 − 28 = −12, dan nilai minimum f(2) = 3. Fungsi tersebut definit positif, bukan definit negatif.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-9",
+      "no": 9,
+      "topik": "Fungsi Kuadrat",
+      "subtopik": "Sketsa Grafik",
+      "level": "Pilihan Ganda",
+      "question": "Ciri-ciri sketsa grafik yang paling tepat untuk fungsi kuadrat f(x) = x² + 2x − 8 adalah ....",
+      "options": {
+        "A": "parabola terbuka ke atas, memotong sumbu X di (−4, 0) dan (2, 0), serta memotong sumbu Y di (0, −8)",
+        "B": "parabola terbuka ke atas, memotong sumbu X di (4, 0) dan (−2, 0), serta memotong sumbu Y di (0, 8)",
+        "C": "parabola terbuka ke bawah, memotong sumbu X di (−4, 0) dan (2, 0), serta memotong sumbu Y di (0, −8)",
+        "D": "parabola terbuka ke atas dan tidak memotong sumbu X sama sekali",
+        "E": "parabola terbuka ke bawah dan menyinggung sumbu X di titik (2, 0)"
+      },
+      "answer": "A",
+      "explanation": "Kunci jawaban: A. f(x) = (x + 4)(x − 2), a > 0, dan f(0) = −8.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-10",
+      "no": 10,
+      "topik": "Fungsi Kuadrat",
+      "subtopik": "Sifat Grafik",
+      "level": "Pilihan Ganda",
+      "question": "Diketahui persamaan fungsi kuadrat y = 2x² − 8. Analisis sifat-sifat grafik fungsi kuadrat tersebut yang paling tepat adalah ....",
+      "options": {
+        "A": "terbuka ke bawah dengan sumbu simetri x = 2",
+        "B": "terbuka ke atas, sumbu simetri berimpit dengan sumbu Y (x = 0), dan titik puncak di (0, −8)",
+        "C": "terbuka ke atas, memotong sumbu X di (−4, 0) dan (4, 0)",
+        "D": "terbuka ke bawah dengan titik puncak di (0, 8)",
+        "E": "memiliki sifat definit positif di atas sumbu X"
+      },
+      "answer": "B",
+      "explanation": "Kunci jawaban: B. Karena a = 2 > 0, parabola terbuka ke atas; b = 0 sehingga sumbu simetri x = 0; titik puncaknya (0, −8).",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-11",
+      "no": 11,
+      "topik": "Fungsi Kuadrat",
+      "subtopik": "Sketsa Grafik",
+      "level": "Pilihan Ganda",
+      "question": "Ciri-ciri sketsa grafik yang paling sesuai untuk fungsi kuadrat f(x) = −x² + 4x − 3 adalah ....",
+      "options": {
+        "A": "parabola terbuka ke atas, memotong sumbu X di (1, 0) dan (3, 0), serta memotong sumbu Y di (0, 3)",
+        "B": "parabola terbuka ke bawah, memotong sumbu X di (1, 0) dan (3, 0), serta memotong sumbu Y di (0, −3)",
+        "C": "parabola terbuka ke bawah, memotong sumbu X di (−1, 0) dan (−3, 0), serta memotong sumbu Y di (0, −3)",
+        "D": "parabola terbuka ke atas dengan titik balik maksimum di (2, 1)",
+        "E": "parabola terbuka ke bawah dan berada seluruhnya di atas sumbu X"
+      },
+      "answer": "B",
+      "explanation": "Kunci jawaban: B. f(x) = −(x − 1)(x − 3), a < 0, dan f(0) = −3.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-12",
+      "no": 12,
+      "topik": "Fungsi Kuadrat",
+      "subtopik": "Titik Puncak",
+      "level": "Pilihan Ganda",
+      "question": "Koordinat titik puncak (titik balik) dari grafik fungsi kuadrat f(x) = x² − 6x + 5 adalah ....",
+      "options": {
+        "A": "(−3, −4)",
+        "B": "(3, −4)",
+        "C": "(3, 4)",
+        "D": "(6, 5)",
+        "E": "(−3, 32)"
+      },
+      "answer": "B",
+      "explanation": "Kunci jawaban: B. xₚ = −b/2a = 6/2 = 3 dan yₚ = f(3) = 9 − 18 + 5 = −4.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-13",
+      "no": 13,
+      "topik": "Fungsi Kuadrat",
+      "subtopik": "Menyusun Fungsi Kuadrat",
+      "level": "Pilihan Ganda",
+      "question": "Persamaan fungsi kuadrat yang grafiknya memotong sumbu X di titik (−1, 0) dan (3, 0) serta memotong sumbu Y di titik (0, −6) adalah ....",
+      "options": {
+        "A": "f(x) = 2x² − 4x − 6",
+        "B": "f(x) = 2x² + 4x − 6",
+        "C": "f(x) = x² − 2x − 3",
+        "D": "f(x) = −2x² + 4x − 6",
+        "E": "f(x) = 2x² − 4x + 6"
+      },
+      "answer": "A",
+      "explanation": "Kunci jawaban: A. f(x) = a(x + 1)(x − 3). Substitusi (0, −6) menghasilkan −6 = −3a, sehingga a = 2 dan f(x) = 2x² − 4x − 6.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-14",
+      "no": 14,
+      "topik": "Fungsi Kuadrat",
+      "subtopik": "Menyusun Fungsi Kuadrat",
+      "level": "Pilihan Ganda",
+      "question": "Suatu grafik fungsi kuadrat memiliki titik balik (2, −1) dan melalui titik (0, 3). Persamaan fungsi kuadrat tersebut adalah ....",
+      "options": {
+        "A": "f(x) = x² − 4x + 3",
+        "B": "f(x) = x² + 4x + 3",
+        "C": "f(x) = x² − 4x − 3",
+        "D": "f(x) = 2x² − 8x + 3",
+        "E": "f(x) = −x² + 4x + 3"
+      },
+      "answer": "A",
+      "explanation": "Kunci jawaban: A. f(x) = a(x − 2)² − 1. Substitusi (0, 3) menghasilkan 3 = 4a − 1, sehingga a = 1 dan f(x) = x² − 4x + 3.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-15",
+      "no": 15,
+      "topik": "Operasi Aljabar Fungsi",
+      "subtopik": "Penjumlahan Fungsi",
+      "level": "Pilihan Ganda",
+      "question": "Diketahui fungsi linear f(x) = 3x − 5 dan g(x) = 2x + 9. Rumus fungsi hasil penjumlahan (f + g)(x) adalah ....",
+      "options": {
+        "A": "x − 14",
+        "B": "5x + 4",
+        "C": "5x − 4",
+        "D": "6x − 45",
+        "E": "5x + 14"
+      },
+      "answer": "B",
+      "explanation": "Kunci jawaban: B. (f + g)(x) = (3x − 5) + (2x + 9) = 5x + 4.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-16",
+      "no": 16,
+      "topik": "Operasi Aljabar Fungsi",
+      "subtopik": "Nilai Operasi Fungsi",
+      "level": "Pilihan Ganda",
+      "question": "Diketahui f(x) = x² + 2x − 1 dan g(x) = 4x − 3. Nilai dari (f + g)(3) adalah ....",
+      "options": {
+        "A": "19",
+        "B": "23",
+        "C": "25",
+        "D": "27",
+        "E": "31"
+      },
+      "answer": "B",
+      "explanation": "Kunci jawaban: B. f(3) = 14 dan g(3) = 9, sehingga (f + g)(3) = 14 + 9 = 23.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-17",
+      "no": 17,
+      "topik": "Operasi Aljabar Fungsi",
+      "subtopik": "Mencari Fungsi Pembentuk",
+      "level": "Pilihan Ganda",
+      "question": "Diketahui (f + g)(x) = 5x² − 3x + 8 dan f(x) = 2x² + x − 4. Rumus fungsi g(x) adalah ....",
+      "options": {
+        "A": "3x² − 4x + 12",
+        "B": "3x² − 2x + 4",
+        "C": "7x² − 2x + 4",
+        "D": "3x² + 4x − 12",
+        "E": "3x² − 4x + 4"
+      },
+      "answer": "A",
+      "explanation": "Kunci jawaban: A. g(x) = (5x² − 3x + 8) − (2x² + x − 4) = 3x² − 4x + 12.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-18",
+      "no": 18,
+      "topik": "Operasi Aljabar Fungsi",
+      "subtopik": "Kombinasi Linear Fungsi",
+      "level": "Pilihan Ganda",
+      "question": "Diketahui f(x) = 4x − 1 dan g(x) = x² + 2. Nilai dari (3f − 2g)(2) adalah ....",
+      "options": {
+        "A": "5",
+        "B": "9",
+        "C": "13",
+        "D": "21",
+        "E": "33"
+      },
+      "answer": "B",
+      "explanation": "Kunci jawaban: B. f(2) = 7 dan g(2) = 6, sehingga 3f(2) − 2g(2) = 21 − 12 = 9.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-19",
+      "no": 19,
+      "topik": "Fungsi Invers",
+      "subtopik": "Syarat Fungsi Memiliki Invers",
+      "level": "Pilihan Ganda",
+      "question": "Di antara himpunan pasangan berurutan berikut, relasi/fungsi yang memiliki fungsi invers (merupakan korespondensi satu-satu) adalah ....",
+      "options": {
+        "A": "{(1, a), (2, b), (3, a), (4, c)}",
+        "B": "{(1, a), (1, b), (2, c), (3, d)}",
+        "C": "{(1, c), (2, a), (3, d), (4, b)}",
+        "D": "{(1, b), (2, b), (3, b), (4, b)}",
+        "E": "{(2, a), (3, b), (2, c), (4, d)}"
+      },
+      "answer": "C",
+      "explanation": "Kunci jawaban: C. Setiap nilai domain dan kodomain muncul tepat satu kali, sehingga relasinya berkorespondensi satu-satu.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-20",
+      "no": 20,
+      "topik": "Fungsi Invers",
+      "subtopik": "Invers Fungsi Linear",
+      "level": "Pilihan Ganda",
+      "question": "Rumus fungsi invers f⁻¹(x) dari fungsi linear f(x) = 4x − 7 adalah ....",
+      "options": {
+        "A": "f⁻¹(x) = (x − 7)/4",
+        "B": "f⁻¹(x) = (x + 7)/4",
+        "C": "f⁻¹(x) = (7 − x)/4",
+        "D": "f⁻¹(x) = 4x + 7",
+        "E": "f⁻¹(x) = (x + 4)/7"
+      },
+      "answer": "B",
+      "explanation": "Kunci jawaban: B. Misalkan y = 4x − 7, maka x = (y + 7)/4 sehingga f⁻¹(x) = (x + 7)/4.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-21",
+      "no": 21,
+      "topik": "Fungsi Invers",
+      "subtopik": "Invers Fungsi Rasional",
+      "level": "Pilihan Ganda",
+      "question": "Diketahui fungsi rasional f(x) = (2x + 5)/(3x − 4) dengan x ≠ 4/3. Rumus fungsi invers f⁻¹(x) beserta daerah asalnya adalah ....",
+      "options": {
+        "A": "f⁻¹(x) = (4x + 5)/(3x − 2), dengan x ≠ 2/3",
+        "B": "f⁻¹(x) = (−4x + 5)/(3x − 2), dengan x ≠ 2/3",
+        "C": "f⁻¹(x) = (4x − 5)/(3x + 2), dengan x ≠ −2/3",
+        "D": "f⁻¹(x) = (3x + 5)/(2x − 4), dengan x ≠ 2",
+        "E": "f⁻¹(x) = (4x + 5)/(3x + 2), dengan x ≠ −2/3"
+      },
+      "answer": "A",
+      "explanation": "Kunci jawaban: A. f⁻¹(x) = (−dx + b)/(cx − a) = (4x + 5)/(3x − 2) dengan x ≠ 2/3.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-22",
+      "no": 22,
+      "topik": "Fungsi Invers",
+      "subtopik": "Nilai Fungsi Invers",
+      "level": "Pilihan Ganda",
+      "question": "Diketahui fungsi f(x) = (5x − 2)/(x + 1) dengan x ≠ −1. Nilai dari f⁻¹(3) adalah ....",
+      "options": {
+        "A": "−5/2",
+        "B": "−1/2",
+        "C": "1/2",
+        "D": "5/2",
+        "E": "4"
+      },
+      "answer": "D",
+      "explanation": "Kunci jawaban: D. Selesaikan 3 = (5x − 2)/(x + 1), sehingga 3x + 3 = 5x − 2 dan x = 5/2.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-23",
+      "no": 23,
+      "topik": "Komposisi Fungsi & Invers Komposisi",
+      "subtopik": "Komposisi Pasangan Berurutan",
+      "level": "Pilihan Ganda",
+      "question": "Diketahui fungsi f = {(1, 4), (2, 6), (3, 8), (4, 10)} dan g = {(0, 1), (1, 3), (2, 2), (3, 4)}. Himpunan pasangan berurutan dari komposisi fungsi (f ∘ g) adalah ....",
+      "options": {
+        "A": "{(0, 4), (1, 8), (2, 6), (3, 10)}",
+        "B": "{(0, 1), (1, 4), (2, 6), (3, 8)}",
+        "C": "{(1, 3), (2, 2), (3, 4), (4, 1)}",
+        "D": "{(0, 6), (1, 4), (2, 10), (3, 8)}",
+        "E": "{(1, 10), (2, 8), (3, 6), (4, 4)}"
+      },
+      "answer": "A",
+      "explanation": "Kunci jawaban: A. g(0) = 1 dan f(1) = 4; g(1) = 3 dan f(3) = 8; g(2) = 2 dan f(2) = 6; g(3) = 4 dan f(4) = 10.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-24",
+      "no": 24,
+      "topik": "Komposisi Fungsi & Invers Komposisi",
+      "subtopik": "Rumus Komposisi Fungsi",
+      "level": "Pilihan Ganda",
+      "question": "Diketahui fungsi linear f(x) = 2x − 3 dan fungsi kuadrat g(x) = x² + 4x − 1. Rumus fungsi komposisi (f ∘ g)(x) adalah ....",
+      "options": {
+        "A": "2x² + 8x − 5",
+        "B": "2x² + 8x − 4",
+        "C": "4x² − 4x − 4",
+        "D": "2x² + 4x − 4",
+        "E": "4x² − 12x + 8"
+      },
+      "answer": "A",
+      "explanation": "Kunci jawaban: A. (f ∘ g)(x) = 2(x² + 4x − 1) − 3 = 2x² + 8x − 5.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-25",
+      "no": 25,
+      "topik": "Komposisi Fungsi & Invers Komposisi",
+      "subtopik": "Nilai Komposisi Fungsi",
+      "level": "Pilihan Ganda",
+      "question": "Diketahui f(x) = 3x + 2 dan g(x) = x² − 5. Nilai dari (g ∘ f)(1) adalah ....",
+      "options": {
+        "A": "−10",
+        "B": "5",
+        "C": "14",
+        "D": "20",
+        "E": "25"
+      },
+      "answer": "D",
+      "explanation": "Kunci jawaban: D. f(1) = 5, sehingga (g ∘ f)(1) = g(5) = 25 − 5 = 20.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-26",
+      "no": 26,
+      "topik": "Komposisi Fungsi & Invers Komposisi",
+      "subtopik": "Invers Komposisi Fungsi",
+      "level": "Pilihan Ganda",
+      "question": "Diketahui f(x) = (x + 1)/(x − 2) (x ≠ 2) dan g(x) = x + 3. Rumus invers fungsi komposisi (f ∘ g)⁻¹(x) adalah ....",
+      "options": {
+        "A": "(x + 4)/(x − 1), dengan x ≠ 1",
+        "B": "(x − 4)/(x − 1), dengan x ≠ 1",
+        "C": "(−x + 4)/(x − 1), dengan x ≠ 1",
+        "D": "(x + 4)/(x + 1), dengan x ≠ −1",
+        "E": "(4x − 1)/(x − 1), dengan x ≠ 1"
+      },
+      "answer": "C",
+      "explanation": "Kunci jawaban: C. (f ∘ g)(x) = (x + 4)/(x + 1), sehingga inversnya f⁻¹ komposisi adalah (−x + 4)/(x − 1) dengan x ≠ 1.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-27",
+      "no": 27,
+      "topik": "Komposisi Fungsi & Invers Komposisi",
+      "subtopik": "Nilai Komposisi Fungsi",
+      "level": "Pilihan Ganda",
+      "question": "Diketahui f(x) = 2x − 1 dan g(x) = (3x + 2)/(x − 1) (x ≠ 1). Nilai dari (f ∘ g)(3) adalah ....",
+      "options": {
+        "A": "9",
+        "B": "10",
+        "C": "11",
+        "D": "12",
+        "E": "15"
+      },
+      "answer": "B",
+      "explanation": "Kunci jawaban: B. g(3) = 11/2, sehingga f(g(3)) = 2(11/2) − 1 = 10.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-28",
+      "no": 28,
+      "topik": "Komposisi Fungsi & Invers Komposisi",
+      "subtopik": "Rumus Komposisi Fungsi",
+      "level": "Pilihan Ganda",
+      "question": "Diketahui fungsi f(x) = 3x − 4 dan g(x) = 2x + 5. Rumus fungsi komposisi (g ∘ f)(x) adalah ....",
+      "options": {
+        "A": "6x + 11",
+        "B": "6x − 3",
+        "C": "6x − 13",
+        "D": "6x + 1",
+        "E": "5x + 1"
+      },
+      "answer": "B",
+      "explanation": "Kunci jawaban: B. (g ∘ f)(x) = 2(3x − 4) + 5 = 6x − 3.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-29",
+      "no": 29,
+      "topik": "Komposisi Fungsi & Invers Komposisi",
+      "subtopik": "Menentukan Fungsi Luar",
+      "level": "Pilihan Ganda",
+      "question": "Diketahui komposisi fungsi (f ∘ g)(x) = x² + 4x + 5 dan g(x) = x + 2. Rumus fungsi f(x) adalah ....",
+      "options": {
+        "A": "f(x) = x² + 1",
+        "B": "f(x) = x² − 1",
+        "C": "f(x) = x² + 2x + 1",
+        "D": "f(x) = x² + 9",
+        "E": "f(x) = x² − 4x + 5"
+      },
+      "answer": "A",
+      "explanation": "Kunci jawaban: A. Misalkan p = x + 2, maka x = p − 2 dan f(p) = (p − 2)² + 4(p − 2) + 5 = p² + 1.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "matematika-30",
+      "no": 30,
+      "topik": "Komposisi Fungsi & Invers Komposisi",
+      "subtopik": "Invers Komposisi Fungsi",
+      "level": "Pilihan Ganda",
+      "question": "Diketahui f(x) = 2x + 1 dan g(x) = 3x − 2. Rumus invers dari fungsi komposisi (f ∘ g)⁻¹(x) adalah ....",
+      "options": {
+        "A": "(x + 3)/6",
+        "B": "(x − 3)/6",
+        "C": "(x + 1)/6",
+        "D": "(x − 1)/6",
+        "E": "(6x + 3)/5"
+      },
+      "answer": "A",
+      "explanation": "Kunci jawaban: A. (f ∘ g)(x) = 6x − 3, sehingga inversnya (x + 3)/6.",
+      "hints": [],
+      "keyTerms": []
+    }
+  ],
   "sejarah": [
     {
         "id": "sejarah-1",

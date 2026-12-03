@@ -334,85 +334,83 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
   },
   "bahasa-inggris": {
     "status": "tersedia",
-    "sumber": "Disusun dari PDF sumber: Ringkasan Materi & Latihan Soal Bahasa Inggris Kelas XI.txt.",
+    "sumber": "Disusun dari PDF sumber: Ringkasan Materi & Latihan Soal Bahasa Inggris Kelas XI Semester Gasal.pdf.",
     "topik": [
-      "Listening Comprehension",
-      "Asking and Giving Opinion",
-      "Passive Voice",
-      "Hortatory Exposition",
-      "Analytical Exposition"
+      "Expressing Opinions, Agreement, and Disagreement",
+      "Analytical Exposition Text",
+      "Hortatory Exposition Text",
+      "Digital Literacy & Social Media Ethics (Netiquette)"
     ],
     "materiRingkas": [
       {
-        "judul": "Listening Comprehension",
-        "isi": "Pada bagian menyimak, peserta didik menangkap konteks pembicaraan, tujuan penutur, dan hubungan antarungkapan. Respons yang dipilih harus alami, sopan, dan sesuai situasi, misalnya menawarkan bantuan, memberi saran, menyampaikan keluhan, atau mengajak bekerja sama. Perhatikan juga makna tersurat dan tersirat dari audio cue."
+        "judul": "Expressing Opinions, Agreement, and Disagreement",
+        "topik": "Expressing Opinions, Agreement, and Disagreement",
+        "isi": "Fungsi sosialnya adalah menyampaikan sudut pandang, gagasan, atau penilaian terhadap suatu isu aktual secara santun dalam diskusi maupun interaksi sehari-hari. Asking for Opinion: What do you think about...?, What is your point of view on...?, How do you feel about...?, Do you have any thoughts on...? Giving Opinion: In my opinion,..., From my perspective,..., I strongly believe that..., As far as I am concerned,..., It seems to me that... Agreeing: I couldn't agree more., That's a valid point., I am entirely on your side. Disagreeing Politely: I see your point, however..., I respectfully disagree because..., Not necessarily, because..., I'm afraid I have a different view on that."
       },
       {
-        "judul": "Asking and Giving Opinion",
-        "isi": "Ungkapan meminta pendapat antara lain What do you think about...?, What is your opinion on...?, dan How do you feel about...?. Ungkapan memberi pendapat meliputi In my opinion, I personally think that, From my point of view, dan I believe that. Respons setuju atau tidak setuju harus santun, misalnya I couldn't agree more atau I see your point, but..."
+        "judul": "Analytical Exposition Text",
+        "topik": "Analytical Exposition Text",
+        "isi": "Tujuan komunikatifnya adalah meyakinkan pembaca atau pendengar bahwa suatu topik atau fenomena penting untuk diperhatikan lewat argumen logis dari satu sudut pandang. Struktur teksnya Thesis (memperkenalkan topik dan posisi penulis), Arguments (alasan, fakta, data, atau bukti pendukung), dan Reiteration (menegaskan kembali posisi penulis, biasanya ditandai In conclusion, Therefore, atau Based on the arguments above). Ciri bahasanya: Simple Present Tense, mental verbs (believe, realize, consider, assume), causal conjunctions (because, consequently, due to, therefore, as a result), dan internal conjunctions pengurut argumen (firstly, furthermore, in addition, moreover)."
       },
       {
-        "judul": "Passive Voice",
-        "isi": "Kalimat pasif dipakai ketika fokus berada pada objek yang dikenai tindakan. Pola umumnya adalah Subject + to be sesuai tense + Past Participle + by Agent. Simple Present memakai is/am/are + V3, Simple Past memakai was/were + V3, sedangkan modal memakai modal + be + V3."
+        "judul": "Hortatory Exposition Text",
+        "topik": "Hortatory Exposition Text",
+        "isi": "Tujuan komunikatifnya adalah membujuk atau memengaruhi pembaca agar melakukan atau tidak melakukan suatu tindakan tertentu. Struktur teksnya Thesis (pengenalan isu dan pandangan penulis), Arguments (alasan logis mengapa tindakan perlu dilakukan atau dihindari), dan Recommendation (saran, ajakan, atau rekomendasi konkret). Recommendation menjadi pembeda utama dengan Analytical Exposition yang diakhiri Reiteration. Ciri bahasanya: Simple Present Tense, modal auxiliaries (should, must, ought to, had better), Passive Voice, dan action verbs."
       },
       {
-        "judul": "Hortatory Exposition",
-        "isi": "Teks Hortatory Exposition bertujuan meyakinkan pembaca bahwa sesuatu seharusnya atau tidak seharusnya dilakukan. Strukturnya terdiri atas Thesis, Arguments, dan Recommendation yang sering ditandai should, must, atau ought to. Teks ini sering memakai konteks keselamatan kerja dan dapat memuat soal MCMA dengan dua jawaban benar."
-      },
-      {
-        "judul": "Analytical Exposition",
-        "isi": "Teks Analytical Exposition bertujuan meyakinkan pembaca bahwa suatu topik penting diperhatikan tanpa ajakan tindakan. Strukturnya terdiri atas Thesis, Arguments, dan Reiteration. Tema yang sering muncul meliputi manfaat pembelajaran daring, penguasaan bahasa Inggris bagi siswa vokasi, dan pemanfaatan teknologi modern."
+        "judul": "Digital Literacy & Social Media Ethics (Netiquette)",
+        "topik": "Digital Literacy & Social Media Ethics (Netiquette)",
+        "isi": "Konsep utamanya adalah kemampuan mengevaluasi informasi digital secara kritis, menghindari hoaks dan clickbait, melindungi digital footprint serta data pribadi, dan menerapkan etika berkomunikasi di ruang siber. Kosakata kunci: credible source, fact-checking, cyberbullying, phishing, echo chamber, dan two-factor authentication. Netiquette mengutamakan penghormatan terhadap pendapat orang lain, bahasa yang sopan dan konstruktif, serta tidak menyebarkan informasi yang belum diverifikasi."
       }
     ],
     "mindMap": {
-      "pusat": "Bahasa Inggris",
+      "pusat": "Bahasa Inggris Kelas XI",
       "cabang": [
         {
-          "judul": "Transactional Dialogues",
-          "topik": "Listening Comprehension",
+          "judul": "Expressing Opinion",
+          "topik": "Expressing Opinions, Agreement, and Disagreement",
           "anak": [
-            "Listening Comprehension (Audio)",
-            "Asking & Giving Opinion",
-            "Agreeing & Disagreeing Politely",
-            "Memilih respons tepat sesuai konteks percakapan",
-            "Melengkapi dialog rumpang tentang pendapat",
-            "Memahami makna tersurat & tersirat dialog"
-          ]
-        },
-        {
-          "judul": "Grammar: Passive Voice",
-          "topik": "Passive Voice",
-          "anak": [
-            "Rumus Dasar (to be + V3)",
-            "Kesesuaian Tense & Subjek",
-            "Transformasi Aktif ke Pasif",
-            "Mengidentifikasi bentuk to be + V3 yang tepat",
-            "Menganalisis kesalahan struktur kalimat pasif",
-            "Mengubah kalimat aktif Simple Present menjadi pasif"
-          ]
-        },
-        {
-          "judul": "Hortatory Exposition",
-          "topik": "Hortatory Exposition",
-          "anak": [
-            "Struktur: Thesis–Arguments– Recommendation",
-            "Tujuan Komunikatif (Persuasi)",
-            "Konteks Dunia Teknik / K3",
-            "Informasi tersurat & kosakata penting",
-            "Analisis argumen & rekomendasi penulis",
-            "Soal MCMA (memilih 2 jawaban benar)"
+            "Asking for Opinion",
+            "Giving Opinion",
+            "Agreeing & Polite Disagreeing",
+            "In my perspective, I strongly believe",
+            "I couldn't agree more",
+            "I see your point, however..."
           ]
         },
         {
           "judul": "Analytical Exposition",
-          "topik": "Analytical Exposition",
+          "topik": "Analytical Exposition Text",
           "anak": [
-            "Struktur: Thesis–Arguments– Reiteration",
-            "Tema: Online Learning, Bahasa Inggris Vokasi, & Teknologi",
-            "Informasi Tersurat & Tersirat",
-            "Ide pokok, alasan pendukung, & simpulan penulis",
-            "Manfaat bahasa Inggris & pembelajaran daring bagi SMK",
-            "Soal MCMA (No. 37–38) & inferensi tersirat"
+            "Thesis (Posisi penulis)",
+            "Arguments (Fakta & alasan)",
+            "Reiteration (Penegasan ulang)",
+            "Simple Present Tense",
+            "Firstly, Furthermore, Therefore",
+            "Mental verbs (believe, realize)"
+          ]
+        },
+        {
+          "judul": "Hortatory Exposition",
+          "topik": "Hortatory Exposition Text",
+          "anak": [
+            "Thesis (Pernyataan isu)",
+            "Arguments (Alasan pendukung)",
+            "Recommendation (Saran/ajakan)",
+            "Modal verbs: should, must, ought to",
+            "Persuasive tone (It is crucial that...)",
+            "Passive voice & action verbs"
+          ]
+        },
+        {
+          "judul": "Digital Literacy",
+          "topik": "Digital Literacy & Social Media Ethics (Netiquette)",
+          "anak": [
+            "Fact-Checking & Anti-Hoax",
+            "Digital Footprint & Privacy",
+            "Cyber Ethics (Netiquette)",
+            "Credible, verify, phishing, footprint",
+            "Cyberbullying, plagiarism, privacy"
           ]
         }
       ]
@@ -420,102 +418,156 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
     "flashcards": [
       {
         "id": "bahasa-inggris-fc-1",
-        "pertanyaan": "Apa yang dimaksud dengan Listening Comprehension?",
-        "jawaban": "Pada bagian menyimak, peserta didik menangkap konteks pembicaraan, tujuan penutur, dan hubungan antarungkapan.",
-        "jenis": "Ringkasan"
+        "topik": "Expressing Opinions, Agreement, and Disagreement",
+        "pertanyaan": "Apa fungsi sosial expressing opinions, agreement, and disagreement?",
+        "jawaban": "Menyampaikan sudut pandang, gagasan, atau penilaian terhadap suatu isu aktual secara santun dalam diskusi maupun interaksi sehari-hari.",
+        "jenis": "Fungsi Sosial"
       },
       {
         "id": "bahasa-inggris-fc-2",
-        "pertanyaan": "Apa poin penting dalam Listening Comprehension?",
-        "jawaban": "Respons yang dipilih harus alami, sopan, dan sesuai situasi, misalnya menawarkan bantuan, memberi saran, menyampaikan keluhan, atau mengajak bekerja sama.",
-        "jenis": "Ringkasan"
+        "topik": "Expressing Opinions, Agreement, and Disagreement",
+        "pertanyaan": "Apa ungkapan untuk meminta pendapat?",
+        "jawaban": "What do you think about...?, What is your point of view on...?, How do you feel about...?, dan Do you have any thoughts on...?",
+        "jenis": "Ungkapan"
       },
       {
         "id": "bahasa-inggris-fc-3",
-        "pertanyaan": "Apa yang dimaksud dengan Asking and Giving Opinion?",
-        "jawaban": "Ungkapan meminta pendapat antara lain What do you think about...?, What is your opinion on...?, dan How do you feel about...?.",
-        "jenis": "Ringkasan"
+        "topik": "Expressing Opinions, Agreement, and Disagreement",
+        "pertanyaan": "Apa ungkapan setuju dan tidak setuju secara santun?",
+        "jawaban": "Setuju: I couldn't agree more., That's a valid point., I am entirely on your side. Tidak setuju santun: I see your point, however..., I respectfully disagree because..., I'm afraid I have a different view on that.",
+        "jenis": "Ungkapan"
       },
       {
         "id": "bahasa-inggris-fc-4",
-        "pertanyaan": "Apa poin penting dalam Asking and Giving Opinion?",
-        "jawaban": "Ungkapan memberi pendapat meliputi In my opinion, I personally think that, From my point of view, dan I believe that.",
-        "jenis": "Ringkasan"
+        "topik": "Analytical Exposition Text",
+        "pertanyaan": "Apa tujuan komunikatif Analytical Exposition Text?",
+        "jawaban": "Meyakinkan pembaca bahwa suatu topik atau fenomena penting diperhatikan dengan memaparkan argumen logis dari satu sudut pandang.",
+        "jenis": "Tujuan Teks"
       },
       {
         "id": "bahasa-inggris-fc-5",
-        "pertanyaan": "Apa yang dimaksud dengan Passive Voice?",
-        "jawaban": "Kalimat pasif dipakai ketika fokus berada pada objek yang dikenai tindakan.",
-        "jenis": "Ringkasan"
+        "topik": "Analytical Exposition Text",
+        "pertanyaan": "Apa struktur Analytical Exposition Text?",
+        "jawaban": "Thesis, Arguments, dan Reiteration. Reiteration menegaskan kembali posisi penulis di akhir teks.",
+        "jenis": "Struktur"
       },
       {
         "id": "bahasa-inggris-fc-6",
-        "pertanyaan": "Apa poin penting dalam Passive Voice?",
-        "jawaban": "Pola umumnya adalah Subject + to be sesuai tense + Past Participle + by Agent.",
-        "jenis": "Ringkasan"
+        "topik": "Analytical Exposition Text",
+        "pertanyaan": "Apa ciri bahasa Analytical Exposition Text?",
+        "jawaban": "Simple Present Tense, mental verbs (believe, realize, consider, assume), causal conjunctions (because, consequently, due to, therefore), dan pengurut argumen (firstly, furthermore, moreover).",
+        "jenis": "Ciri Bahasa"
       },
       {
         "id": "bahasa-inggris-fc-7",
-        "pertanyaan": "Apa yang dimaksud dengan Hortatory Exposition?",
-        "jawaban": "Teks Hortatory Exposition bertujuan meyakinkan pembaca bahwa sesuatu seharusnya atau tidak seharusnya dilakukan.",
-        "jenis": "Ringkasan"
+        "topik": "Hortatory Exposition Text",
+        "pertanyaan": "Apa tujuan komunikatif Hortatory Exposition Text?",
+        "jawaban": "Membujuk atau memengaruhi pembaca agar melakukan atau tidak melakukan suatu tindakan tertentu.",
+        "jenis": "Tujuan Teks"
       },
       {
         "id": "bahasa-inggris-fc-8",
-        "pertanyaan": "Apa poin penting dalam Hortatory Exposition?",
-        "jawaban": "Strukturnya terdiri atas Thesis, Arguments, dan Recommendation yang sering ditandai should, must, atau ought to.",
-        "jenis": "Ringkasan"
+        "topik": "Hortatory Exposition Text",
+        "pertanyaan": "Apa pembeda Hortatory dan Analytical Exposition?",
+        "jawaban": "Hortatory Exposition diakhiri Recommendation berisi saran atau ajakan, sedangkan Analytical Exposition diakhiri Reiteration berisi penegasan ulang pendapat.",
+        "jenis": "Perbandingan"
       },
       {
         "id": "bahasa-inggris-fc-9",
-        "pertanyaan": "Apa yang dimaksud dengan Analytical Exposition?",
-        "jawaban": "Teks Analytical Exposition bertujuan meyakinkan pembaca bahwa suatu topik penting diperhatikan tanpa ajakan tindakan.",
-        "jenis": "Ringkasan"
+        "topik": "Hortatory Exposition Text",
+        "pertanyaan": "Modal verbs apa yang sering dipakai dalam Hortatory Exposition?",
+        "jawaban": "Should, must, ought to, dan had better, disertai passive voice serta action verbs.",
+        "jenis": "Ciri Bahasa"
       },
       {
         "id": "bahasa-inggris-fc-10",
-        "pertanyaan": "Apa poin penting dalam Analytical Exposition?",
-        "jawaban": "Strukturnya terdiri atas Thesis, Arguments, dan Reiteration.",
-        "jenis": "Ringkasan"
+        "topik": "Digital Literacy & Social Media Ethics (Netiquette)",
+        "pertanyaan": "Apa yang dimaksud digital literacy?",
+        "jawaban": "Kemampuan mengevaluasi informasi digital secara kritis, menghindari hoaks dan clickbait, serta melindungi jejak digital dan data pribadi.",
+        "jenis": "Kosakata Kunci"
+      },
+      {
+        "id": "bahasa-inggris-fc-11",
+        "topik": "Digital Literacy & Social Media Ethics (Netiquette)",
+        "pertanyaan": "Apa yang dimaksud digital footprint?",
+        "jawaban": "Jejak data atau riwayat aktivitas seseorang di internet yang bersifat permanen dan memengaruhi reputasi.",
+        "jenis": "Kosakata Kunci"
+      },
+      {
+        "id": "bahasa-inggris-fc-12",
+        "topik": "Digital Literacy & Social Media Ethics (Netiquette)",
+        "pertanyaan": "Apa contoh praktik netiquette yang baik?",
+        "jawaban": "Menghormati pendapat orang lain, memakai bahasa sopan dan konstruktif, serta tidak menyebarkan informasi yang belum diverifikasi.",
+        "jenis": "Etika Digital"
       }
     ],
     "poinPenting": [
-      "Perbedaan Hortatory vs Analytical: Perhatikan paragraf terakhir! Jika berisi saran/anjakan menggunakan kata should, must, ought to, let's, teks tersebut adalah Hortatory Exposition (tujuannya: to persuade the readers that something should or should not be done). Jika hanya menegaskan ulang pendapat, teks tersebut adalah Analytical Exposition.",
-      "Cek Subjek & Tense pada Passive Voice: Pastikan to be cocok dengan jumlah subjek baru (tunggal: is/was; jamak: are/were) dan kata kerja utamanya sudah berubah menjadi Verb 3.",
-      "Perhatikan Soal MCMA (Nomor 26, 27, 28, 37, dan 38): Sesuai kisi-kisi, lima nomor tersebut memerlukan 2 jawaban yang benar. Cocokkan setiap pernyataan dengan fakta yang ada di dalam teks bacaan."
+      "Bedakan Tujuan Teks Eksposisi: jika paragraf terakhir berisi ringkasan atau penegasan pendapat (Thus, it is clear that...), teks tersebut adalah Analytical Exposition. Jika paragraf terakhir berisi saran atau ajakan (Therefore, students should...), teks tersebut adalah Hortatory Exposition.",
+      "Perhatikan Kata Hubung (Conjunctions): bedakan konjungsi yang diikuti klausa atau kalimat (because, although) dengan yang diikuti frasa benda (because of, due to, despite).",
+      "Identifikasi Ide Pokok & Informasi Tersirat: baca kalimat pertama dan terakhir setiap paragraf untuk menemukan main idea dengan cepat sebelum membaca opsi jawaban secara detail.",
+      "Analytical Exposition diakhiri Reiteration, sedangkan Hortatory Exposition diakhiri Recommendation yang berisi saran tindakan yang harus dilakukan pembaca.",
+      "Dalam Digital Literacy, selalu lakukan fact-checking sebelum membagikan informasi, lindungi data pribadi, dan terapkan netiquette agar jejak digital tetap positif."
     ],
     "istilahPenting": [
       {
-        "istilah": "Asking & Giving Opinion",
-        "arti": "Ungkapan untuk menanyakan dan menyampaikan pandangan pribadi dalam diskusi maupun percakapan sehari-hari."
-      },
-      {
-        "istilah": "Passive Voice",
-        "arti": "Konstruksi kalimat yang menempatkan objek tindakan sebagai subjek kalimat dengan pola to be + Verb 3."
-      },
-      {
-        "istilah": "Past Participle (V3)",
-        "arti": "Bentuk kata kerja ketiga (contoh: repaired, written, checked, produced) yang wajib digunakan dalam kalimat pasif."
-      },
-      {
-        "istilah": "Hortatory Exposition",
-        "arti": "Teks eksposisi yang diakhiri dengan Recommendation (saran/ajakan agar pembaca melakukan atau tidak melakukan sesuatu)."
-      },
-      {
-        "istilah": "Analytical Exposition",
-        "arti": "Teks eksposisi yang diakhiri dengan Reiteration (penegasan ulang tesis/pendapat penulis tanpa ajakan tindakan)."
-      },
-      {
+        "topik": "Analytical Exposition Text",
         "istilah": "Thesis Statement",
-        "arti": "Paragraf pembuka pada teks eksposisi yang memperkenalkan topik dan menyatakan sudut pandang utama penulis."
+        "arti": "Kalimat utama pada paragraf pembuka teks eksposisi yang memuat topik sekaligus sikap atau posisi penulis terhadap isu tersebut."
       },
       {
-        "istilah": "Implied Meaning",
-        "arti": "Informasi tersirat atau kesimpulan logis yang tidak tertulis secara langsung, tetapi dapat disimpulkan dari hubungan antarargumen."
+        "topik": "Analytical Exposition Text",
+        "istilah": "Reiteration vs Recommendation",
+        "arti": "Reiteration pada Analytical Exposition menegaskan kembali pendapat penulis, sedangkan Recommendation pada Hortatory Exposition memberikan saran tindakan."
       },
       {
-        "istilah": "MCMA (Multiple Answers)",
-        "arti": "Bentuk soal pilihan ganda kompleks yang meminta peserta didik memilih lebih dari satu (2) opsi jawaban yang benar."
+        "topik": "Analytical Exposition Text",
+        "istilah": "Causal Conjunction",
+        "arti": "Kata penghubung sebab-akibat yang sering diuji dalam teks eksposisi, seperti because, since, due to, consequently, therefore, dan thus."
+      },
+      {
+        "topik": "Analytical Exposition Text",
+        "istilah": "Mental Verb",
+        "arti": "Kata kerja yang menyatakan proses berpikir atau keyakinan, seperti believe, realize, consider, dan assume."
+      },
+      {
+        "topik": "Expressing Opinions, Agreement, and Disagreement",
+        "istilah": "Polite Disagreeing",
+        "arti": "Cara menyatakan ketidaksetujuan secara sopan, misalnya I see your point, however... atau I respectfully disagree because..."
+      },
+      {
+        "topik": "Hortatory Exposition Text",
+        "istilah": "Modal Auxiliary",
+        "arti": "Kata bantu modal yang menyatakan keharusan atau saran, seperti should, must, ought to, dan had better."
+      },
+      {
+        "topik": "Hortatory Exposition Text",
+        "istilah": "Passive Voice",
+        "arti": "Konstruksi kalimat yang menempatkan objek tindakan sebagai subjek dengan pola to be + Verb 3, sering dipakai pada rekomendasi."
+      },
+      {
+        "topik": "Digital Literacy & Social Media Ethics (Netiquette)",
+        "istilah": "Digital Footprint",
+        "arti": "Jejak data atau riwayat aktivitas seseorang di internet, seperti unggahan, komentar, dan riwayat pencarian, yang bersifat permanen."
+      },
+      {
+        "topik": "Digital Literacy & Social Media Ethics (Netiquette)",
+        "istilah": "Credible Source",
+        "arti": "Sumber informasi yang tepercaya dan dapat diverifikasi, misalnya situs resmi atau media yang memiliki reputasi baik."
+      },
+      {
+        "topik": "Digital Literacy & Social Media Ethics (Netiquette)",
+        "istilah": "Fact-Checking",
+        "arti": "Proses memverifikasi kebenaran informasi sebelum mempercayai atau membagikannya."
+      },
+      {
+        "topik": "Digital Literacy & Social Media Ethics (Netiquette)",
+        "istilah": "Phishing",
+        "arti": "Penipuan yang mencuri data dengan mengumpulkan kredensial atau informasi pribadi melalui tautan atau pesan palsu."
+      },
+      {
+        "topik": "Digital Literacy & Social Media Ethics (Netiquette)",
+        "istilah": "Two-Factor Authentication (2FA)",
+        "arti": "Lapisan keamanan akun yang membutuhkan dua bentuk verifikasi sebelum pengguna dapat masuk."
       }
     ]
   },
@@ -6100,35 +6152,35 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
     {
       "id": "bing-1",
       "no": 1,
-      "topik": "Listening Comprehension",
-      "subtopik": "",
+      "topik": "Expressing Opinions, Agreement, and Disagreement",
+      "subtopik": "Giving Opinion",
       "level": "Pilihan Ganda",
-      "question": "[Audio Cue] Man: \"Excuse me, could you help me carry this toolbox to the automotive workshop? It's quite heavy.\" Woman: \"....\" What is the most appropriate response for the woman?",
+      "question": "Raka: \"The school plans to replace printed textbooks with digital tablets next semester. What is your take on this policy?\"\nNadia: \"_____. It will reduce paper waste and make learning resources much easier to update.\"\nWhich expression best completes Nadia's response?",
       "options": {
-        "A": "Sure, I'd be glad to help you. Let's take it together.",
-        "B": "Yes, I bought a new toolbox at the hardware store yesterday.",
-        "C": "The workshop is closed every Sunday afternoon.",
-        "D": "I don't think you need to repair your motorcycle today.",
-        "E": "Thank you for carrying my heavy bag to the classroom."
+        "A": "I have no idea what you are talking about",
+        "B": "From my perspective, that is a brilliant initiative",
+        "C": "I strongly disagree with your suggestion",
+        "D": "Why did you ask me about that matter?",
+        "E": "I don't think tablets are used in schools"
       },
-      "answer": "A",
-      "explanation": "Kunci jawaban resmi: A.",
+      "answer": "B",
+      "explanation": "Kunci jawaban resmi: B.",
       "hints": [],
       "keyTerms": []
     },
     {
       "id": "bing-2",
       "no": 2,
-      "topik": "Listening Comprehension",
-      "subtopik": "",
+      "topik": "Expressing Opinions, Agreement, and Disagreement",
+      "subtopik": "Agreeing",
       "level": "Pilihan Ganda",
-      "question": "[Audio Cue] Woman: \"I'm having trouble connecting this microcontroller board to the computer. The port isn't detected.\" Man: \"....\" What is the best response to the woman's statement?",
+      "question": "Dina: \"I believe vocational students should spend more time doing industrial internships than studying theory in class.\"\nBagas: \"_____. Practical experience prepares us directly for the real workplace.\"\nWhich expression shows strong agreement?",
       "options": {
-        "A": "Congratulations on finishing your final programming project!",
-        "B": "Have you tried installing the USB driver or using a different cable?",
-        "C": "I usually go to the computer laboratory after lunch break.",
-        "D": "The computer screen looks very bright and colorful today.",
-        "E": "You shouldn't buy a new laptop before graduation."
+        "A": "I am afraid I have a different opinion",
+        "B": "I couldn't agree with you more",
+        "C": "Not necessarily, theory is much harder",
+        "D": "I doubt that internships are useful",
+        "E": "That sounds completely unreasonable"
       },
       "answer": "B",
       "explanation": "Kunci jawaban resmi: B.",
@@ -6138,16 +6190,16 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
     {
       "id": "bing-3",
       "no": 3,
-      "topik": "Listening Comprehension",
-      "subtopik": "",
+      "topik": "Expressing Opinions, Agreement, and Disagreement",
+      "subtopik": "Disagreeing Politely",
       "level": "Pilihan Ganda",
-      "question": "[Audio Cue] Man: \"Would you mind turning down the volume of the speaker? I'm trying to concentrate on my English assignment.\" Woman: \"....\" How should the woman respond politely?",
+      "question": "Fajar: \"Social media brings nothing but negative impacts to teenagers' mental health.\"\nSinta: \"_____. While excessive use can be harmful, social media also helps students access global educational communities.\"\nWhich expression shows polite disagreement?",
       "options": {
-        "A": "Yes, I really love listening to loud rock music every night.",
-        "B": "Not at all. Sorry for disturbing you; I'll lower it right away.",
-        "C": "No, thanks. I have already submitted my English assignment.",
-        "D": "You can buy a better pair of headphones at the mall.",
-        "E": "I mind if you turn off the air conditioner in this room."
+        "A": "You are totally wrong about everything",
+        "B": "I see your point, however I think it depends on how we use it",
+        "C": "There is no doubt that your statement is 100% accurate",
+        "D": "I completely support your argument without any exception",
+        "E": "Stop talking about social media right now"
       },
       "answer": "B",
       "explanation": "Kunci jawaban resmi: B.",
@@ -6157,16 +6209,16 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
     {
       "id": "bing-4",
       "no": 4,
-      "topik": "Listening Comprehension",
-      "subtopik": "",
+      "topik": "Expressing Opinions, Agreement, and Disagreement",
+      "subtopik": "Asking for Opinion",
       "level": "Pilihan Ganda",
-      "question": "[Audio Cue] Woman: \"We have to submit our internship report by Friday, and we haven't finished the conclusion section yet.\" Man: \"....\" What is the most suitable response?",
+      "question": "Which of the following sentences is an expression of asking for an opinion?",
       "options": {
-        "A": "Our internship program lasted for six months in Semarang.",
-        "B": "Why don't we stay after school today to complete it together?",
-        "C": "I submitted my application letter to the company last month.",
-        "D": "Friday is my favorite day because we have sports class.",
-        "E": "The manager praised our presentation during the meeting."
+        "A": "As far as I am concerned, renewable energy is the future.",
+        "B": "What is your point of view regarding the ban on single-use plastics?",
+        "C": "I firmly believe that discipline leads to success.",
+        "D": "That is an excellent point you just raised.",
+        "E": "In my humble opinion, teamwork matters most."
       },
       "answer": "B",
       "explanation": "Kunci jawaban resmi: B.",
@@ -6176,16 +6228,16 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
     {
       "id": "bing-5",
       "no": 5,
-      "topik": "Listening Comprehension",
-      "subtopik": "",
+      "topik": "Expressing Opinions, Agreement, and Disagreement",
+      "subtopik": "Giving Opinion",
       "level": "Pilihan Ganda",
-      "question": "[Audio Cue] Man: \"I was supposed to attend the job interview at 9 a.m., but my motorcycle broke down on the way there.\" Woman: \"Oh no! Did you contact the HR department to inform them?\" Man: \"....\" What is the most logical response from the man?",
+      "question": "Teacher: \"Do you think artificial intelligence will replace human creativity in graphic design?\"\nStudent: \"_____, AI is merely a tool that assists designers, not a replacement for human emotion and originality.\"\nChoose the best phrase to fill in the blank.",
       "options": {
-        "A": "Yes, I called them immediately, and they agreed to reschedule it for tomorrow.",
-        "B": "No, I prefer riding a bicycle when the weather is sunny.",
-        "C": "The HR manager graduated from a famous university in Jakarta.",
-        "D": "I will buy a brand-new helmet before going to the workshop.",
-        "E": "Yes, the interview was very easy and I got accepted last week."
+        "A": "To my mind",
+        "B": "According to you",
+        "C": "What do you think",
+        "D": "Do you agree",
+        "E": "Tell me why"
       },
       "answer": "A",
       "explanation": "Kunci jawaban resmi: A.",
@@ -6195,16 +6247,37 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
     {
       "id": "bing-6",
       "no": 6,
-      "topik": "Listening Comprehension",
-      "subtopik": "",
+      "topik": "Analytical Exposition Text",
+      "subtopik": "Communicative Purpose",
       "level": "Pilihan Ganda",
-      "question": "[Audio Cue] Woman: \"Look at the safety sign near the welding machine. It says protective goggles are mandatory.\" Man: \"I left mine in my locker. Should I just weld without them for a minute?\" Woman: \"....\" Which response best fits the context of workplace safety?",
+      "stimulusText": "The Importance of Sleep for Teenagers\n\nSleep plays a vital role in good health and well-being throughout a person's life. For teenagers, getting enough quality sleep is especially crucial because their bodies and brains are still developing.\n\nFirstly, adequate sleep improves memory consolidation and cognitive performance. Studies show that students who sleep eight to nine hours a night perform significantly better in problem-solving tasks and exams compared to those who stay up late.\n\nSecondly, proper sleep regulates mood and emotional stability. Sleep deprivation often leads to irritability, heightened stress, and difficulty concentrating during school hours.\n\nIn conclusion, sufficient sleep is not a luxury for teenagers; rather, it is a fundamental necessity for academic achievement and mental health.",
+      "question": "What is the communicative purpose of the text above?",
       "options": {
-        "A": "That's a great idea; a minute won't cause any harm at all.",
-        "B": "Definitely not. Go get your goggles first—sparks can seriously injure your eyes.",
-        "C": "I don't know where your locker key is kept.",
-        "D": "The welding machine was repaired by the technician yesterday.",
-        "E": "You can borrow my safety shoes if yours are too tight."
+        "A": "To entertain readers with a story about a sleepy student",
+        "B": "To describe the physical appearance of a teenager's brain",
+        "C": "To persuade readers that sufficient sleep is essential for teenagers",
+        "D": "To explain the step-by-step procedure of falling asleep quickly",
+        "E": "To report a past event about a sleep research experiment"
+      },
+      "answer": "C",
+      "explanation": "Kunci jawaban resmi: C.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
+      "id": "bing-7",
+      "no": 7,
+      "topik": "Analytical Exposition Text",
+      "subtopik": "Text Type",
+      "level": "Pilihan Ganda",
+      "stimulusText": "The Importance of Sleep for Teenagers\n\nSleep plays a vital role in good health and well-being throughout a person's life. For teenagers, getting enough quality sleep is especially crucial because their bodies and brains are still developing.\n\nFirstly, adequate sleep improves memory consolidation and cognitive performance. Studies show that students who sleep eight to nine hours a night perform significantly better in problem-solving tasks and exams compared to those who stay up late.\n\nSecondly, proper sleep regulates mood and emotional stability. Sleep deprivation often leads to irritability, heightened stress, and difficulty concentrating during school hours.\n\nIn conclusion, sufficient sleep is not a luxury for teenagers; rather, it is a fundamental necessity for academic achievement and mental health.",
+      "question": "Based on the text \"The Importance of Sleep for Teenagers\", what type of text is it?",
+      "options": {
+        "A": "Narrative Text",
+        "B": "Analytical Exposition Text",
+        "C": "Procedure Text",
+        "D": "Recount Text",
+        "E": "Descriptive Text"
       },
       "answer": "B",
       "explanation": "Kunci jawaban resmi: B.",
@@ -6212,37 +6285,19 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
       "keyTerms": []
     },
     {
-      "id": "bing-7",
-      "no": 7,
-      "topik": "Listening Comprehension",
-      "subtopik": "",
-      "level": "Pilihan Ganda",
-      "question": "[Audio Cue] Man: \"Our team's prototype failed the voltage stability test twice this morning.\" Woman: \"Don't be discouraged. Let's check the wiring diagram and test each component step by step.\" Man: \"....\" What is the man's most appropriate reply?",
-      "options": {
-        "A": "You're right. Identifying the faulty component systematically will save us time.",
-        "B": "I passed the theoretical exam with the highest score in class.",
-        "C": "We don't need any multimeter to measure the electric current.",
-        "D": "Let's celebrate our success at the school canteen right now.",
-        "E": "The prototype won first prize at the national competition yesterday."
-      },
-      "answer": "A",
-      "explanation": "Kunci jawaban resmi: A.",
-      "hints": [],
-      "keyTerms": []
-    },
-    {
       "id": "bing-8",
       "no": 8,
-      "topik": "Listening Comprehension",
-      "subtopik": "",
+      "topik": "Analytical Exposition Text",
+      "subtopik": "Main Idea",
       "level": "Pilihan Ganda",
-      "question": "[Audio Cue] Woman: \"The company is offering a scholarship for vocational students who want to take an advanced automation certification.\" Man: \"Really? What are the main requirements to apply?\" Woman: \"....\" Which response directly answers the man's question?",
+      "stimulusText": "The Importance of Sleep for Teenagers\n\nSleep plays a vital role in good health and well-being throughout a person's life. For teenagers, getting enough quality sleep is especially crucial because their bodies and brains are still developing.\n\nFirstly, adequate sleep improves memory consolidation and cognitive performance. Studies show that students who sleep eight to nine hours a night perform significantly better in problem-solving tasks and exams compared to those who stay up late.\n\nSecondly, proper sleep regulates mood and emotional stability. Sleep deprivation often leads to irritability, heightened stress, and difficulty concentrating during school hours.\n\nIn conclusion, sufficient sleep is not a luxury for teenagers; rather, it is a fundamental necessity for academic achievement and mental health.",
+      "question": "What is the main idea of the second paragraph in the text above?",
       "options": {
-        "A": "The certification will be held in Surabaya next November.",
-        "B": "Applicants need a recommendation letter from the principal and a minimum GPA of 85.",
-        "C": "Many students are interested in working abroad after graduation.",
-        "D": "I have already completed my industrial training last semester.",
-        "E": "The automation laboratory has twelve new robotic arms."
+        "A": "Teenagers prefer staying up late to finish their homework.",
+        "B": "Getting enough sleep enhances memory and academic performance.",
+        "C": "Sleep deprivation causes severe physical illnesses.",
+        "D": "Exams are too difficult for students who sleep early.",
+        "E": "Emotional stability is unrelated to sleeping habits."
       },
       "answer": "B",
       "explanation": "Kunci jawaban resmi: B.",
@@ -6252,54 +6307,57 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
     {
       "id": "bing-9",
       "no": 9,
-      "topik": "Listening Comprehension",
-      "subtopik": "",
+      "topik": "Analytical Exposition Text",
+      "subtopik": "Generic Structure",
       "level": "Pilihan Ganda",
-      "question": "[Audio Cue] Man: \"I think we should print 200 copies of the event brochure for tomorrow's exhibition.\" Woman: \"Isn't that wasteful? Most visitors prefer scanning a QR code to view digital brochures on their phones.\" Man: \"....\" What is the most reasonable response from the man?",
+      "stimulusText": "The Importance of Sleep for Teenagers\n\nSleep plays a vital role in good health and well-being throughout a person's life. For teenagers, getting enough quality sleep is especially crucial because their bodies and brains are still developing.\n\nFirstly, adequate sleep improves memory consolidation and cognitive performance. Studies show that students who sleep eight to nine hours a night perform significantly better in problem-solving tasks and exams compared to those who stay up late.\n\nSecondly, proper sleep regulates mood and emotional stability. Sleep deprivation often leads to irritability, heightened stress, and difficulty concentrating during school hours.\n\nIn conclusion, sufficient sleep is not a luxury for teenagers; rather, it is a fundamental necessity for academic achievement and mental health.",
+      "question": "What is the generic structure of the last paragraph (\"In conclusion, sufficient sleep is not a luxury...\")?",
       "options": {
-        "A": "Good point. Let's print only 30 copies for VIP guests and provide QR codes for everyone else.",
-        "B": "Yes, the printer ran out of black ink two days ago.",
-        "C": "Visitors are not allowed to bring smartphones into the exhibition hall.",
-        "D": "I will design the poster using a blue background color.",
-        "E": "No, 200 brochures won't be enough for five people."
+        "A": "Orientation",
+        "B": "Thesis",
+        "C": "Argument",
+        "D": "Reiteration",
+        "E": "Recommendation"
       },
-      "answer": "A",
-      "explanation": "Kunci jawaban resmi: A.",
+      "answer": "D",
+      "explanation": "Kunci jawaban resmi: D.",
       "hints": [],
       "keyTerms": []
     },
     {
       "id": "bing-10",
       "no": 10,
-      "topik": "Listening Comprehension",
-      "subtopik": "",
+      "topik": "Analytical Exposition Text",
+      "subtopik": "Vocabulary",
       "level": "Pilihan Ganda",
-      "question": "[Audio Cue] Woman: \"Why hasn't the delivery truck arrived yet? The raw materials were supposed to be here an hour ago.\" Man: \"The driver just texted me. There's a major traffic jam due to road construction near the toll gate.\" Woman: \"....\" What is the best response to handle the situation?",
+      "stimulusText": "The Importance of Sleep for Teenagers\n\nSleep plays a vital role in good health and well-being throughout a person's life. For teenagers, getting enough quality sleep is especially crucial because their bodies and brains are still developing.\n\nFirstly, adequate sleep improves memory consolidation and cognitive performance. Studies show that students who sleep eight to nine hours a night perform significantly better in problem-solving tasks and exams compared to those who stay up late.\n\nSecondly, proper sleep regulates mood and emotional stability. Sleep deprivation often leads to irritability, heightened stress, and difficulty concentrating during school hours.\n\nIn conclusion, sufficient sleep is not a luxury for teenagers; rather, it is a fundamental necessity for academic achievement and mental health.",
+      "question": "The word \"crucial\" in the first paragraph is closest in meaning to ....",
       "options": {
-        "A": "Let's reorganize the production schedule so the workers can prepare the machines while waiting.",
-        "B": "The toll gate was officially opened by the governor last year.",
-        "C": "I prefer driving a small car rather than a heavy delivery truck.",
-        "D": "Thank you for delivering the raw materials right on schedule.",
-        "E": "We should cancel the entire order and close the factory permanently.Part B: Asking and Giving Opinion (Questions 11–19)"
+        "A": "unnecessary",
+        "B": "essential",
+        "C": "trivial",
+        "D": "harmful",
+        "E": "temporary"
       },
-      "answer": "A",
-      "explanation": "Kunci jawaban resmi: A.",
+      "answer": "B",
+      "explanation": "Kunci jawaban resmi: B.",
       "hints": [],
       "keyTerms": []
     },
     {
       "id": "bing-11",
       "no": 11,
-      "topik": "Asking and Giving Opinion",
-      "subtopik": "",
+      "topik": "Analytical Exposition Text",
+      "subtopik": "Detailed Information",
       "level": "Pilihan Ganda",
-      "question": "Complete the following dialogue: Rina: \"The school plans to replace paper textbooks with digital e-books next semester. ________?\" Budi: \"In my opinion, it's a great step because it reduces paper waste and makes our bags lighter.\"",
+      "stimulusText": "Why Vocational Students Should Master English\n\nIn today's interconnected global economy, English has become the primary language of international business, technology, and industry. Therefore, mastering English is highly advantageous for vocational high school (SMK) students.\n\nFirst, most technical manuals, software interfaces, and industrial equipment instructions are written in English. Students who understand English can operate modern machinery more accurately and safely.\n\nSecond, proficiency in English opens wider career opportunities. Multinational companies actively seek skilled technicians and professionals who can communicate effectively with international clients and teams.\n\nThus, it is undeniable that English proficiency serves as a vital bridge for SMK graduates to compete in the global workforce.",
+      "question": "According to the text, why is English important when operating modern industrial equipment?",
       "options": {
-        "A": "Where did you buy those digital e-books",
-        "B": "What do you think about this policy",
-        "C": "How many textbooks do you have in your locker",
-        "D": "When will the next semester begin",
-        "E": "Who wrote the English textbook for grade eleven"
+        "A": "Because all machines are imported from England",
+        "B": "Because technical manuals and equipment instructions are mostly written in English",
+        "C": "Because English is easier than technical subjects",
+        "D": "Because local companies forbid the use of Indonesian",
+        "E": "Because machines can only be activated by voice commands"
       },
       "answer": "B",
       "explanation": "Kunci jawaban resmi: B.",
@@ -6309,35 +6367,37 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
     {
       "id": "bing-12",
       "no": 12,
-      "topik": "Asking and Giving Opinion",
-      "subtopik": "",
+      "topik": "Analytical Exposition Text",
+      "subtopik": "Thesis Statement",
       "level": "Pilihan Ganda",
-      "question": "Complete the following dialogue: Dimas: \"Do you think electric motorcycles will completely replace gasoline motorcycles in Indonesia within five years?\" Sari: \"________. Although they are eco-friendly, charging stations are still limited in rural areas.\"",
+      "stimulusText": "Why Vocational Students Should Master English\n\nIn today's interconnected global economy, English has become the primary language of international business, technology, and industry. Therefore, mastering English is highly advantageous for vocational high school (SMK) students.\n\nFirst, most technical manuals, software interfaces, and industrial equipment instructions are written in English. Students who understand English can operate modern machinery more accurately and safely.\n\nSecond, proficiency in English opens wider career opportunities. Multinational companies actively seek skilled technicians and professionals who can communicate effectively with international clients and teams.\n\nThus, it is undeniable that English proficiency serves as a vital bridge for SMK graduates to compete in the global workforce.",
+      "question": "Which paragraph presents the Thesis Statement of the text above?",
       "options": {
-        "A": "I couldn't agree more with that prediction",
-        "B": "I'm not entirely sure about that",
-        "C": "Yes, gasoline motorcycles are no longer sold anywhere",
-        "D": "That is definitely true for all rural villages",
-        "E": "I have no idea what an electric motorcycle looks like"
+        "A": "Paragraph 1",
+        "B": "Paragraph 2",
+        "C": "Paragraph 3",
+        "D": "Paragraph 4",
+        "E": "Paragraphs 2 and 3"
       },
-      "answer": "B",
-      "explanation": "Kunci jawaban resmi: B.",
+      "answer": "A",
+      "explanation": "Kunci jawaban resmi: A.",
       "hints": [],
       "keyTerms": []
     },
     {
       "id": "bing-13",
       "no": 13,
-      "topik": "Asking and Giving Opinion",
-      "subtopik": "",
+      "topik": "Analytical Exposition Text",
+      "subtopik": "Detailed Information",
       "level": "Pilihan Ganda",
-      "question": "Complete the following dialogue: Andi: \"We need to choose a theme for our vocational school's annual innovation fair. Any suggestions?\" Nadia: \"________ we focus on 'Green Technology for Sustainable Industry'. It matches all engineering departments.\"",
+      "stimulusText": "Why Vocational Students Should Master English\n\nIn today's interconnected global economy, English has become the primary language of international business, technology, and industry. Therefore, mastering English is highly advantageous for vocational high school (SMK) students.\n\nFirst, most technical manuals, software interfaces, and industrial equipment instructions are written in English. Students who understand English can operate modern machinery more accurately and safely.\n\nSecond, proficiency in English opens wider career opportunities. Multinational companies actively seek skilled technicians and professionals who can communicate effectively with international clients and teams.\n\nThus, it is undeniable that English proficiency serves as a vital bridge for SMK graduates to compete in the global workforce.",
+      "question": "What benefit do multinational companies look for in SMK graduates according to paragraph 3?",
       "options": {
-        "A": "I strongly disagree that",
-        "B": "I suggest that",
-        "C": "Are you sure why",
-        "D": "What is the reason",
-        "E": "I refused when"
+        "A": "Graduates who only focus on theoretical knowledge",
+        "B": "Skilled technicians who can communicate effectively in English with global teams",
+        "C": "Workers who avoid working with international clients",
+        "D": "Applicants who have never used industrial software",
+        "E": "Students who graduated without internship experience"
       },
       "answer": "B",
       "explanation": "Kunci jawaban resmi: B.",
@@ -6347,16 +6407,17 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
     {
       "id": "bing-14",
       "no": 14,
-      "topik": "Asking and Giving Opinion",
-      "subtopik": "",
+      "topik": "Analytical Exposition Text",
+      "subtopik": "Vocabulary",
       "level": "Pilihan Ganda",
-      "question": "Complete the following dialogue: Mr. Hendra: \"From your perspective as students, how effective is project-based learning in improving your technical skills?\" Bagas: \"________, it is very effective because we learn how to solve real mechanical problems in a team.\"",
+      "stimulusText": "Why Vocational Students Should Master English\n\nIn today's interconnected global economy, English has become the primary language of international business, technology, and industry. Therefore, mastering English is highly advantageous for vocational high school (SMK) students.\n\nFirst, most technical manuals, software interfaces, and industrial equipment instructions are written in English. Students who understand English can operate modern machinery more accurately and safely.\n\nSecond, proficiency in English opens wider career opportunities. Multinational companies actively seek skilled technicians and professionals who can communicate effectively with international clients and teams.\n\nThus, it is undeniable that English proficiency serves as a vital bridge for SMK graduates to compete in the global workforce.",
+      "question": "The word \"proficiency\" in paragraph 3 can best be replaced by ....",
       "options": {
-        "A": "I am asking you",
-        "B": "As far as I'm concerned",
-        "C": "On the other hand, I hate",
-        "D": "Could you tell me why",
-        "E": "I doubt whether"
+        "A": "weakness",
+        "B": "competence",
+        "C": "hesitation",
+        "D": "ignorance",
+        "E": "difficulty"
       },
       "answer": "B",
       "explanation": "Kunci jawaban resmi: B.",
@@ -6366,35 +6427,37 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
     {
       "id": "bing-15",
       "no": 15,
-      "topik": "Asking and Giving Opinion",
-      "subtopik": "",
+      "topik": "Analytical Exposition Text",
+      "subtopik": "Language Features",
       "level": "Pilihan Ganda",
-      "question": "Complete the following dialogue: Lia: \"Some people say that artificial intelligence will take away all human jobs in the future.\" Rizky: \"________. AI will replace repetitive tasks, but it will also create new jobs that require human creativity and supervision.\"",
+      "stimulusText": "Why Vocational Students Should Master English\n\nIn today's interconnected global economy, English has become the primary language of international business, technology, and industry. Therefore, mastering English is highly advantageous for vocational high school (SMK) students.\n\nFirst, most technical manuals, software interfaces, and industrial equipment instructions are written in English. Students who understand English can operate modern machinery more accurately and safely.\n\nSecond, proficiency in English opens wider career opportunities. Multinational companies actively seek skilled technicians and professionals who can communicate effectively with international clients and teams.\n\nThus, it is undeniable that English proficiency serves as a vital bridge for SMK graduates to compete in the global workforce.",
+      "question": "Which tense is predominantly used throughout the text \"Why Vocational Students Should Master English\"?",
       "options": {
-        "A": "I see your point, but I look at it differently",
-        "B": "You are completely right; humans won't work anymore",
-        "C": "I totally agree that creativity is useless now",
-        "D": "Why don't you ask the AI to do your homework",
-        "E": "That's exactly what I wanted to say earlierDialogue for Questions 16–19Fajar: Have you heard about the new regulation requiring all vocational students to take an English proficiency test before graduation?Maya: Yes, I read the announcement yesterday. Personally, I think it's a positive requirement. Many multinational companies now require certified English skills during recruitment.Fajar: I agree with you on that point, Maya. However, I feel that the school should provide free intensive preparation classes first. Not every student can afford private English courses.Maya: That's a very fair point. If the school offers free mentoring sessions, students will feel much more confident taking the test."
+        "A": "Simple Past Tense",
+        "B": "Simple Present Tense",
+        "C": "Past Continuous Tense",
+        "D": "Future Perfect Tense",
+        "E": "Past Perfect Continuous Tense"
       },
-      "answer": "A",
-      "explanation": "Kunci jawaban resmi: A.",
+      "answer": "B",
+      "explanation": "Kunci jawaban resmi: B.",
       "hints": [],
       "keyTerms": []
     },
     {
       "id": "bing-16",
       "no": 16,
-      "topik": "Asking and Giving Opinion",
-      "subtopik": "",
+      "topik": "Hortatory Exposition Text",
+      "subtopik": "Text Type",
       "level": "Pilihan Ganda",
-      "question": "What is the main topic of the conversation between Fajar and Maya?",
+      "stimulusText": "Stop Cyberbullying on Social Media\n\nCyberbullying has become a serious threat among teenagers in the digital era. Unlike traditional bullying, online harassment can happen 24 hours a day and reach a wide audience within seconds, causing severe psychological distress to victims.\n\nFirst, hurtful comments and rumor-spreading online can lead to anxiety, depression, and low self-esteem. Victims often feel isolated and afraid to attend school.\n\nSecond, digital content is permanent. Once an insulting post or photo is uploaded, it leaves a lasting digital footprint that can harm both the victim and the perpetrator's future reputation.\n\nTherefore, students should think twice before posting anything online. Schools and parents must also actively educate teenagers about digital empathy, and anyone witnessing cyberbullying ought to report it immediately rather than sharing it.",
+      "question": "What is the genre of the text above?",
       "options": {
-        "A": "The high cost of multinational company recruitment",
-        "B": "A new school rule requiring an English proficiency test for graduation",
-        "C": "How to register for private English courses outside school",
-        "D": "The cancellation of final graduation ceremonies",
-        "E": "Maya's experience taking an international certification exam"
+        "A": "Analytical Exposition Text",
+        "B": "Hortatory Exposition Text",
+        "C": "Explanation Text",
+        "D": "News Item Text",
+        "E": "Report Text"
       },
       "answer": "B",
       "explanation": "Kunci jawaban resmi: B.",
@@ -6404,16 +6467,17 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
     {
       "id": "bing-17",
       "no": 17,
-      "topik": "Asking and Giving Opinion",
-      "subtopik": "",
+      "topik": "Hortatory Exposition Text",
+      "subtopik": "Recommendation",
       "level": "Pilihan Ganda",
-      "question": "Why does Maya support the new school regulation?",
+      "stimulusText": "Stop Cyberbullying on Social Media\n\nCyberbullying has become a serious threat among teenagers in the digital era. Unlike traditional bullying, online harassment can happen 24 hours a day and reach a wide audience within seconds, causing severe psychological distress to victims.\n\nFirst, hurtful comments and rumor-spreading online can lead to anxiety, depression, and low self-esteem. Victims often feel isolated and afraid to attend school.\n\nSecond, digital content is permanent. Once an insulting post or photo is uploaded, it leaves a lasting digital footprint that can harm both the victim and the perpetrator's future reputation.\n\nTherefore, students should think twice before posting anything online. Schools and parents must also actively educate teenagers about digital empathy, and anyone witnessing cyberbullying ought to report it immediately rather than sharing it.",
+      "question": "What distinguishes the final paragraph of this text from an Analytical Exposition text?",
       "options": {
-        "A": "Because she already owns a private English tutoring center",
-        "B": "Because multinational companies often require certified English skills when hiring",
-        "C": "Because the test is much easier than technical workshop exams",
-        "D": "Because students do not need to study before taking the test",
-        "E": "Because she wants to skip regular English classes"
+        "A": "It introduces a new character in the story.",
+        "B": "It provides concrete recommendations and advice on what people should do.",
+        "C": "It summarizes past historical events in chronological order.",
+        "D": "It describes the physical features of social media platforms.",
+        "E": "It asks rhetorical questions without offering any solutions."
       },
       "answer": "B",
       "explanation": "Kunci jawaban resmi: B.",
@@ -6423,35 +6487,37 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
     {
       "id": "bing-18",
       "no": 18,
-      "topik": "Asking and Giving Opinion",
-      "subtopik": "",
+      "topik": "Hortatory Exposition Text",
+      "subtopik": "Detailed Information",
       "level": "Pilihan Ganda",
-      "question": "What concern does Fajar express regarding the regulation?",
+      "stimulusText": "Stop Cyberbullying on Social Media\n\nCyberbullying has become a serious threat among teenagers in the digital era. Unlike traditional bullying, online harassment can happen 24 hours a day and reach a wide audience within seconds, causing severe psychological distress to victims.\n\nFirst, hurtful comments and rumor-spreading online can lead to anxiety, depression, and low self-esteem. Victims often feel isolated and afraid to attend school.\n\nSecond, digital content is permanent. Once an insulting post or photo is uploaded, it leaves a lasting digital footprint that can harm both the victim and the perpetrator's future reputation.\n\nTherefore, students should think twice before posting anything online. Schools and parents must also actively educate teenagers about digital empathy, and anyone witnessing cyberbullying ought to report it immediately rather than sharing it.",
+      "question": "Why does the author state that online harassment can be worse than traditional bullying?",
       "options": {
-        "A": "He believes English is completely unnecessary for vocational graduates.",
-        "B": "He thinks the test should only be given to tenth-grade students.",
-        "C": "He is concerned that students who cannot afford private courses need free school preparation classes.",
-        "D": "He wants the school to cancel all technical competency tests.",
-        "E": "He disagrees with Maya about the importance of English in companies."
+        "A": "Because it only happens during school hours",
+        "B": "Because it can occur continuously at any time and spread rapidly to a massive audience",
+        "C": "Because victims can easily delete everything on the internet",
+        "D": "Because it never affects a student's mental health",
+        "E": "Because parents always monitor every private message"
       },
-      "answer": "C",
-      "explanation": "Kunci jawaban resmi: C.",
+      "answer": "B",
+      "explanation": "Kunci jawaban resmi: B.",
       "hints": [],
       "keyTerms": []
     },
     {
       "id": "bing-19",
       "no": 19,
-      "topik": "Asking and Giving Opinion",
-      "subtopik": "",
+      "topik": "Hortatory Exposition Text",
+      "subtopik": "Recommendation",
       "level": "Pilihan Ganda",
-      "question": "How does Maya respond to Fajar's suggestion about free preparation classes?",
+      "stimulusText": "Stop Cyberbullying on Social Media\n\nCyberbullying has become a serious threat among teenagers in the digital era. Unlike traditional bullying, online harassment can happen 24 hours a day and reach a wide audience within seconds, causing severe psychological distress to victims.\n\nFirst, hurtful comments and rumor-spreading online can lead to anxiety, depression, and low self-esteem. Victims often feel isolated and afraid to attend school.\n\nSecond, digital content is permanent. Once an insulting post or photo is uploaded, it leaves a lasting digital footprint that can harm both the victim and the perpetrator's future reputation.\n\nTherefore, students should think twice before posting anything online. Schools and parents must also actively educate teenagers about digital empathy, and anyone witnessing cyberbullying ought to report it immediately rather than sharing it.",
+      "question": "What should someone do if they witness cyberbullying according to the text?",
       "options": {
-        "A": "She rejects it because it will waste school time.",
-        "B": "She agrees that free mentoring will boost students' confidence.",
-        "C": "She argues that students should pay for their own tutors.",
-        "D": "She ignores his suggestion and changes the subject.",
-        "E": "She doubts whether teachers are qualified to mentor students.Part C: Passive Voice (Questions 20–22)"
+        "A": "Share the post to make it viral",
+        "B": "Report it immediately instead of spreading it further",
+        "C": "Write more insulting comments to the victim",
+        "D": "Ignore the situation completely and laugh",
+        "E": "Create a fake account to join the harassment"
       },
       "answer": "B",
       "explanation": "Kunci jawaban resmi: B.",
@@ -6461,16 +6527,17 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
     {
       "id": "bing-20",
       "no": 20,
-      "topik": "Passive Voice",
-      "subtopik": "",
+      "topik": "Hortatory Exposition Text",
+      "subtopik": "Modal Verbs",
       "level": "Pilihan Ganda",
-      "question": "Complete the sentence with the correct Passive Voice form: \"All safety equipment in the electrical laboratory ________ regularly by the technician to prevent accidents.\"",
+      "stimulusText": "Stop Cyberbullying on Social Media\n\nCyberbullying has become a serious threat among teenagers in the digital era. Unlike traditional bullying, online harassment can happen 24 hours a day and reach a wide audience within seconds, causing severe psychological distress to victims.\n\nFirst, hurtful comments and rumor-spreading online can lead to anxiety, depression, and low self-esteem. Victims often feel isolated and afraid to attend school.\n\nSecond, digital content is permanent. Once an insulting post or photo is uploaded, it leaves a lasting digital footprint that can harm both the victim and the perpetrator's future reputation.\n\nTherefore, students should think twice before posting anything online. Schools and parents must also actively educate teenagers about digital empathy, and anyone witnessing cyberbullying ought to report it immediately rather than sharing it.",
+      "question": "Which modal verbs are used in the last paragraph to express recommendation?",
       "options": {
-        "A": "inspects",
-        "B": "is inspected",
-        "C": "are inspected",
-        "D": "was inspecting",
-        "E": "has inspected"
+        "A": "can and may",
+        "B": "should, must, and ought to",
+        "C": "would and could",
+        "D": "might and shall",
+        "E": "used to and dare"
       },
       "answer": "B",
       "explanation": "Kunci jawaban resmi: B.",
@@ -6480,35 +6547,37 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
     {
       "id": "bing-21",
       "no": 21,
-      "topik": "Passive Voice",
-      "subtopik": "",
+      "topik": "Hortatory Exposition Text",
+      "subtopik": "Main Issue",
       "level": "Pilihan Ganda",
-      "question": "Identify the incorrect part in the following Passive Voice sentence: \"The damaged circuit boards was (A) repaired (B) by the senior (C) engineer yesterday (D) afternoon.\" Which underlined word must be corrected to make the sentence grammatically accurate?",
+      "stimulusText": "Reduce Plastic Waste at School\n\nEvery day, hundreds of single-use plastic bottles and food wrappers are discarded in school trash bins. Since plastic takes hundreds of years to decompose, this habit contributes significantly to environmental pollution.\n\nMoreover, burning plastic waste releases toxic chemicals into the air, endangering the respiratory health of students and teachers around the school area.\n\nTo solve this problem, all students must bring their own reusable tumblers and lunch boxes from home. Furthermore, the school cafeteria ought to stop providing plastic straws and bags, and student organizations should launch regular eco-friendly campaigns.",
+      "question": "What is the main issue addressed in the text?",
       "options": {
-        "A": "(A) was should be changed to were",
-        "B": "(B) repaired should be changed to repairing",
-        "C": "(C) senior should be changed to seniorly",
-        "D": "(D) yesterday should be changed to tomorrow",
-        "E": "No correction is needed"
+        "A": "The high cost of healthy food in the school cafeteria",
+        "B": "The environmental and health hazards of single-use plastic waste at school",
+        "C": "The lack of trash bins in classrooms",
+        "D": "The prohibition of bringing lunch from home",
+        "E": "The benefits of burning plastic waste in the schoolyard"
       },
-      "answer": "A",
-      "explanation": "Kunci jawaban resmi: A.",
+      "answer": "B",
+      "explanation": "Kunci jawaban resmi: B.",
       "hints": [],
       "keyTerms": []
     },
     {
       "id": "bing-22",
       "no": 22,
-      "topik": "Passive Voice",
-      "subtopik": "",
+      "topik": "Hortatory Exposition Text",
+      "subtopik": "Detailed Information",
       "level": "Pilihan Ganda",
-      "question": "Change the following active sentence into the correct Passive Voice form: Active: \"The automated robotic arm assembles fifty car components every hour.\"",
+      "stimulusText": "Reduce Plastic Waste at School\n\nEvery day, hundreds of single-use plastic bottles and food wrappers are discarded in school trash bins. Since plastic takes hundreds of years to decompose, this habit contributes significantly to environmental pollution.\n\nMoreover, burning plastic waste releases toxic chemicals into the air, endangering the respiratory health of students and teachers around the school area.\n\nTo solve this problem, all students must bring their own reusable tumblers and lunch boxes from home. Furthermore, the school cafeteria ought to stop providing plastic straws and bags, and student organizations should launch regular eco-friendly campaigns.",
+      "question": "What happens when plastic waste is burned according to the second paragraph?",
       "options": {
-        "A": "Fifty car components is assembled by the automated robotic arm every hour.",
-        "B": "Fifty car components are assembled by the automated robotic arm every hour.",
-        "C": "Fifty car components were assembled by the automated robotic arm every hour.",
-        "D": "Fifty car components are assembling the automated robotic arm every hour.",
-        "E": "The automated robotic arm is assembled by fifty car components every hour.Part D: Hortatory Exposition Text (Questions 23–28)Text 1 (For Questions 23–28): Prioritizing Workshop Safety ProceduresTechnical workshops in vocational schools are equipped with high-voltage machinery, sharp cutting tools, and heavy mechanical devices. While these facilities are essential for hands-on learning, negligence in following safety protocols can lead to severe workplace injuries. Therefore, strict adherence to Occupational Health and Safety (OHS) procedures must be treated as the top priority in every practical session. First, wearing Personal Protective Equipment (PPE) such as safety glasses, insulated gloves, and steel- toed shoes significantly reduces the risk of physical harm from flying metal sparks or falling objects. Second, inspecting machines before turning on the power prevents electrical short circuits and mechanical malfunctions. Many workshop accidents occur simply because operators skip routine pre- operation checks. In conclusion, technical skills are meaningless without safe working habits. Students and instructors should consistently enforce safety checklists before operating any equipment, and schools ought to conduct regular emergency drills to ensure a zero-accident learning environment."
+        "A": "It turns into fertile compost for school gardens.",
+        "B": "It emits poisonous gases that harm respiratory health.",
+        "C": "It completely disappears without leaving any residue.",
+        "D": "It purifies the surrounding air quality.",
+        "E": "It reduces the amount of carbon emissions."
       },
       "answer": "B",
       "explanation": "Kunci jawaban resmi: B.",
@@ -6518,16 +6587,17 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
     {
       "id": "bing-23",
       "no": 23,
-      "topik": "Hortatory Exposition",
-      "subtopik": "",
+      "topik": "Hortatory Exposition Text",
+      "subtopik": "Recommendation",
       "level": "Pilihan Ganda",
-      "question": "According to the text, what is a common cause of many workshop accidents?",
+      "stimulusText": "Reduce Plastic Waste at School\n\nEvery day, hundreds of single-use plastic bottles and food wrappers are discarded in school trash bins. Since plastic takes hundreds of years to decompose, this habit contributes significantly to environmental pollution.\n\nMoreover, burning plastic waste releases toxic chemicals into the air, endangering the respiratory health of students and teachers around the school area.\n\nTo solve this problem, all students must bring their own reusable tumblers and lunch boxes from home. Furthermore, the school cafeteria ought to stop providing plastic straws and bags, and student organizations should launch regular eco-friendly campaigns.",
+      "question": "Which of the following is recommended for students in the text?",
       "options": {
-        "A": "Using low-voltage educational toys during class",
-        "B": "Skipping routine pre-operation inspections on machines",
-        "C": "Conducting too many emergency drills every month",
-        "D": "Wearing insulated gloves and steel-toed shoes",
-        "E": "Turning off the main power switch after practice"
+        "A": "Buying bottled drinks every break time",
+        "B": "Bringing reusable tumblers and lunch boxes from home",
+        "C": "Burning plastic wrappers behind the school building",
+        "D": "Throwing plastic bags into the river",
+        "E": "Avoiding the school cafeteria altogether"
       },
       "answer": "B",
       "explanation": "Kunci jawaban resmi: B.",
@@ -6537,35 +6607,37 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
     {
       "id": "bing-24",
       "no": 24,
-      "topik": "Hortatory Exposition",
-      "subtopik": "",
+      "topik": "Hortatory Exposition Text",
+      "subtopik": "Vocabulary",
       "level": "Pilihan Ganda",
-      "question": "What is the communicative purpose of the text above?",
+      "stimulusText": "Reduce Plastic Waste at School\n\nEvery day, hundreds of single-use plastic bottles and food wrappers are discarded in school trash bins. Since plastic takes hundreds of years to decompose, this habit contributes significantly to environmental pollution.\n\nMoreover, burning plastic waste releases toxic chemicals into the air, endangering the respiratory health of students and teachers around the school area.\n\nTo solve this problem, all students must bring their own reusable tumblers and lunch boxes from home. Furthermore, the school cafeteria ought to stop providing plastic straws and bags, and student organizations should launch regular eco-friendly campaigns.",
+      "question": "The word \"discarded\" in paragraph 1 has a similar meaning to ....",
       "options": {
-        "A": "To entertain readers with a fictional story about a workshop technician",
-        "B": "To describe the physical dimensions of high-voltage machinery",
-        "C": "To persuade students and schools that OHS safety procedures should be strictly implemented",
-        "D": "To recount a past accident that happened in a vocational school",
-        "E": "To explain step-by-step instructions on how to repair a cutting tool"
+        "A": "collected",
+        "B": "thrown away",
+        "C": "recycled",
+        "D": "purchased",
+        "E": "preserved"
       },
-      "answer": "C",
-      "explanation": "Kunci jawaban resmi: C.",
+      "answer": "B",
+      "explanation": "Kunci jawaban resmi: B.",
       "hints": [],
       "keyTerms": []
     },
     {
       "id": "bing-25",
       "no": 25,
-      "topik": "Hortatory Exposition",
-      "subtopik": "",
+      "topik": "Hortatory Exposition Text",
+      "subtopik": "Conjunction",
       "level": "Pilihan Ganda",
-      "question": "Based on the last paragraph, what recommendation does the author give to schools?",
+      "stimulusText": "Reduce Plastic Waste at School\n\nEvery day, hundreds of single-use plastic bottles and food wrappers are discarded in school trash bins. Since plastic takes hundreds of years to decompose, this habit contributes significantly to environmental pollution.\n\nMoreover, burning plastic waste releases toxic chemicals into the air, endangering the respiratory health of students and teachers around the school area.\n\nTo solve this problem, all students must bring their own reusable tumblers and lunch boxes from home. Furthermore, the school cafeteria ought to stop providing plastic straws and bags, and student organizations should launch regular eco-friendly campaigns.",
+      "question": "What is the function of the word \"Furthermore\" in the third paragraph?",
       "options": {
-        "A": "Schools should replace all heavy machinery with theoretical books.",
-        "B": "Schools ought to conduct regular emergency drills to maintain a zero-accident environment.",
-        "C": "Schools must prohibit students from entering technical workshops.",
-        "D": "Schools should reduce the duration of practical learning sessions.",
-        "E": "Schools need to stop buying Personal Protective Equipment."
+        "A": "To show a contrast between two opposite ideas",
+        "B": "To add another supporting recommendation",
+        "C": "To indicate the cause of an event",
+        "D": "To express doubt about the previous sentence",
+        "E": "To conclude a narrative story"
       },
       "answer": "B",
       "explanation": "Kunci jawaban resmi: B.",
@@ -6575,73 +6647,73 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
     {
       "id": "bing-26",
       "no": 26,
-      "topik": "Hortatory Exposition",
-      "subtopik": "",
-      "level": "PGK",
-      "question": "(MCMA – Choose TWO correct answers) Based on the text, which TWO actions reflect proper Personal Protective Equipment (PPE) usage in a technical workshop?",
+      "topik": "Digital Literacy & Social Media Ethics (Netiquette)",
+      "subtopik": "Fact-Checking",
+      "level": "Pilihan Ganda",
+      "question": "Before sharing a sensational news article from an unfamiliar website on a class group chat, what is the wisest digital literacy action to take?",
       "options": {
-        "A": "Wearing safety glasses to protect eyes from flying metal sparks",
-        "B": "Wearing steel-toed shoes to protect feet from falling heavy objects",
-        "C": "Using bare hands when handling high-voltage electrical wires",
-        "D": "Wearing loose scarves near rotating cutting machines",
-        "E": "Removing protective goggles when operating welding tools"
+        "A": "Forward it immediately so everyone knows first",
+        "B": "Verify the information using credible news outlets and fact-checking platforms",
+        "C": "Change the headline to make it even more dramatic",
+        "D": "Assume it is true simply because it has many likes",
+        "E": "Tag all teachers and friends without reading the full article"
       },
-      "answer": "A",
-      "explanation": "Kunci jawaban resmi: A,B.",
+      "answer": "B",
+      "explanation": "Kunci jawaban resmi: B.",
       "hints": [],
       "keyTerms": []
     },
     {
       "id": "bing-27",
       "no": 27,
-      "topik": "Hortatory Exposition",
-      "subtopik": "",
-      "level": "PGK",
-      "question": "(MCMA – Choose TWO correct answers) Which TWO statements are supported by the arguments in Text 1?",
+      "topik": "Digital Literacy & Social Media Ethics (Netiquette)",
+      "subtopik": "Data Privacy",
+      "level": "Pilihan Ganda",
+      "question": "Which of the following practices helps protect your personal data privacy on social media?",
       "options": {
-        "A": "Inspecting machines before powering them on helps prevent electrical short circuits.",
-        "B": "Technical skills alone are not enough if workers ignore safe working habits.",
-        "C": "Personal Protective Equipment increases the risk of mechanical malfunctions.",
-        "D": "Safety checklists should only be used after an accident has occurred.",
-        "E": "High-voltage machinery poses zero risk to experienced vocational students."
+        "A": "Posting photos of your national ID card and home address publicly",
+        "B": "Using the same simple password for every online account",
+        "C": "Enabling two-factor authentication (2FA) and customizing privacy settings",
+        "D": "Clicking suspicious links sent by unknown accounts",
+        "E": "Sharing your one-time password (OTP) code with online acquaintances"
       },
-      "answer": "A",
-      "explanation": "Kunci jawaban resmi: A,B.",
+      "answer": "C",
+      "explanation": "Kunci jawaban resmi: C.",
       "hints": [],
       "keyTerms": []
     },
     {
       "id": "bing-28",
       "no": 28,
-      "topik": "Hortatory Exposition",
-      "subtopik": "",
-      "level": "PGK",
-      "question": "(MCMA – Choose TWO correct answers) If a vocational student applies the recommendations from Text 1 before starting a lathe machine practice, which TWO actions should they take?",
+      "topik": "Digital Literacy & Social Media Ethics (Netiquette)",
+      "subtopik": "Digital Footprint",
+      "level": "Pilihan Ganda",
+      "question": "What is meant by a \"digital footprint\"?",
       "options": {
-        "A": "Complete the pre-operation safety checklist with the instructor's supervision",
-        "B": "Verify that the machine's wiring and mechanical parts are in good condition before switching on power",
-        "C": "Turn on the machine immediately without checking the emergency stop button",
-        "D": "Leave tools scattered around the working area during operation",
-        "E": "Ignore safety signs to finish the task fasterPart E: Analytical Exposition Text (Questions 29–40)Text 2 (For Questions 29–32): The Role of Online Learning Platforms for Vocational StudentsThe integration of online learning platforms has become an essential component of modern vocational education. Far from replacing hands-on workshop practice, digital learning systems effectively bridge the gap between theoretical knowledge and practical application. Firstly, online platforms provide interactive video tutorials and 3D circuit simulations that allow students to visualize complex industrial processes before touching actual machinery. Secondly, flexible access to digital modules enables students undergoing off-campus industrial internships to stay connected with their teachers and review technical concepts anytime. Consequently, learning becomes continuous and self-paced. Thus, online learning platforms play a vital role in enhancing the readiness and adaptability of vocational students in today's digitalized industry."
+        "A": "A step-counting application installed on a smartphone",
+        "B": "The trail of data and online activities a person leaves behind on the internet",
+        "C": "The physical mark left on a touchscreen device",
+        "D": "A software tool used to delete viruses from a computer",
+        "E": "An offline document stored on a local hard drive"
       },
-      "answer": "A",
-      "explanation": "Kunci jawaban resmi: A,B.",
+      "answer": "B",
+      "explanation": "Kunci jawaban resmi: B.",
       "hints": [],
       "keyTerms": []
     },
     {
       "id": "bing-29",
       "no": 29,
-      "topik": "Analytical Exposition",
-      "subtopik": "",
+      "topik": "Digital Literacy & Social Media Ethics (Netiquette)",
+      "subtopik": "Netiquette",
       "level": "Pilihan Ganda",
-      "question": "According to Text 2, what features do online learning platforms provide to help students visualize complex industrial processes?",
+      "question": "Which sentence demonstrates good netiquette in an online discussion forum?",
       "options": {
-        "A": "Printed paper manuals and handwritten notes",
-        "B": "Interactive video tutorials and 3D circuit simulations",
-        "C": "Free physical toolboxes delivered to students' homes",
-        "D": "Mandatory weekend visits to foreign factories",
-        "E": "Audio-only podcasts without visual diagrams"
+        "A": "TYPING IN ALL CAPITAL LETTERS TO SHOW ANGER",
+        "B": "Respecting differing viewpoints and using polite, constructive language",
+        "C": "Mocking other participants' grammar mistakes publicly",
+        "D": "Spamming unrelated advertisements in the comment section",
+        "E": "Copying someone else's article without giving proper credit"
       },
       "answer": "B",
       "explanation": "Kunci jawaban resmi: B.",
@@ -6651,35 +6723,35 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
     {
       "id": "bing-30",
       "no": 30,
-      "topik": "Analytical Exposition",
-      "subtopik": "",
+      "topik": "Digital Literacy & Social Media Ethics (Netiquette)",
+      "subtopik": "Phishing",
       "level": "Pilihan Ganda",
-      "question": "What is the author's supporting reason regarding students who are doing off-campus industrial internships?",
+      "question": "An email claiming you won a luxury smartphone and asking you to enter your bank PIN on an unfamiliar link is a classic example of ....",
       "options": {
-        "A": "They no longer need guidance from their school teachers.",
-        "B": "Flexible access to digital modules helps them stay connected with teachers and review concepts anytime.",
-        "C": "They are required to return to school every afternoon for lectures.",
-        "D": "Online platforms replace their internship tasks at the company.",
-        "E": "They cannot access learning materials outside school hours."
+        "A": "phishing",
+        "B": "cloud computing",
+        "C": "digital archiving",
+        "D": "open-source coding",
+        "E": "software updating"
       },
-      "answer": "B",
-      "explanation": "Kunci jawaban resmi: B.",
+      "answer": "A",
+      "explanation": "Kunci jawaban resmi: A.",
       "hints": [],
       "keyTerms": []
     },
     {
       "id": "bing-31",
       "no": 31,
-      "topik": "Analytical Exposition",
-      "subtopik": "",
+      "topik": "Analytical Exposition Text",
+      "subtopik": "Conjunction",
       "level": "Pilihan Ganda",
-      "question": "How do the benefits of online learning relate to the needs of vocational (SMK) students based on the text?",
+      "question": "Many vocational students take part-time internships _____ they can gain real industry experience before graduating.\nChoose the correct conjunction to complete the sentence.",
       "options": {
-        "A": "Online learning eliminates the need for physical workshops completely.",
-        "B": "It prepares students theoretically and visually before they operate real industrial machinery.",
-        "C": "It forces students to memorize definitions without understanding processes.",
-        "D": "It reduces communication between interns and their supervising teachers.",
-        "E": "It limits students' ability to learn at their own pace."
+        "A": "because of",
+        "B": "so that",
+        "C": "despite",
+        "D": "due to",
+        "E": "however"
       },
       "answer": "B",
       "explanation": "Kunci jawaban resmi: B.",
@@ -6689,35 +6761,35 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
     {
       "id": "bing-32",
       "no": 32,
-      "topik": "Analytical Exposition",
-      "subtopik": "",
+      "topik": "Analytical Exposition Text",
+      "subtopik": "Causal Conjunction",
       "level": "Pilihan Ganda",
-      "question": "What conclusion does the author draw in the final paragraph of Text 2?",
+      "question": "The outdoor sports event had to be postponed _____ the heavy torrential rain.\nChoose the grammatically correct linker.",
       "options": {
-        "A": "Online learning platforms are too expensive for vocational schools.",
-        "B": "Traditional classrooms are superior to any form of digital technology.",
-        "C": "Online learning platforms are crucial for improving vocational students' readiness and adaptability.",
-        "D": "Students should spend all their study hours watching entertainment videos.",
-        "E": "Industrial internships should be replaced by virtual simulations.Text 3 (For Questions 33–36): Why English Mastery Matters for Vocational GraduatesIn an increasingly interconnected global economy, mastering English is no longer optional for vocational high school graduates; it is a critical career asset. Technical competence alone is often insufficient when competing in modern industrial workplaces. One major reason is that almost all advanced industrial machinery, software interfaces, and Standard Operating Procedures (SOPs) are written in English. Technicians who understand technical English can troubleshoot equipment errors faster and avoid costly operational mistakes. Furthermore, strong English communication skills open doors to international employment opportunities and higher-paying positions in multinational corporations. In short, proficiency in English empowers vocational graduates to maximize their technical expertise and achieve broader career success."
+        "A": "because",
+        "B": "due to",
+        "C": "since",
+        "D": "although",
+        "E": "therefore"
       },
-      "answer": "C",
-      "explanation": "Kunci jawaban resmi: C.",
+      "answer": "B",
+      "explanation": "Kunci jawaban resmi: B.",
       "hints": [],
       "keyTerms": []
     },
     {
       "id": "bing-33",
       "no": 33,
-      "topik": "Analytical Exposition",
-      "subtopik": "",
+      "topik": "Analytical Exposition Text",
+      "subtopik": "Causal Conjunction",
       "level": "Pilihan Ganda",
-      "question": "Based on Text 3, why do vocational students need to understand technical English?",
+      "question": "Plastic waste clogs drainage systems; _____, many urban areas suffer from severe flooding during the rainy season.\nWhich transitional word best fits the blank?",
       "options": {
-        "A": "Because local workshops prohibit the use of Indonesian language",
-        "B": "Because advanced machinery manuals, software interfaces, and SOPs are mostly written in English",
-        "C": "Because English is the only subject tested during national graduation",
-        "D": "Because technicians rarely interact with modern software interfaces",
-        "E": "Because translated manuals are always available in every factory"
+        "A": "nevertheless",
+        "B": "consequently",
+        "C": "on the other hand",
+        "D": "whereas",
+        "E": "in contrast"
       },
       "answer": "B",
       "explanation": "Kunci jawaban resmi: B.",
@@ -6727,16 +6799,16 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
     {
       "id": "bing-34",
       "no": 34,
-      "topik": "Analytical Exposition",
-      "subtopik": "",
+      "topik": "Analytical Exposition Text",
+      "subtopik": "Simple Present Tense",
       "level": "Pilihan Ganda",
-      "question": "What workplace benefit is mentioned for technicians who possess good English comprehension?",
+      "question": "Which of the following sentences uses the Simple Present Tense correctly for an exposition text?",
       "options": {
-        "A": "They are exempt from following Standard Operating Procedures.",
-        "B": "They can troubleshoot equipment errors faster and prevent costly operational mistakes.",
-        "C": "They never have to operate complex industrial machinery.",
-        "D": "They automatically become company owners upon graduation.",
-        "E": "They can work without any technical background."
+        "A": "Regular exercise reduce the risk of chronic diseases.",
+        "B": "Regular exercise reduces the risk of chronic diseases.",
+        "C": "Regular exercise reduced the risk of chronic diseases yesterday.",
+        "D": "Regular exercise is reducing the risk last week.",
+        "E": "Regular exercise will reduced the risk of chronic diseases."
       },
       "answer": "B",
       "explanation": "Kunci jawaban resmi: B.",
@@ -6746,35 +6818,35 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
     {
       "id": "bing-35",
       "no": 35,
-      "topik": "Analytical Exposition",
-      "subtopik": "",
+      "topik": "Analytical Exposition Text",
+      "subtopik": "Mental Verb",
       "level": "Pilihan Ganda",
-      "question": "Which situation best illustrates the benefit of English skills described in Text 3?",
+      "question": "Identify the mental verb in the following sentence:\n\"Many educators believe that critical thinking is essential for modern learners.\"",
       "options": {
-        "A": "An automotive graduate reads an English diagnostic error code manual and accurately fixes an engine sensor issue.",
-        "B": "A student memorizes English song lyrics without knowing their meanings.",
-        "C": "A worker ignores an English warning label on a chemical container and causes a spill.",
-        "D": "A technician waits three days for a translator before reading a simple machine instruction.",
-        "E": "A graduate refuses to apply to a multinational company because the interview is in English."
+        "A": "educators",
+        "B": "believe",
+        "C": "critical",
+        "D": "essential",
+        "E": "learners"
       },
-      "answer": "A",
-      "explanation": "Kunci jawaban resmi: A.",
+      "answer": "B",
+      "explanation": "Kunci jawaban resmi: B.",
       "hints": [],
       "keyTerms": []
     },
     {
       "id": "bing-36",
       "no": 36,
-      "topik": "Analytical Exposition",
-      "subtopik": "",
+      "topik": "Hortatory Exposition Text",
+      "subtopik": "Passive Voice",
       "level": "Pilihan Ganda",
-      "question": "Based on the author's arguments, what is the relationship between English proficiency and career opportunities?",
+      "question": "Choose the best Passive Voice form to complete the recommendation sentence:\n\"Personal passwords _____ with anyone, including close friends.\"",
       "options": {
-        "A": "English proficiency limits graduates to working only in small local businesses.",
-        "B": "Combining technical skills with English proficiency expands access to international jobs and higher salaries.",
-        "C": "Higher-paying positions in multinational companies depend solely on physical strength.",
-        "D": "English skills are only useful for administrative secretaries, not technical engineers.",
-        "E": "Graduates with strong technical skills will be rejected if they speak English.Text 4 (For Questions 37–40): Artificial Intelligence and Automation in Modern ManufacturingThe rapid adoption of Artificial Intelligence (AI) and smart automation is reshaping modern manufacturing industries. Rather than eliminating human relevance, these technologies significantly elevate production precision and workplace efficiency. AI-powered predictive maintenance systems can analyze sensor data in real time to detect abnormal machine vibrations before a major breakdown occurs. As a result, factories experience less unplanned downtime and lower repair costs. Additionally, automated quality control cameras inspect thousands of products per minute with higher accuracy than the human eye, ensuring consistent product standards. Therefore, embracing AI-driven automation is a strategic necessity for industries aiming to remain competitive, while workers must continuously upgrade their digital skills to operate alongside intelligent machines."
+        "A": "must not share",
+        "B": "must not be shared",
+        "C": "must not sharing",
+        "D": "must not shared",
+        "E": "must not to be shared"
       },
       "answer": "B",
       "explanation": "Kunci jawaban resmi: B.",
@@ -6784,54 +6856,35 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
     {
       "id": "bing-37",
       "no": 37,
-      "topik": "Analytical Exposition",
-      "subtopik": "",
-      "level": "PGK",
-      "question": "(MCMA – Choose TWO correct answers) Based on Text 4, which TWO statements accurately describe the functions of AI in modern manufacturing?",
+      "topik": "Analytical Exposition Text",
+      "subtopik": "Text Organization",
+      "level": "Pilihan Ganda",
+      "question": "Arrange the following jumbled sentences into a coherent Analytical Exposition paragraph!\n(1) First, reading books regularly expands our vocabulary and improves writing skills.\n(2) Therefore, cultivating a daily reading habit brings immense intellectual benefits.\n(3) Reading is one of the most rewarding activities for personal growth.\n(4) Second, it stimulates imagination and strengthens analytical thinking.\nThe correct arrangement is ....",
       "options": {
-        "A": "AI predictive maintenance analyzes sensor data to detect machine anomalies before breakdowns happen.",
-        "B": "Automated quality control cameras inspect products rapidly with high precision.",
-        "C": "AI completely eliminates the need for human workers to upgrade their digital skills.",
-        "D": "Smart automation increases unplanned factory downtime and repair expenses.",
-        "E": "Human eyes are proven to be faster than automated cameras in inspecting thousands of items per minute."
+        "A": "(3) – (1) – (4) – (2)",
+        "B": "(1) – (3) – (4) – (2)",
+        "C": "(3) – (2) – (1) – (4)",
+        "D": "(2) – (1) – (4) – (3)",
+        "E": "(4) – (1) – (3) – (2)"
       },
       "answer": "A",
-      "explanation": "Kunci jawaban resmi: A,B.",
+      "explanation": "Kunci jawaban resmi: A.",
       "hints": [],
       "keyTerms": []
     },
     {
       "id": "bing-38",
       "no": 38,
-      "topik": "Analytical Exposition",
-      "subtopik": "",
-      "level": "PGK",
-      "question": "(MCMA – Choose TWO correct answers) According to Text 4, which TWO actions or outcomes align with the author's viewpoint?",
-      "options": {
-        "A": "Industries adopt AI automation to maintain competitiveness in the modern market.",
-        "B": "Workers need to continuously improve their digital competencies to work alongside intelligent machines.",
-        "C": "Factories should stop using sensors so machines can break down naturally.",
-        "D": "Manufacturers must avoid automated quality inspection to save electricity.",
-        "E": "Employees do not need any technological adaptation in automated factories."
-      },
-      "answer": "A",
-      "explanation": "Kunci jawaban resmi: A,B.",
-      "hints": [],
-      "keyTerms": []
-    },
-    {
-      "id": "bing-39",
-      "no": 39,
-      "topik": "Analytical Exposition",
-      "subtopik": "",
+      "topik": "Hortatory Exposition Text",
+      "subtopik": "Supporting Argument",
       "level": "Pilihan Ganda",
-      "question": "What can be inferred from Text 4 regarding the future role of manufacturing workers?",
+      "question": "Read the thesis statement below!\n\"Public transportation should be improved to reduce traffic congestion in big cities.\"\nWhich sentence is the most relevant supporting argument for this thesis?",
       "options": {
-        "A": "Workers will be completely replaced by robots in every industrial sector within a month.",
-        "B": "Workers who adapt by learning digital and technical skills will remain valuable partners to intelligent machines.",
-        "C": "Manual labor without any technological knowledge will become the highest-paid profession.",
-        "D": "Workers will no longer need to monitor production quality standards.",
-        "E": "Factories will stop hiring vocational graduates who understand sensor technology."
+        "A": "Private luxury cars are becoming more expensive every year.",
+        "B": "Reliable and affordable buses encourage commuters to leave their private vehicles at home, decreasing road density.",
+        "C": "Many people enjoy listening to music while driving alone.",
+        "D": "City parks need more trees and benches for visitors.",
+        "E": "Bicycle lanes are rarely used during heavy storms."
       },
       "answer": "B",
       "explanation": "Kunci jawaban resmi: B.",
@@ -6839,21 +6892,40 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
       "keyTerms": []
     },
     {
+      "id": "bing-39",
+      "no": 39,
+      "topik": "Hortatory Exposition Text",
+      "subtopik": "Recommendation",
+      "level": "Pilihan Ganda",
+      "question": "Which closing sentence indicates that a text belongs to Hortatory Exposition rather than Analytical Exposition?",
+      "options": {
+        "A": "In conclusion, renewable energy is clearly the cleanest power source available today.",
+        "B": "From the facts above, it is evident that reading improves brain function.",
+        "C": "Therefore, the government ought to enforce stricter regulations on industrial waste disposal.",
+        "D": "Thus, time management is undeniably a key factor in student success.",
+        "E": "Based on those reasons, air pollution remains a major global challenge."
+      },
+      "answer": "C",
+      "explanation": "Kunci jawaban resmi: C.",
+      "hints": [],
+      "keyTerms": []
+    },
+    {
       "id": "bing-40",
       "no": 40,
-      "topik": "Analytical Exposition",
-      "subtopik": "",
+      "topik": "Digital Literacy & Social Media Ethics (Netiquette)",
+      "subtopik": "Agreeing",
       "level": "Pilihan Ganda",
-      "question": "What is the implicit reason behind the author's statement that predictive maintenance lowers repair costs?",
+      "question": "Ari: \"I think we should verify this viral news before posting it on our school forum.\"\nBima: \"_____. Spreading unverified news can damage our school's credibility.\"\nWhich response best completes the dialogue?",
       "options": {
-        "A": "Because fixing minor issues early prevents catastrophic machine damage that requires expensive component replacements.",
-        "B": "Because predictive maintenance software is always distributed for free without licensing fees.",
-        "C": "Because machines equipped with AI never experience wear and tear over time.",
-        "D": "Because technicians are no longer paid when automated sensors are installed.",
-        "E": "Because factories throw away damaged machines instead of repairing them."
+        "A": "I totally disagree with your caution",
+        "B": "That's a very sensible point; let's check the official source first",
+        "C": "Why bother checking when everyone already shared it?",
+        "D": "I don't care whether the news is fake or real",
+        "E": "You are overreacting about a simple post"
       },
-      "answer": "A",
-      "explanation": "Kunci jawaban resmi: A.",
+      "answer": "B",
+      "explanation": "Kunci jawaban resmi: B.",
       "hints": [],
       "keyTerms": []
     }

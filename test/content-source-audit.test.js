@@ -16,7 +16,7 @@ function loadContent() {
 
 const expected = {
   "bahasa-indonesia": "Ringkasan Materi & Latihan Soal Bahasa Indonesia Kelas XI.txt",
-  "bahasa-inggris": "Ringkasan Materi & Latihan Soal Bahasa Inggris Kelas XI.txt",
+  "bahasa-inggris": "Ringkasan Materi & Latihan Soal Bahasa Inggris Kelas XI Semester Gasal.pdf",
   "pendidikan-pancasila": "Ringkasan Materi & Latihan Soal Pendidikan Pancasila Kelas XI.txt",
   "mata-pelajaran-pilihan": "Ringkasan Materi & Latihan Soal Mapel Pilihan TOI Kelas XI.txt",
   "bahasa-jawa": "Ringkasan Materi Bahasa Jawa Kelas XI.txt",
@@ -142,4 +142,50 @@ test("materi dan soal Sejarah mengikuti PDF sumber", () => {
   ]);
   assert.match(list[0].options.B, /Belanda tidak mengakui kemerdekaan Indonesia/);
   assert.match(list[19].question, /kembali ke bentuk Negara Kesatuan Republik Indonesia/);
+});
+
+test("materi dan soal Bahasa Inggris mengikuti PDF sumber", () => {
+  const win = loadContent();
+  const study = win.STUDY_CONTENT["bahasa-inggris"];
+  const topics = [
+    "Expressing Opinions, Agreement, and Disagreement",
+    "Analytical Exposition Text",
+    "Hortatory Exposition Text",
+    "Digital Literacy & Social Media Ethics (Netiquette)"
+  ];
+  assert.equal(study.status, "tersedia");
+  assert.match(study.sumber, /Ringkasan Materi & Latihan Soal Bahasa Inggris Kelas XI Semester Gasal\.pdf/);
+  assert.deepEqual(study.topik, topics);
+  assert.equal(study.materiRingkas.length, 4);
+  assert.equal(study.mindMap.cabang.length, 4);
+  assert.ok(study.flashcards.length >= 12);
+  assert.ok(study.poinPenting.length >= 5);
+  assert.ok(study.istilahPenting.length >= 8);
+  for (const branch of study.mindMap.cabang) assert.ok(topics.includes(branch.topik));
+
+  const list = win.QUESTION_BANK["bahasa-inggris"].latihan;
+  assert.equal(list.length, 40);
+  assert.deepEqual(list.map((item) => item.id), Array.from({ length: 40 }, (_, i) => `bing-${i + 1}`));
+  assert.deepEqual(list.map((item) => item.no), Array.from({ length: 40 }, (_, i) => i + 1));
+  assert.deepEqual(list.map((item) => item.answer), [
+    "B", "B", "B", "B", "A", "C", "B", "B", "D", "B",
+    "B", "A", "B", "B", "B", "B", "B", "B", "B", "B",
+    "B", "B", "B", "B", "B", "B", "C", "B", "B", "A",
+    "B", "B", "B", "B", "B", "B", "A", "B", "C", "B"
+  ]);
+  assert.match(list[0].question, /replace printed textbooks with digital tablets/);
+  assert.equal(list[0].answer, "B");
+  assert.match(list[8].question, /In conclusion, sufficient sleep is not a luxury/);
+  assert.equal(list[8].answer, "D");
+  assert.match(list[9].question, /crucial/);
+  assert.equal(list[9].answer, "B");
+  assert.match(list[26].options.C, /two-factor authentication/i);
+  assert.equal(list[26].answer, "C");
+  assert.match(list[39].question, /verify this viral news/);
+  assert.equal(list[39].answer, "B");
+  for (const item of list) {
+    assert.ok(topics.includes(item.topik), `${item.id}: topik asing ${item.topik}`);
+    assert.ok(["A", "B", "C", "D", "E"].includes(item.answer));
+    for (const letter of ["A", "B", "C", "D", "E"]) assert.ok(item.options[letter], `${item.id}: opsi ${letter} kosong`);
+  }
 });

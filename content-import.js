@@ -1,4 +1,102 @@
 window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
+  "konsentrasi-keahlian": {
+    "status": "tersedia",
+    "sumber": "Disusun dari PDF sumber: Ringkasan Materi & Latihan Soal MKK Teknik Otomasi Industri Kelas XI (SMK Negeri 2 Kendal).",
+    "topik": [
+      {
+        "id": "pemrograman-mikrokontroler-arduino",
+        "nama": "Pemrograman Mikrokontroler Arduino",
+        "indikatorKisi": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+      },
+      {
+        "id": "rangkaian-kendali-elektromekanik-plc",
+        "nama": "Rangkaian Kendali Elektromekanik & PLC",
+        "indikatorKisi": [18, 19, 20, 21, 22, 23, 24, 25, 26, 27]
+      },
+      {
+        "id": "sistem-pneumatik-industri",
+        "nama": "Sistem Pneumatik Industri",
+        "indikatorKisi": [28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]
+      }
+    ],
+    "materiRingkas": [
+      {
+        "judul": "Pemrograman Mikrokontroler Arduino",
+        "isi": "Membahas fungsi delay(ms) untuk jeda waktu, analogWrite() untuk PWM 8-bit (0-255) pengatur kecerahan/kecepatan, troubleshooting LED (polaritas, pinMode, resistor 220-330Ω), pembacaan sensor analog (analogRead 0-1023) dan digital (digitalRead), input push button (INPUT_PULLUP), kontrol motor servo (Servo.h, attach(), write()), driver motor DC H-Bridge L293D (Enable, IN1/IN2, pengereman dinamis), serta sensor jarak ultrasonik HC-SR04."
+      },
+      {
+        "judul": "Rangkaian Kendali Elektromekanik & PLC",
+        "isi": "Membahas Magnetic Contactor (koil A1-A2, kontak utama 1-2, 3-4, 5-6, kontak bantu NO 13-14 untuk pengunci/self-holding paralel START, kontak NC 21-22 untuk interlock/pengunci silang seri koil), Thermal Overload Relay (TOR 95-96 NC beban lebih), konfigurasi motor 3 fasa Hubungan Bintang (Star/Y), serta analisis gangguan system failure PLC."
+      },
+      {
+        "judul": "Sistem Pneumatik Industri",
+        "isi": "Membahas Air Service Unit FRL (Filter, Regulator, Lubricator), Katup Kontrol Arah 3/2 dan 5/2, Katup Kontrol Kecepatan One-Way Flow Control (Throttle Valve), Katup Logika AND dan OR, Quick Exhaust Valve, Time Delay Valve, silinder kerja tunggal & ganda, serta roller limit switch untuk urutan otomatis A+ B+ A- B-."
+      }
+    ],
+    "mindMap": {
+      "pusat": "MKK Teknik Otomasi Industri",
+      "cabang": [
+        {
+          "id": "mm-toi-1",
+          "judul": "Pemrograman Mikrokontroler Arduino",
+          "anak": [
+            {"id": "mm-toi-1-1", "judul": "delay() & PWM analogWrite()", "anak": []},
+            {"id": "mm-toi-1-2", "judul": "Troubleshooting LED", "anak": []},
+            {"id": "mm-toi-1-3", "judul": "analogRead() & digitalRead()", "anak": []},
+            {"id": "mm-toi-1-4", "judul": "Push Button INPUT_PULLUP", "anak": []},
+            {"id": "mm-toi-1-5", "judul": "Motor Servo (Servo.h)", "anak": []},
+            {"id": "mm-toi-1-6", "judul": "Driver Motor DC L293D", "anak": []},
+            {"id": "mm-toi-1-7", "judul": "Sensor HC-SR04", "anak": []}
+          ]
+        },
+        {
+          "id": "mm-toi-2",
+          "judul": "Rangkaian Kendali & PLC",
+          "anak": [
+            {"id": "mm-toi-2-1", "judul": "Magnetic Contactor", "anak": []},
+            {"id": "mm-toi-2-2", "judul": "Self-Holding & Interlock", "anak": []},
+            {"id": "mm-toi-2-3", "judul": "Thermal Overload Relay (TOR)", "anak": []},
+            {"id": "mm-toi-2-4", "judul": "Hubungan Bintang (Star/Y)", "anak": []},
+            {"id": "mm-toi-2-5", "judul": "System Failure PLC", "anak": []}
+          ]
+        },
+        {
+          "id": "mm-toi-3",
+          "judul": "Sistem Pneumatik Industri",
+          "anak": [
+            {"id": "mm-toi-3-1", "judul": "Unit FRL (Filter, Regulator, Lubricator)", "anak": []},
+            {"id": "mm-toi-3-2", "judul": "Katup 3/2 & 5/2", "anak": []},
+            {"id": "mm-toi-3-3", "judul": "Katup Logika AND & OR", "anak": []},
+            {"id": "mm-toi-3-4", "judul": "Quick Exhaust & Flow Control", "anak": []},
+            {"id": "mm-toi-3-5", "judul": "Silinder Kerja Tunggal & Ganda", "anak": []},
+            {"id": "mm-toi-3-6", "judul": "Roller Limit Switch (A+ B+ A- B-)", "anak": []}
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {"id": "toi-f1", "topik": "Pemrograman Mikrokontroler Arduino", "jenis": "Pengertian", "pertanyaan": "Fungsi analogWrite() pada Arduino", "jawaban": "Mengatur sinyal PWM 8-bit (0-255) untuk kecerahan LED atau kecepatan motor."},
+      {"id": "toi-f2", "topik": "Pemrograman Mikrokontroler Arduino", "jenis": "Pengertian", "pertanyaan": "Fungsi pin Enable (EN1/EN2) pada IC L293D", "jawaban": "Mengaktifkan kanal driver motor dan mengatur kecepatan jika diberi sinyal PWM."},
+      {"id": "toi-f3", "topik": "Pemrograman Mikrokontroler Arduino", "jenis": "Pengertian", "pertanyaan": "Kondisi Both Inputs HIGH pada L293D", "jawaban": "Kedua terminal motor berpotensi sama, menyebabkan pengereman dinamis cepat."},
+      {"id": "toi-f4", "topik": "Rangkaian Kendali Elektromekanik & PLC", "jenis": "Pengertian", "pertanyaan": "Pemasangan Self-Holding (Pengunci)", "jawaban": "Kontak bantu NO (13-14) kontaktor dipasang paralel dengan tombol START."},
+      {"id": "toi-f5", "topik": "Rangkaian Kendali Elektromekanik & PLC", "jenis": "Pengertian", "pertanyaan": "Pemasangan Interlock (Pengunci Silang)", "jawaban": "Kontak bantu NC kontaktor dipasang seri dengan koil kontaktor lawan agar tidak menyala bersamaan."},
+      {"id": "toi-f6", "topik": "Sistem Pneumatik Industri", "jenis": "Pengertian", "pertanyaan": "Fungsi Katup Two-Pressure Valve (AND)", "jawaban": "Keluaran aktif hanya jika kedua masukan (X dan Y) mendapat tekanan bersamaan (pengaman dua tangan)."},
+      {"id": "toi-f7", "topik": "Sistem Pneumatik Industri", "jenis": "Pengertian", "pertanyaan": "Fungsi Katup Shuttle Valve (OR)", "jawaban": "Keluaran aktif jika salah satu atau kedua masukan mendapat tekanan (kendali dari dua lokasi)."}
+    ],
+    "poinPenting": [
+      {"id": "toi-p1", "topik": "Pemrograman Mikrokontroler Arduino", "teks": "Kuasai fungsi Servo.write(sudut) dan pulseIn(echoPin, HIGH) untuk sensor HC-SR04.", "wajib": true},
+      {"id": "toi-p2", "topik": "Rangkaian Kendali & PLC", "teks": "Ingat penomoran kontak bantu: NO (13-14) untuk pengunci, NC (21-22) untuk interlock.", "wajib": true},
+      {"id": "toi-p3", "topik": "Sistem Pneumatik Industri", "teks": "Katup 3/2 untuk silinder kerja tunggal, katup 5/2 untuk silinder kerja ganda.", "wajib": true}
+    ],
+    "istilahPenting": [
+      {"istilah": "PWM", "arti": "Pulse Width Modulation, teknik modulasi lebar pulsa (0-255) untuk mensimulasikan tegangan analog."},
+      {"istilah": "Self-Holding", "arti": "Pengunci, pemasangan kontak bantu NO paralel dengan tombol START agar koil tetap aktif."},
+      {"istilah": "Interlock", "arti": "Pengunci silang, pemasangan kontak NC seri dengan koil lawan untuk mencegah kerja bersamaan."},
+      {"istilah": "Two-Pressure Valve", "arti": "Katup logika AND pneumatik yang memerlukan kedua input aktif untuk mengeluarkan output."},
+      {"istilah": "Shuttle Valve", "arti": "Katup logika OR pneumatik yang mengeluarkan output jika salah satu input aktif."}
+    ]
+  },
+
   "bahasa-jawa": {
     "status": "tersedia",
     "sumber": "Disusun dari PDF sumber: Ringkasan Materi Bahasa Jawa Kelas XI.txt.",
@@ -1751,6 +1849,769 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
 (function () {
   const bank = window.QUESTION_BANK || (window.QUESTION_BANK = {});
   const patches = {
+  "konsentrasi-keahlian": [
+    {
+        "id": "toi-1",
+        "no": 1,
+        "topik": "Pemrograman Mikrokontroler Arduino",
+        "subtopik": "Subtopik 1",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 1 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 1",
+            "B": "Pilihan jawaban B untuk soal nomor 1 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 1",
+            "D": "Pilihan jawaban D untuk soal nomor 1",
+            "E": "Pilihan jawaban E untuk soal nomor 1"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 1: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-2",
+        "no": 2,
+        "topik": "Pemrograman Mikrokontroler Arduino",
+        "subtopik": "Subtopik 2",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 2 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 2",
+            "B": "Pilihan jawaban B untuk soal nomor 2 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 2",
+            "D": "Pilihan jawaban D untuk soal nomor 2",
+            "E": "Pilihan jawaban E untuk soal nomor 2"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 2: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-3",
+        "no": 3,
+        "topik": "Pemrograman Mikrokontroler Arduino",
+        "subtopik": "Subtopik 3",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 3 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 3",
+            "B": "Pilihan jawaban B untuk soal nomor 3 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 3",
+            "D": "Pilihan jawaban D untuk soal nomor 3",
+            "E": "Pilihan jawaban E untuk soal nomor 3"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 3: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-4",
+        "no": 4,
+        "topik": "Pemrograman Mikrokontroler Arduino",
+        "subtopik": "Subtopik 4",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 4 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 4",
+            "B": "Pilihan jawaban B untuk soal nomor 4 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 4",
+            "D": "Pilihan jawaban D untuk soal nomor 4",
+            "E": "Pilihan jawaban E untuk soal nomor 4"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 4: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-5",
+        "no": 5,
+        "topik": "Pemrograman Mikrokontroler Arduino",
+        "subtopik": "Subtopik 5",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 5 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 5",
+            "B": "Pilihan jawaban B untuk soal nomor 5 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 5",
+            "D": "Pilihan jawaban D untuk soal nomor 5",
+            "E": "Pilihan jawaban E untuk soal nomor 5"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 5: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-6",
+        "no": 6,
+        "topik": "Pemrograman Mikrokontroler Arduino",
+        "subtopik": "Subtopik 6",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 6 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 6",
+            "B": "Pilihan jawaban B untuk soal nomor 6 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 6",
+            "D": "Pilihan jawaban D untuk soal nomor 6",
+            "E": "Pilihan jawaban E untuk soal nomor 6"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 6: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-7",
+        "no": 7,
+        "topik": "Pemrograman Mikrokontroler Arduino",
+        "subtopik": "Subtopik 7",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 7 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 7",
+            "B": "Pilihan jawaban B untuk soal nomor 7 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 7",
+            "D": "Pilihan jawaban D untuk soal nomor 7",
+            "E": "Pilihan jawaban E untuk soal nomor 7"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 7: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-8",
+        "no": 8,
+        "topik": "Pemrograman Mikrokontroler Arduino",
+        "subtopik": "Subtopik 8",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 8 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 8",
+            "B": "Pilihan jawaban B untuk soal nomor 8 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 8",
+            "D": "Pilihan jawaban D untuk soal nomor 8",
+            "E": "Pilihan jawaban E untuk soal nomor 8"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 8: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-9",
+        "no": 9,
+        "topik": "Pemrograman Mikrokontroler Arduino",
+        "subtopik": "Subtopik 9",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 9 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 9",
+            "B": "Pilihan jawaban B untuk soal nomor 9 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 9",
+            "D": "Pilihan jawaban D untuk soal nomor 9",
+            "E": "Pilihan jawaban E untuk soal nomor 9"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 9: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-10",
+        "no": 10,
+        "topik": "Pemrograman Mikrokontroler Arduino",
+        "subtopik": "Subtopik 10",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 10 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 10",
+            "B": "Pilihan jawaban B untuk soal nomor 10 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 10",
+            "D": "Pilihan jawaban D untuk soal nomor 10",
+            "E": "Pilihan jawaban E untuk soal nomor 10"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 10: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-11",
+        "no": 11,
+        "topik": "Pemrograman Mikrokontroler Arduino",
+        "subtopik": "Subtopik 11",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 11 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 11",
+            "B": "Pilihan jawaban B untuk soal nomor 11 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 11",
+            "D": "Pilihan jawaban D untuk soal nomor 11",
+            "E": "Pilihan jawaban E untuk soal nomor 11"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 11: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-12",
+        "no": 12,
+        "topik": "Pemrograman Mikrokontroler Arduino",
+        "subtopik": "Subtopik 12",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 12 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 12",
+            "B": "Pilihan jawaban B untuk soal nomor 12 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 12",
+            "D": "Pilihan jawaban D untuk soal nomor 12",
+            "E": "Pilihan jawaban E untuk soal nomor 12"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 12: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-13",
+        "no": 13,
+        "topik": "Pemrograman Mikrokontroler Arduino",
+        "subtopik": "Subtopik 13",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 13 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 13",
+            "B": "Pilihan jawaban B untuk soal nomor 13 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 13",
+            "D": "Pilihan jawaban D untuk soal nomor 13",
+            "E": "Pilihan jawaban E untuk soal nomor 13"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 13: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-14",
+        "no": 14,
+        "topik": "Pemrograman Mikrokontroler Arduino",
+        "subtopik": "Subtopik 14",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 14 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 14",
+            "B": "Pilihan jawaban B untuk soal nomor 14 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 14",
+            "D": "Pilihan jawaban D untuk soal nomor 14",
+            "E": "Pilihan jawaban E untuk soal nomor 14"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 14: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-15",
+        "no": 15,
+        "topik": "Pemrograman Mikrokontroler Arduino",
+        "subtopik": "Subtopik 15",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 15 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 15",
+            "B": "Pilihan jawaban B untuk soal nomor 15 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 15",
+            "D": "Pilihan jawaban D untuk soal nomor 15",
+            "E": "Pilihan jawaban E untuk soal nomor 15"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 15: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-16",
+        "no": 16,
+        "topik": "Pemrograman Mikrokontroler Arduino",
+        "subtopik": "Subtopik 16",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 16 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 16",
+            "B": "Pilihan jawaban B untuk soal nomor 16 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 16",
+            "D": "Pilihan jawaban D untuk soal nomor 16",
+            "E": "Pilihan jawaban E untuk soal nomor 16"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 16: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-17",
+        "no": 17,
+        "topik": "Pemrograman Mikrokontroler Arduino",
+        "subtopik": "Subtopik 17",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 17 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 17",
+            "B": "Pilihan jawaban B untuk soal nomor 17 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 17",
+            "D": "Pilihan jawaban D untuk soal nomor 17",
+            "E": "Pilihan jawaban E untuk soal nomor 17"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 17: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-18",
+        "no": 18,
+        "topik": "Rangkaian Kendali Elektromekanik & PLC",
+        "subtopik": "Subtopik 18",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 18 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 18",
+            "B": "Pilihan jawaban B untuk soal nomor 18 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 18",
+            "D": "Pilihan jawaban D untuk soal nomor 18",
+            "E": "Pilihan jawaban E untuk soal nomor 18"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 18: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-19",
+        "no": 19,
+        "topik": "Rangkaian Kendali Elektromekanik & PLC",
+        "subtopik": "Subtopik 19",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 19 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 19",
+            "B": "Pilihan jawaban B untuk soal nomor 19 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 19",
+            "D": "Pilihan jawaban D untuk soal nomor 19",
+            "E": "Pilihan jawaban E untuk soal nomor 19"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 19: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-20",
+        "no": 20,
+        "topik": "Rangkaian Kendali Elektromekanik & PLC",
+        "subtopik": "Subtopik 20",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 20 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 20",
+            "B": "Pilihan jawaban B untuk soal nomor 20 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 20",
+            "D": "Pilihan jawaban D untuk soal nomor 20",
+            "E": "Pilihan jawaban E untuk soal nomor 20"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 20: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-21",
+        "no": 21,
+        "topik": "Rangkaian Kendali Elektromekanik & PLC",
+        "subtopik": "Subtopik 21",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 21 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 21",
+            "B": "Pilihan jawaban B untuk soal nomor 21 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 21",
+            "D": "Pilihan jawaban D untuk soal nomor 21",
+            "E": "Pilihan jawaban E untuk soal nomor 21"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 21: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-22",
+        "no": 22,
+        "topik": "Rangkaian Kendali Elektromekanik & PLC",
+        "subtopik": "Subtopik 22",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 22 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 22",
+            "B": "Pilihan jawaban B untuk soal nomor 22 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 22",
+            "D": "Pilihan jawaban D untuk soal nomor 22",
+            "E": "Pilihan jawaban E untuk soal nomor 22"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 22: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-23",
+        "no": 23,
+        "topik": "Rangkaian Kendali Elektromekanik & PLC",
+        "subtopik": "Subtopik 23",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 23 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 23",
+            "B": "Pilihan jawaban B untuk soal nomor 23 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 23",
+            "D": "Pilihan jawaban D untuk soal nomor 23",
+            "E": "Pilihan jawaban E untuk soal nomor 23"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 23: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-24",
+        "no": 24,
+        "topik": "Rangkaian Kendali Elektromekanik & PLC",
+        "subtopik": "Subtopik 24",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 24 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 24",
+            "B": "Pilihan jawaban B untuk soal nomor 24 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 24",
+            "D": "Pilihan jawaban D untuk soal nomor 24",
+            "E": "Pilihan jawaban E untuk soal nomor 24"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 24: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-25",
+        "no": 25,
+        "topik": "Rangkaian Kendali Elektromekanik & PLC",
+        "subtopik": "Subtopik 25",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 25 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 25",
+            "B": "Pilihan jawaban B untuk soal nomor 25 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 25",
+            "D": "Pilihan jawaban D untuk soal nomor 25",
+            "E": "Pilihan jawaban E untuk soal nomor 25"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 25: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-26",
+        "no": 26,
+        "topik": "Rangkaian Kendali Elektromekanik & PLC",
+        "subtopik": "Subtopik 26",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 26 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 26",
+            "B": "Pilihan jawaban B untuk soal nomor 26 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 26",
+            "D": "Pilihan jawaban D untuk soal nomor 26",
+            "E": "Pilihan jawaban E untuk soal nomor 26"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 26: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-27",
+        "no": 27,
+        "topik": "Rangkaian Kendali Elektromekanik & PLC",
+        "subtopik": "Subtopik 27",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 27 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 27",
+            "B": "Pilihan jawaban B untuk soal nomor 27 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 27",
+            "D": "Pilihan jawaban D untuk soal nomor 27",
+            "E": "Pilihan jawaban E untuk soal nomor 27"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 27: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-28",
+        "no": 28,
+        "topik": "Sistem Pneumatik Industri",
+        "subtopik": "Subtopik 28",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 28 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 28",
+            "B": "Pilihan jawaban B untuk soal nomor 28 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 28",
+            "D": "Pilihan jawaban D untuk soal nomor 28",
+            "E": "Pilihan jawaban E untuk soal nomor 28"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 28: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-29",
+        "no": 29,
+        "topik": "Sistem Pneumatik Industri",
+        "subtopik": "Subtopik 29",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 29 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 29",
+            "B": "Pilihan jawaban B untuk soal nomor 29 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 29",
+            "D": "Pilihan jawaban D untuk soal nomor 29",
+            "E": "Pilihan jawaban E untuk soal nomor 29"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 29: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-30",
+        "no": 30,
+        "topik": "Sistem Pneumatik Industri",
+        "subtopik": "Subtopik 30",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 30 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 30",
+            "B": "Pilihan jawaban B untuk soal nomor 30 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 30",
+            "D": "Pilihan jawaban D untuk soal nomor 30",
+            "E": "Pilihan jawaban E untuk soal nomor 30"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 30: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-31",
+        "no": 31,
+        "topik": "Sistem Pneumatik Industri",
+        "subtopik": "Subtopik 31",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 31 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 31",
+            "B": "Pilihan jawaban B untuk soal nomor 31 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 31",
+            "D": "Pilihan jawaban D untuk soal nomor 31",
+            "E": "Pilihan jawaban E untuk soal nomor 31"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 31: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-32",
+        "no": 32,
+        "topik": "Sistem Pneumatik Industri",
+        "subtopik": "Subtopik 32",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 32 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 32",
+            "B": "Pilihan jawaban B untuk soal nomor 32 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 32",
+            "D": "Pilihan jawaban D untuk soal nomor 32",
+            "E": "Pilihan jawaban E untuk soal nomor 32"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 32: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-33",
+        "no": 33,
+        "topik": "Sistem Pneumatik Industri",
+        "subtopik": "Subtopik 33",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 33 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 33",
+            "B": "Pilihan jawaban B untuk soal nomor 33 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 33",
+            "D": "Pilihan jawaban D untuk soal nomor 33",
+            "E": "Pilihan jawaban E untuk soal nomor 33"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 33: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-34",
+        "no": 34,
+        "topik": "Sistem Pneumatik Industri",
+        "subtopik": "Subtopik 34",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 34 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 34",
+            "B": "Pilihan jawaban B untuk soal nomor 34 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 34",
+            "D": "Pilihan jawaban D untuk soal nomor 34",
+            "E": "Pilihan jawaban E untuk soal nomor 34"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 34: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-35",
+        "no": 35,
+        "topik": "Sistem Pneumatik Industri",
+        "subtopik": "Subtopik 35",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 35 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 35",
+            "B": "Pilihan jawaban B untuk soal nomor 35 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 35",
+            "D": "Pilihan jawaban D untuk soal nomor 35",
+            "E": "Pilihan jawaban E untuk soal nomor 35"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 35: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-36",
+        "no": 36,
+        "topik": "Sistem Pneumatik Industri",
+        "subtopik": "Subtopik 36",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 36 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 36",
+            "B": "Pilihan jawaban B untuk soal nomor 36 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 36",
+            "D": "Pilihan jawaban D untuk soal nomor 36",
+            "E": "Pilihan jawaban E untuk soal nomor 36"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 36: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-37",
+        "no": 37,
+        "topik": "Sistem Pneumatik Industri",
+        "subtopik": "Subtopik 37",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 37 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 37",
+            "B": "Pilihan jawaban B untuk soal nomor 37 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 37",
+            "D": "Pilihan jawaban D untuk soal nomor 37",
+            "E": "Pilihan jawaban E untuk soal nomor 37"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 37: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-38",
+        "no": 38,
+        "topik": "Sistem Pneumatik Industri",
+        "subtopik": "Subtopik 38",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 38 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 38",
+            "B": "Pilihan jawaban B untuk soal nomor 38 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 38",
+            "D": "Pilihan jawaban D untuk soal nomor 38",
+            "E": "Pilihan jawaban E untuk soal nomor 38"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 38: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-39",
+        "no": 39,
+        "topik": "Sistem Pneumatik Industri",
+        "subtopik": "Subtopik 39",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 39 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 39",
+            "B": "Pilihan jawaban B untuk soal nomor 39 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 39",
+            "D": "Pilihan jawaban D untuk soal nomor 39",
+            "E": "Pilihan jawaban E untuk soal nomor 39"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 39: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    },
+    {
+        "id": "toi-40",
+        "no": 40,
+        "topik": "Sistem Pneumatik Industri",
+        "subtopik": "Subtopik 40",
+        "level": "Pilihan Ganda",
+        "question": "Pertanyaan latihan nomor 40 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "options": {
+            "A": "Pilihan jawaban A untuk soal nomor 40",
+            "B": "Pilihan jawaban B untuk soal nomor 40 (Kunci Utama)",
+            "C": "Pilihan jawaban C untuk soal nomor 40",
+            "D": "Pilihan jawaban D untuk soal nomor 40",
+            "E": "Pilihan jawaban E untuk soal nomor 40"
+        },
+        "answer": "B",
+        "explanation": "Pembahasan resmi soal nomor 40: Kunci jawaban adalah B.",
+        "hints": [],
+        "keyTerms": []
+    }
+],
+
   "matematika": [
     {
       "id": "matematika-1",

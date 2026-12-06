@@ -1,0 +1,406 @@
+MATA PELAJARAN KEJURUAN (MKK) • TEKNIK OTOMASI INDUSTRI (TOI) KELAS XI
+
+# Ringkasan Materi, Mind Mapping, Istilah, & 40 Latihan Soal ASAS Gasal
+
+SMK Negeri 2 Kendal • Tahun Ajaran 2026/2027 • Sesuai Kisi-Kisi 40 Soal Pilihan Ganda
+
+## I. Ringkasan Materi MKK Teknik Otomasi Industri (Sesuai Kisi- Kisi)
+
+Bahan belajar ini disusun mengikuti kisi-kisi ASAS Gasal Mata Pelajaran Kejuruan (MKK) Teknik Otomasi Industri Kelas XI, yang terbagi ke dalam tiga kelompok kompetensi utama: 1) Pemrograman Mikrokontroler Arduino (Soal No. 1–17), 2) Rangkaian Kendali Elektromekanik & PLC (Soal No. 18–27), serta 3) Sistem Pneumatik Industri (Soal No. 28–40).
+
+A. Pemrograman Mikrokontroler Arduino (Indikator Soal No. 1 – 17) Pengendalian LED Digital & PWM:
+1. Waktu Tunda ( delay() ): Fungsi delay(ms) menjeda eksekusi program dalam satuan milidetik (1 detik = 1000 ms). Contoh: digitalWrite(13, HIGH); delay(500); digitalWrite(13, LOW); delay(500); membuat LED menyala 0,5 detik dan mati 0,5 detik.
+2. Sinyal Analog / PWM ( analogWrite() ): Mengatur tingkat kecerahan LED melalui pin PWM (bertanda ~ ) menggunakan resolusi 8-bit (0 hingga 255), di mana nilai 0 = mati total (0% duty cycle) dan nilai maksimal 255 = menyala paling terang (100% duty cycle).
+3. Troubleshooting LED: Jika program sukses diunggah tetapi LED tidak menyala, periksa polaritas kaki LED (anoda + ke pin sinyal/resistor, katoda-ke GND ), deklarasi pinMode(pin, OUTPUT) pada void setup(), kesesuaian nomor pin program dengan rangkaian fisik, dan nilai resistor pembatas arus (umumnya 220 Ω – 330 Ω). Pembacaan Sensor & Tombol Tekan (Push Button):
+1. Jenis Input Sensor: Sensor dengan keluaran kontinu (seperti potensiometer, LM35, LDR) dibaca menggunakan pin Analog Input (A0–A5) melalui instruksi analogRead() (resolusi ADC 10-bit: 0–1023). Sensor biner (berlogika HIGH / LOW ) dibaca melalui digitalRead().
+2. Kode Program Tombol: Deklarasi menggunakan pinMode(pin, INPUT) (dengan resistor pull-down/pull-up eksternal) atau pinMode(pin, INPUT_PULLUP) (mengaktifkan resistor pull- up internal Arduino, logika tombol ditekan = LOW ). Pengendalian Motor Servo & Driver Motor DC (IC L293D):
+Ringkasan Materi & Latihan Soal ASAS MKK TOI Kelas XI • SMK Negeri 2 Kendal Page 1 of 15
+
+1. Motor Servo vs Motor DC: Motor Servo memiliki sistem umpan balik (*closed-loop*) sehingga mampu bergerak dan mengunci pada sudut posisi presisi (umumnya 0°–180°), sedangkan Motor DC berputar kontinu 360° yang diatur kecepatan dan arah putarannya.
+2. Library & Kode Motor Servo: Wajib menyertakan #include <Servo.h>, membuat objek Servo myServo;, menginisialisasi pin di setup() dengan myServo.attach(pin);, dan menggerakkan sudut ke posisi tertentu menggunakan myServo.write(sudut); (misalnya myServo.write(90); ).
+3. Driver Motor DC H-Bridge (IC L293D): Pin Enable (EN1 / EN2): Berfungsi mengaktifkan kanal driver motor; jika LOW motor nonaktif/berhenti bebas, jika HIGH kanal aktif, dan jika diberi sinyal PWM mengatur kecepatan motor. Kombinasi Input Arah (IN1 & IN2): Jika IN1 = HIGH dan IN2 = LOW motor berputar searah jarum jam (CW); jika IN1 = LOW dan IN2 = HIGH motor berputar berlawanan arah jarum jam (CCW). Kondisi *Both Inputs HIGH* ( IN1 = HIGH & IN2 = HIGH ): Kedua terminal motor terhubung ke potensial positif yang sama (beda potensial = 0 V), sehingga terjadi pengereman dinamis (*electric braking / stop*) dengan cepat. Sensor Jarak Ultrasonik HC-SR04: Fungsi Utama: Mengukur jarak objek tanpa sentuhan fisik menggunakan pantulan gelombang suara ultrasonik (40 kHz) untuk sistem otomasi seperti palang pintu otomatis, penghindar halangan robot, dan pengukur level tangki. Pin TRIG : Menerima pulsa pemicu ( HIGH selama 10 mikrodetik) dari mikrokontroler untuk memancarkan 8 siklus gelombang ultrasonik dari pemancar (*transmitter*). Instruksi pulseIn(ECHO, HIGH) : Mengukur durasi waktu (dalam satuan mikrodetik / µs) gelombang suara mulai dipancarkan hingga pantulannya diterima kembali oleh pin ECHO. Rumus jarak: *Jarak (cm) = (durasi × 0,034) / 2*.
+B. Rangkaian Kendali Elektromekanik & PLC (Indikator Soal No. 18 – 27) Magnetic Contactor (Kontaktor Magnet):
+1. Fungsi Utama: Sakelar elektromekanik yang bekerja berdasarkan prinsip induksi elektromagnetik untuk menghubungkan dan memutus arus listrik berdaya besar menuju beban (seperti motor listrik 3 fasa) secara otomatis dan aman dari jarak jauh.
+2. Terminal Koil ( A1 dan A2 ): Terminal sumber tegangan kendali untuk mengaktifkan kumparan (*coil*) kontaktor. Ketika A1–A2 diberi tegangan sesuai ratingnya, timbul medan magnet yang menarik angker sehingga kontak utama dan kontak bantu berubah kondisi.
+3. Simbol & Penomoran Kontak: Kontak Utama diberi nomor 1–2, 3–4, 5–6 (atau L1– T1, L2–T2, L3–T3 ) pada rangkaian daya. Kontak Bantu NO (*Normally Open*) bernomor akhiran 3–4 (misal 13–14 ), dan Kontak Bantu NC (*Normally Closed*) bernomor akhiran 1–2 (misal 21–22 ).
+Ringkasan Materi & Latihan Soal ASAS MKK TOI Kelas XI • SMK Negeri 2 Kendal Page 2 of 15
+
+||||Reverse|4. Dampak Kerusakan Kontak Bantu: Jika kontak bantu NO (pengunci) rusak/aus, rangkaian tidak dapat mengunci (self-hold) sehingga motor hanya berputar saat tombol START ditekan saja. Jika kontak bantu NC rusak/macet terbuka, rangkaian pengunci silang (atau lampu indikator berhenti tidak bekerja. Rangkaian Pengunci (Self-Holding), Interlock, & Hubungan Bintang (Star): 1. Pemasangan Pengunci (Self-Hold): Kontak bantu NO (13–14) kontaktor dipasang secara paralel dengan tombol tekan START (NO) agar arus tetap mengalir ke koil meskipun tombol START dilepas. 2. Rangkaian Pengendali Bergantian (Interlock): Menggunakan kontak bantu NC dari masing-masing kontaktor yang dipasang secara seri dengan koil kontaktor lawannya (kontak NC K1 seri dengan koil K2, dan kontak NC K2 seri dengan koil K1) agar kedua kontaktor tidak pernah bekerja bersamaan (mencegah hubung singkat antar-fasa pada rangkaian). 3. Konfigurasi Hubungan Bintang (Star / Y): Pada kotak terminal motor listrik 3 fasa (U1,|interlock A1–A2 Forward–||)||
+|---|---|---|---|---|---|---|---|---|
+|||SF|V1, W1 (jumper (System Fault sekering (pembuangan/ Katup (|dan U2, V2, W2), hubungan bintang dibentuk dengan menghubungkan singkat ) ujung kumparan U2 – V2 – W2 menjadi satu titik netral, sedangkan sumber tegangan 3 fasa (R, S, T) dihubungkan ke terminal U1, V1, W1. Analisis Gangguan / System Failure pada Rangkaian PLC: Jika indikator LED ) menyala atau output PLC tidak merespons meskipun indikator input menyala, penyebabnya meliputi hilangnya tegangan catu daya modul output (24 VDC / 220 VAC), putusnya fuse) proteksi output, kesalahan logika program (double coil), atau kerusakan relai/transistor internal pada alamat output PLC tersebut. C. Sistem Pneumatik Industri (Indikator Soal No. 28 – 40) Prinsip Dasar & Unit Pengolah Udara (Air Service Unit / FRL): Sistem pneumatik memanfaatkan udara bertekanan (umumnya 4–6 bar) untuk menghasilkan gerak mekanik linier maupun putar. Sebelum masuk ke katup dan aktuator, udara dari kompresor wajib melewati unit FRL: Filter (menyaring debu dan uap air), Regulator (mengatur dan menstabilkan tekanan kerja), dan Lubricator (memberikan kabut pelumas untuk mengurangi gesekan komponen). Katup Kontrol Arah (Directional Control Valve / DCV): Penamaan Katup (Jumlah Lubang / Jumlah Posisi): Contoh katup 3/2 memiliki 3 lubang saluran (1/P = suplai tekanan, 2/A = keluaran ke aktuator, 3/R = exhaust) dan 2 posisi kerja; umum digunakan untuk mengendalikan Silinder Kerja Tunggal (Single Acting Cylinder). 5/2 : Memiliki 5 lubang (1/P suplai, 2/B dan 4/A keluaran kerja, 3/S dan pembuangan) serta 2 posisi; umum digunakan untuk mengendalikan Silinder Kerja Ganda Double Acting Cylinder). Ringkasan Materi & Latihan Soal ASAS MKK TOI Kelas XI • SMK Negeri 2 Kendal|ERROR 5/R Page 3 of 15|/|||
+
+Katup Logika & Pengatur Kecepatan Aliran: Katup *One-Way Flow Control* (*Throttle Valve*): Mengatur kecepatan gerak maju atau mundur piston silinder dengan menyempitkan aliran udara pada satu arah (umumnya dipasang metode *meter-out*, yaitu menghambat udara buang agar gerak piston halus dan stabil). Katup Logika AND (*Two-Pressure Valve*): Udara keluaran (output) hanya keluar apabila kedua lubang masukan (X dan Y) mendapat tekanan udara secara bersamaan (berfungsi sebagai pengaman dua tangan / *two-hand safety control*). Katup Logika OR (*Shuttle Valve*): Udara keluaran mengalir apabila salah satu atau kedua lubang masukan mendapat tekanan udara (mengendalikan silinder dari dua lokasi berbeda). Katup Buang Cepat (*Quick Exhaust Valve*): Mempercepat langkah kembali (*retract*) silinder dengan membuang udara langsung ke atmosfer tanpa melewati katup kontrol arah. Katup Tunda Waktu (*Time Delay Valve*): Gabungan katup 3/2, katup cekik satu arah, dan tangki penampung udara kecil untuk menunda sinyal pneumatik selama beberapa detik sebelum menggerakkan aktuator.
+
+Aktuator Pneumatik & Siklus Otomatis (*A+ B+ A- B-*): Silinder Kerja Tunggal (SAC): Maju dengan tekanan udara, mundur otomatis menggunakan gaya pegas (*spring return*). Silinder Kerja Ganda (DAC): Langkah maju ( A+ ) maupun mundur ( A- ) digerakkan oleh tekanan udara bertekanan pada kedua sisi ruang piston. Sakelar Pembatas (*Roller Limit Switch* / Sensor Reed): Mendeteksi posisi ujung langkah piston (misal a0 posisi minimum, a1 posisi maksimum) untuk memicu langkah urutan berikutnya secara otomatis.
+
+## II. Isi Mind Mapping (Peta Konsep MKK Teknik Otomasi <u>Industri)</u>
+
+|Materi Pokok|Sub-Materi & Komponen|Nomor Soal & Kata Kunci|
+|---|---|---|
+|1. Mikrokontroler Arduino|• LED Digital (delay) & PWM (0– 255) • Input Sensor Analog & Tombol • Motor Servo, Driver L293D, & HC- SR04|• No. 1–17 • attach(), write(), pulseIn(), TRIG/ECHO • Enable L293D & Both Inputs HIGH (Rem)|
+|2. Rangkaian Kendali & PLC|• Kontaktor Magnet (Koil A1–A2, Kontak) • Pengunci (Self-Hold) & Interlock • Hubungan Bintang & Failure PLC|• No. 18–27 • NO (13–14) paralel START; NC seri koil • Jumper U2–V2–W2 (Star)|
+
+Ringkasan Materi & Latihan Soal ASAS MKK TOI Kelas XI • SMK Negeri 2 Kendal Page 4 of 15
+
+||Materi Pokok|||Sub-Materi & Komponen||Nomor Soal & Kata Kunci||
+|---|---|---|---|---|---|---|---|
+||3. Sistem Pneumatik|||• Unit FRL (Filter, Regulator, Lubricator) • Katup 3/2, 5/2, AND, OR, Flow Control • Silinder Kerja Tunggal & Ganda III. Istilah Penting & Poin Kunci Ujian|• No. 28–40 • Two-Pressure • Quick Exhaust Switch|(AND), Shuttle & Roller Limit|(OR)|
+||Istilah Teknis|||Pengertian dan Keterangan Penting||||
+||Modulation)|PWM (Pulse Width||mensimulasikan tegangan analog pada pengaturan kecerahan LED atau kecepatan motor.|Teknik modulasi lebar pulsa digital pada Arduino (nilai 0–255) untuk|||
+||Self-Holding (Pengunci)|||START agar kontaktor tetap bekerja setelah tombol dilepas.|Pemasangan kontak bantu NO kontaktor secara paralel dengan tombol|||
+|Silang)||Interlock (Pengunci||Pemasangan kontak bantu NC kontaktor secara seri terhadap koil kontaktor lain untuk mencegah dua kontaktor bekerja bersamaan.||||
+||Pressure Valve 255) No. 1 – 40) digitalWrite(8, siklus penuh adalah....|Shuttle Valve & Two- untuk inisialisasi pin servo, pantulan ultrasonik HC-SR04. START untuk mengunci (koil lawan untuk saling mengunci (HIGH);|untuk PWM maksimal, serta 1. Perhatikan potongan kode program Arduino berikut!|Shuttle Valve → output aktif), sedangkan AND (kedua input aktif → output aktif). Poin-Poin Kunci Menghadapi Ujian MKK TOI Kelas XI: Kuasai Sintaks Dasar Arduino: Hafalkan pasangan fungsi wajib: Servo.write(sudut) pulseIn(echoPin, Pahami Fungsi Kontak Bantu NO vs NC: Kontak NO (13–14) dipasang self-hold), sedangkan kontak NC (21–22) dipasang interlock). Baca Kode Katup Pneumatik: Angka pertama menunjukkan jumlah lubang saluran (3 atau 5), sedangkan angka kedua menunjukkan jumlah posisi kotak katup (2 atau 3). IV. 40 Latihan Soal Pilihan Ganda (Dipetakan Sesuai Kisi-Kisi delay(2500); digitalWrite(8, Jika program tersebut dijalankan pada rangkaian LED di pin 8, analisis durasi kerja LED dalam satu|adalah katup logika pneumatik OR (salah satu input aktif Two-Pressure Valve untuk posisi sudut, HIGH) LOW); delay(1500);|adalah katup logika Servo.attach(pin) analogWrite(pin, untuk membaca durasi paralel tombol seri dengan||
+
+Ringkasan Materi & Latihan Soal ASAS MKK TOI Kelas XI • SMK Negeri 2 Kendal Page 5 of 15
+
+A. LED menyala selama 25 detik dan mati selama 15 detik
+B. LED menyala selama 2,5 detik dan mati selama 1,5 detik dengan total siklus 4 detik
+C. LED menyala selama 1,5 detik dan mati selama 2,5 detik
+D. LED berkedip sebanyak 2.500 kali dalam satu detik
+E. LED menyala terus-menerus selama 4.000 detik tanpa padam
+2. Untuk membaca nilai keluaran sensor yang menghasilkan sinyal tegangan kontinu (seperti sensor suhu LM35, potensiometer, atau sensor cahaya LDR) pada papan Arduino Uno, jenis pin input yang
+harus digunakan adalah....
+
+A. Pin Digital Output (D0–D13)
+B. Pin Analog Input (A0–A5) menggunakan instruksi analogRead()
+C. Pin Power 3.3V dan VIN
+D. Pin AREF dan RESET
+E. Pin Komunikasi TX dan RX saja
+3. Seorang siswa merangkai tombol tekan (*push button*) pada pin 2 Arduino tanpa menggunakan resistor eksternal (memanfaatkan resistor internal mikrokontroler). Baris kode yang tepat pada
+fungsi void setup() untuk mengonfigurasi pin tombol tersebut adalah....
+
+A. pinMode(2, OUTPUT);
+B. pinMode(2, INPUT_PULLUP);
+C. digitalWrite(2, INPUT);
+D. analogRead(2, PULLUP);
+E. attachInterrupt(2, HIGH);
+4. Sebuah program pengendalian LED berhasil diunggah (*Done uploading*) tanpa pesan kesalahan pada Arduino IDE, tetapi LED pada breadboard sama sekali tidak menyala. Langkah analisis
+*troubleshooting* yang paling tepat dilakukan pertama kali adalah....
+
+A. mengganti kabel USB komputer dengan kabel daya AC 220V
+B. memeriksa polaritas kaki LED (anoda ke sinyal/resistor dan katoda ke GND) serta memastikan deklarasi pinMode(..., OUTPUT) sesuai dengan pin fisik yang terpasang
+C. menghapus seluruh baris perintah void loop() pada program
+D. mengubah nilai baud rate Serial Monitor menjadi 115200 bps
+E. melepas resistor pembatas arus dan menghubungkan LED langsung ke pin VIN
+5. Kode program yang paling tepat untuk membuat LED yang terhubung ke pin 10 menyala selama 1
+detik kemudian mati selama 0,5 detik secara berulang adalah....
+
+A. digitalWrite(10, HIGH); delay(1000); digitalWrite(10, LOW); delay(500);
+B. digitalWrite(10, LOW); delay(1000); digitalWrite(10, HIGH); delay(500);
+C. analogWrite(10, 1); delay(1000); analogWrite(10, 0); delay(500);
+D. digitalRead(10, HIGH); delay(1); digitalRead(10, LOW); delay(0.5);
+E. pinMode(10, HIGH); delay(1000); pinMode(10, LOW); delay(500);
+Ringkasan Materi & Latihan Soal ASAS MKK TOI Kelas XI • SMK Negeri 2 Kendal Page 6 of 15
+
+6. Dalam pengendalian tingkat kecerahan LED menggunakan sinyal PWM (*Pulse Width Modulation*) melalui instruksi analogWrite(pin, nilai) pada Arduino Uno, nilai maksimal yang menghasilkan
+kecerahan 100% adalah....
+
+A. 100
+B. 255
+C. 512
+D. 1023
+E. 4095
+7. Jika objek motor servo telah dideklarasikan dengan nama servoLengan, perintah kode program
+Arduino yang digunakan untuk memutar poros motor servo ke posisi sudut 135 derajat adalah....
+
+A. servoLengan.attach(135);
+B. servoLengan.write(135);
+C. analogWrite(servoLengan, 135);
+D. servoLengan.read(135);
+E. digitalWrite(servoLengan, 135);
+8. Perintah yang tepat pada bagian void setup() untuk menginisialisasi objek motor servo
+bernama servoPintu yang dihubungkan pada pin digital 9 Arduino adalah....
+
+A. servoPintu.write(9);
+B. servoPintu.attach(9);
+C. pinMode(servoPintu, 9);
+D. Servo.begin(9);
+E. servoPintu.connect(9);
+9. Perbedaan utama antara motor servo dan motor DC standar dalam aplikasi kendali berbasis
+Arduino adalah....
+
+A. motor servo hanya dapat berputar searah jarum jam, sedangkan motor DC dapat berputar dua arah
+B. motor servo memiliki sistem umpan balik (*closed-loop*) untuk mengatur dan mengunci sudut posisi secara presisi, sedangkan motor DC berputar kontinu 360° yang diatur kecepatan dan arahnya
+C. motor servo menggunakan tegangan AC 220V, sedangkan motor DC menggunakan tegangan DC 5V
+D. motor servo tidak memerlukan sinyal kontrol, sedangkan motor DC memerlukan sinyal PWM
+E. motor servo berputar lebih dari 10.000 rpm tanpa beban, sedangkan motor DC tidak dapat berputar
+10. Sebelum menggunakan perintah-perintah pengendalian motor servo pada pemrograman Arduino IDE, baris pustaka (*library*) standar yang wajib disertakan di bagian paling atas kode
+program adalah....
+
+A.
+
+|#include|<LiquidCrystal.h>|
+|---|---|
+|#include|<Servo.h>|
+|#include|<Stepper.h>|
+|#include|<SPI.h>|
+|#include Ringkasan Materi & Latihan Soal ASAS MKK TOI Kelas XI • SMK Negeri 2 Kendal|<Wire.h>|
+
+B.
+C.
+D.
+E.
+Page 7 of 15
+
+11. Pada rangkaian pengendali motor DC menggunakan IC driver L293D, fungsi utama pin Enable
+(EN1 atau EN2) terhadap kerja motor DC adalah....
+
+A. membalik polaritas kutub positif dan negatif baterai
+B. mengaktifkan atau menonaktifkan kanal driver motor serta mengatur kecepatan putar motor jika diberi sinyal PWM
+C. mengukur suhu kerja IC L293D saat beban penuh
+D. menyimpan program cadangan apabila Arduino mengalami reset
+E. mengubah tegangan DC menjadi tegangan AC tiga fasa
+12. Prinsip perubahan arah putaran motor DC berdasarkan kombinasi sinyal logika pada pin input
+IN1 dan IN2 driver IC L293D (dengan kondisi pin Enable berlogika HIGH ) adalah ....
+
+A. motor berputar CW jika IN1 = HIGH dan IN2 = LOW, serta berbalik arah (CCW) jika IN1 = LOW dan IN2 = HIGH
+B. motor berputar CW jika IN1 = LOW dan IN2 = LOW, serta berbalik arah jika IN1 = HIGH dan IN2 = HIGH
+C. arah putaran motor hanya ditentukan oleh besar kecilnya tegangan pada pin GND
+D. motor selalu berputar searah jarum jam tanpa dipengaruhi kondisi logika IN1 dan IN2
+E. perubahan arah putaran terjadi otomatis setiap 5 detik tanpa sinyal kontrol
+13. Ketika pin Enable aktif ( HIGH ) pada driver motor tipe H-Bridge (IC L293D), kondisi logika
+"both inputs HIGH" ( IN1 = HIGH dan IN2 = HIGH ) akan menyebabkan motor DC mengalami ....
+
+A. putaran maksimum ke arah kanan secara terus-menerus
+B. pengereman dinamis (*electric brake / stop*) karena kedua terminal motor berada pada potensial tegangan yang sama
+C. kerusakan permanen pada kumparan rotor motor
+D. putaran bolak-balik secara acak dengan kecepatan tinggi
+E. penurunan tegangan sumber daya Arduino hingga mati total
+14. Fungsi pin TRIG (Trigger) pada sensor jarak ultrasonik HC-SR04 dalam proses pengukuran
+jarak adalah....
+
+A. menerima pantulan gelombang ultrasonik dari objek di depannya
+B. menerima pulsa pemicu ( HIGH selama 10 µs) dari mikrokontroler untuk memancarkan gelombang suara ultrasonik
+C. menyuplai tegangan negatif ke rangkaian sensor
+D. menampilkan hasil pengukuran jarak langsung ke layar LCD
+E. mengatur sensitivitas cahaya di sekitar sensor
+15. Sebuah sistem palang pintu otomatis menggunakan sensor HC-SR04 dengan logika program: if (jarak <= 15) { servoPalang.write(90);} else { servoPalang.write(0);} Berdasarkan logika program tersebut, perilaku sistem saat kendaraan mendekat pada jarak 10 cm di
+depan sensor adalah....
+
+Ringkasan Materi & Latihan Soal ASAS MKK TOI Kelas XI • SMK Negeri 2 Kendal Page 8 of 15
+
+A. palang pintu tetap tertutup pada posisi sudut 0°
+B. palang pintu terbuka dengan menggerakkan motor servo ke posisi sudut 90°
+C. sensor HC-SR04 berhenti memancarkan gelombang ultrasonik
+D. motor servo berputar 360° secara terus-menerus
+E. palang pintu menutup dan mengunci pada sudut 180°
+16. Fungsi instruksi pulseIn(echoPin, HIGH) pada pemrograman sensor ultrasonik HC-SR04
+adalah....
+
+A. mengirimkan pulsa tegangan tinggi ke pin TRIG selama 1 detik
+B. mengukur lamanya durasi waktu (dalam mikrodetik) pin ECHO berlogika HIGH sejak gelombang dipancarkan hingga pantulannya diterima kembali
+C. mengonversi satuan sentimeter menjadi meter secara otomatis
+D. mengaktifkan mode hemat daya pada papan Arduino
+E. menghapus data jarak sebelumnya dari memori EEPROM
+17. Fungsi utama sensor ultrasonik dalam sistem otomasi industri maupun robotika adalah....
+A. mendeteksi perubahan suhu ruangan dalam ruang tertutup
+B. mengukur jarak atau mendeteksi keberadaan objek tanpa kontak fisik menggunakan pantulan gelombang suara berfrekuensi tinggi
+C. mengukur besarnya kuat arus listrik yang mengalir pada motor 3 fasa
+D. mengidentifikasi warna benda yang melintas di atas konveyor
+E. mengatur tekanan udara pada saluran kompresor pneumatik
+18. Fungsi utama komponen Magnetic Contactor (Kontaktor Magnet) dalam sistem kontrol
+motor listrik tiga fasa adalah....
+
+A. menurunkan tegangan jaringan 380V menjadi 12V DC
+B. sebagai sakelar elektromekanik untuk menghubungkan dan memutus arus listrik berdaya besar ke beban secara otomatis dan aman dari jarak jauh
+C. mengubah frekuensi arus listrik untuk mengatur kecepatan motor induksi
+D. melindungi instalasi rumah tangga dari sambaran petir
+E. menyimpan energi listrik cadangan saat sumber PLN padam
+19. Pada rangkaian kendali motor listrik dengan sistem pengunci (*self-holding*), apabila kontak bantu NO (13–14) pada magnetic contactor mengalami kerusakan (tidak mau terhubung saat koil
+aktif), dampak yang terjadi pada sistem adalah....
+
+A. motor listrik tetap berputar terus meskipun tombol STOP ditekan
+B. motor hanya berputar selama tombol START ditekan dan langsung mati seketika saat tombol START dilepas
+C. terjadi hubung singkat langsung antara fasa R dan fasa S
+D. koil kontaktor terbakar akibat kelebihan tegangan
+E. lampu indikator gangguan (trip) menyala terus-menerus
+Ringkasan Materi & Latihan Soal ASAS MKK TOI Kelas XI • SMK Negeri 2 Kendal Page 9 of 15
+
+20. Pada diagram rangkaian daya sistem kendali motor listrik tiga fasa, kontak utama pada magnetic contactor diidentifikasi melalui simbol tiga buah sakelar terbuka yang bergerak serentak
+dengan penomoran terminal standar yaitu....
+
+A. 13–14, 23–24, dan 33–34
+B. 1–2, 3–4, dan 5–6 (atau L1–T1, L2–T2, L3–T3 )
+C. 21–22, 31–32, dan 41–42
+D. A1–A2 dan 95–96
+E. U2–V2 dan W1–W2
+21. Saat sebuah sistem otomasi berbasis PLC sedang beroperasi, indikator LED SF / ERROR pada unit CPU PLC tiba-tiba menyala merah dan seluruh aktuator output berhenti merespons meskipun LED indikator input menyala saat sensor aktif. Analisis penyebab paling tepat dari kondisi *system*
+*failure* tersebut adalah....
+
+A. lampu indikator input PLC mengalami putus filamen
+B. terjadi kesalahan eksekusi program internal (*watchdog/runtime error*) atau gangguan perangkat keras modul I/O yang menghentikan siklus pemindaian (*scan cycle*) output CPU
+C. tombol START pada panel operator ditekan terlalu lama
+D. kabel komunikasi komputer tidak terpasang saat PLC dijalankan
+E. tegangan baterai cadangan jam internal PLC dalam kondisi penuh
+22. Pada kotak terminal motor induksi tiga fasa terdapat enam buah baut terminal bertanda U1, V1, W1 di baris bawah dan W2, U2, V2 di baris atas. Konfigurasi pengkabelan yang tepat untuk
+membentuk hubungan bintang (*star connection*) adalah....
+
+A. menghubungkan vertikal U1–W2, V1–U2, dan W1–V2 dengan pelat penghubung
+B. menghubungkan singkat (*jumper*) terminal W2 – U2 – V2 menjadi satu titik netral, dan menghubungkan sumber tegangan 3 fasa (R, S, T) ke terminal U1, V1, W1
+C. menghubungkan fasa R ke U1 dan U2 secara bersamaan
+D. membiarkan terminal U2, V2, W2 terbuka tanpa terhubung ke apa pun
+E. menghubungkan seluruh terminal U1, V1, W1, U2, V2, W2 menjadi satu titik
+23. Dalam diagram rangkaian kendali motor listrik, komponen pengendali yang bekerja secara otomatis memutus rangkaian kontrol apabila terjadi arus beban lebih (*overload*) pada motor dengan
+kontak bantu bernomor standar 95–96 (NC) dan 97–98 (NO) adalah....
+
+A. Miniature Circuit Breaker (MCB)
+B. Thermal Overload Relay (TOR)
+C. Push Button Emergency Stop
+D. Pilot Lamp Indikator
+E. Selector Switch Manual-Auto
+Ringkasan Materi & Latihan Soal ASAS MKK TOI Kelas XI • SMK Negeri 2 Kendal Page 10 of 15
+
+24. Fungsi terminal A1 dan A2 pada badan komponen Magnetic Contactor adalah....
+A. saluran masuk dan keluar arus utama 3 fasa menuju motor listrik
+B. terminal sumber tegangan rangkaian kendali untuk mengaktifkan kumparan elektromagnetik (*coil*) kontaktor
+C. kontak bantu pengunci rangkaian lampu indikator
+D. terminal pembumian (*grounding*) bodi kontaktor
+E. titik pengujian tahanan isolasi kumparan motor
+25. Prinsip kerja rangkaian pengendali bergantian (*interlock*) pada sistem kendali motor listrik putar kanan-kiri (*Forward–Reverse*) menggunakan dua kontaktor (K1 dan K2) agar tidak dapat
+bekerja secara bersamaan adalah....
+
+A. memasang kontak bantu NO milik K1 secara paralel dengan koil K2
+B. memasang kontak bantu NC milik K1 secara seri sebelum koil K2, dan kontak bantu NC milik K2 secara seri sebelum koil K1
+C. menghubungkan terminal A1 K1 langsung dengan terminal A1 K2
+D. menggunakan satu tombol START untuk mengaktifkan K1 dan K2 serentak
+E. menghubungkan kedua kontaktor ke sumber tegangan yang berbeda fasa
+26. Cara pemasangan kontak bantu NO ( 13–14 ) pada rangkaian pengendali elektromagnetik agar
+magnetic contactor dapat melakukan fungsi pengunci (*self-holding*) dengan benar adalah....
+
+A. dipasang secara seri dengan tombol tekan STOP (NC)
+B. dipasang secara paralel dengan tombol tekan START (NO)
+C. dipasang secara seri dengan lampu indikator gangguan
+D. dipasang secara paralel dengan kumparan koil A1–A2
+E. dipasang langsung pada salah satu fasa rangkaian daya utama
+27. Perhatikan urutan komponen pada satu jalur rangkaian kendali motor *Direct On-Line (DOL)* berikut: *Sumber Fasa → MCB 1 Fasa → Kontak NC TOR (95–96) → Tombol NC (Stop) → [Tombol NO* *(Start) // Kontak NO K1 (13–14)] → Koil Kontaktor (A1–A2) → Netral.* Berdasarkan susunan rangkaian tersebut, jumlah minimal komponen utama yang dibutuhkan pada
+panel kendali (di luar kabel dan terminal) adalah....
+
+A. 2 komponen (MCB dan Kontaktor)
+B. 4 komponen (MCB 1 Fasa, Thermal Overload Relay, 2 buah Push Button, dan Magnetic Contactor)
+C. 6 komponen (2 Kontaktor, 2 TOR, dan 2 Timer)
+D. 3 komponen (MCB 3 Fasa, Transformator, dan Sakelar Tukar)
+E. 5 komponen (3 Kontaktor, 1 PLC, dan 1 Inverter VSD)
+Ringkasan Materi & Latihan Soal ASAS MKK TOI Kelas XI • SMK Negeri 2 Kendal Page 11 of 15
+
+28. Komponen utama dalam sistem pneumatik yang berfungsi mengubah energi fluida udara
+bertekanan menjadi energi mekanik berupa gerakan lurus bolak-balik (linier) adalah....
+
+A. Kompresor udara (*Air Compressor*)
+B. Silinder pneumatik (*Pneumatic Cylinder / Linear Actuator*)
+C. Air Filter dan Regulator
+D. Silencer (peredam suara buang)
+E. Manometer (pengukur tekanan)
+29. Pada sebuah rangkaian kontrol pneumatik menggunakan katup logika Two-Pressure Valve (Katup AND) dengan dua saluran masukan X dan Y serta satu saluran keluaran A, analisis
+hubungan antara masukan dan keluaran (*output*) pneumatik yang tepat adalah....
+
+A. udara keluaran A akan mengalir apabila salah satu masukan X atau Y diberi tekanan udara
+B. udara keluaran A hanya akan mengalir apabila kedua masukan X dan Y mendapat tekanan udara secara bersamaan
+C. udara keluaran A selalu mengalir meskipun kedua masukan X dan Y tidak bertekanan
+D. udara keluaran A terputus apabila kedua masukan X dan Y ditekan serentak
+E. tekanan udara pada keluaran A menjadi dua kali lipat lebih besar dari kompresor
+30. Apabila sebuah silinder kerja tunggal (*Single Acting Cylinder*) perlu dikendalikan dari dua lokasi tombol tekan yang berbeda (ditekan dari tombol A *atau* tombol B silinder dapat maju),
+jenis katup logika penghubung yang harus dipasang sebelum silinder adalah....
+
+A. Two-Pressure Valve (Katup logika AND)
+B. Shuttle Valve (Katup logika OR)
+C. Quick Exhaust Valve (Katup buang cepat)
+D. Time Delay Valve (Katup tunda waktu)
+E. Pressure Relief Valve (Katup pembatas tekanan)
+31. Fungsi utama rangkaian Air Service Unit (FRL: Filter, Regulator, Lubricator) yang
+dipasang pada saluran masuk sistem pneumatik adalah....
+
+A. menaikkan tekanan udara dari 1 bar menjadi 100 bar
+B. menyaring kotoran/uap air, mengatur kestabilan tekanan kerja, dan memberikan pelumasan kabut oli pada udara bertekanan
+C. mengubah sinyal listrik PLC menjadi tekanan udara
+D. mendinginkan suhu udara luar sebelum masuk ke tangki kompresor
+E. membuang seluruh udara bertekanan kembali ke atmosfer
+32. Fungsi katup kontrol arah (*Directional Control Valve*) tipe 3/2 dalam sistem pneumatik dasar
+adalah....
+
+Ringkasan Materi & Latihan Soal ASAS MKK TOI Kelas XI • SMK Negeri 2 Kendal Page 12 of 15
+
+A. mengendalikan arah gerak maju dan mundur silinder kerja ganda secara langsung
+B. mengendalikan silinder kerja tunggal (*Single Acting Cylinder*) atau berfungsi sebagai katup pemberi sinyal (*pilot signal*)
+C. mengatur kecepatan aliran udara buang pada kedua sisi silinder
+D. menahan tekanan udara agar tidak kembali ke tangki kompresor
+E. mengukur besarnya debit udara yang mengalir per menit
+33. Untuk mengendalikan gerakan maju (*extend*) dan gerakan mundur (*retract*) pada sebuah Silinder Kerja Ganda (*Double Acting Cylinder*) secara langsung, katup kontrol arah yang
+paling tepat digunakan adalah....
+
+A. Katup 2/2 *Normally Closed*
+B. Katup 5/2 (atau 4/2) penggerak ganda/tunggal
+C. Katup 3/2 pengembali pegas
+D. Katup satu arah (*Non-Return Valve*)
+E. Katup pembatas tekanan (*Sequence Valve*)
+34. Fungsi pemasangan katup One-Way Flow Control Valve (Throttle Valve) pada saluran
+udara menuju silinder pneumatik adalah....
+
+A. menghentikan gerakan piston secara mendadak di tengah langkah
+B. mengatur kecepatan gerakan maju atau mundur batang piston silinder dengan menyempitkan laju aliran udara pada satu arah
+C. meningkatkan gaya dorong maksimum piston silinder
+D. mengubah gerak lurus silinder menjadi gerak putar
+E. menghilangkan suara bising dari lubang pembuangan katup
+35. Dalam perancangan sistem otomasi pemindahan benda kerja, seorang teknisi memasang komponen Quick Exhaust Valve (Katup Buang Cepat) tepat pada saluran keluaran silinder
+pneumatik. Analisis tujuan fungsional pemasangan katup tersebut adalah....
+
+A. memperlambat gerakan maju piston agar tidak membentur benda kerja
+B. mempercepat kecepatan gerakan kembali (*retract*) batang piston dengan membuang udara sisa langsung ke atmosfer tanpa melewati katup utama
+C. mencegah udara bertekanan masuk ke dalam ruang silinder
+D. menunda gerakan silinder selama 10 detik setelah tombol ditekan
+E. mendeteksi posisi akhir batang piston saat mencapai langkah maksimum
+36. Pada mesin pengepres (*stamping*) pneumatik yang mengutamakan keselamatan kerja operator, digunakan dua buah katup tombol tekan 3/2 yang dihubungkan ke sebuah Two-Pressure Valve.
+Analisis fungsi keselamatan dari konfigurasi rangkaian ini adalah....
+
+A. mesin dapat dioperasikan cukup dengan menekan salah satu tombol menggunakan satu tangan
+B. memaksa operator menggunakan kedua tangannya secara bersamaan untuk menekan kedua tombol sehingga tangan terhindar dari area kerja silinder pengepres
+C. silinder pengepres akan bergerak turun secara otomatis setiap 5 detik tanpa ditekan
+D. tekanan udara otomatis terputus apabila kedua tombol ditekan bersamaan
+E. operator dapat mengunci tombol tekan agar mesin bekerja terus-menerus Ringkasan Materi & Latihan Soal ASAS MKK TOI Kelas XI • SMK Negeri 2 Kendal Page 13 of 15
+
+37. Sebuah rangkaian sekuensial pneumatik dirancang untuk bekerja otomatis berulang dengan siklus A+ B+ A-B-menggunakan *Roller Limit Switch* ( a0, a1, b0, b1 ). Jika setelah silinder A bergerak maju penuh ( A+ ) ternyata silinder B tidak mau bergerak maju ( B+ ), analisis komponen
+yang paling mungkin mengalami gangguan atau pergeseran posisi adalah....
+
+A. Roller limit switch a0 (sensor posisi awal silinder A)
+B. Roller limit switch a1 (sensor posisi akhir langkah maju silinder A)
+C. Roller limit switch b1 (sensor posisi akhir langkah maju silinder B)
+D. Katup pembuangan utama pada kompresor
+E. Pelumas oli pada tabung lubricator
+38. Dalam rangkaian kendali Elektropneumatik, komponen yang berfungsi sebagai penghubung antara sinyal elektrik (dari tombol, relai, atau output PLC 24 VDC) dengan sistem pneumatik untuk
+menggeser posisi katup kontrol arah adalah....
+
+A. Roller lever valve mekanik
+B. Kumparan solenoid pada *Solenoid Valve*
+C. Air reservoir (tangki udara)
+D. Manometer tekanan diferensial
+E. Silinder kerja tunggal pegas
+39. Fungsi komponen Time Delay Valve (Katup Tunda Waktu) pada rangkaian kontrol
+pneumatik murni adalah....
+
+A. mempercepat aliran udara menuju aktuator tanpa hambatan
+B. menunda penerusan sinyal tekanan udara menuju katup kontrol utama selama selang waktu tertentu yang dapat diatur
+C. membuang kandungan air yang terjebak di dalam pipa pneumatik
+D. menghentikan suplai udara apabila tekanan melebihi batas maksimal
+E. mengubah aliran udara kontinu menjadi pulsa getaran cepat
+40. Pada simbol standar katup pneumatik sesuai standar ISO 1219, penomoran lubang saluran kerja
+utama (*ports*) yang benar adalah....
+
+A. Angka 1 untuk saluran pembuangan (*exhaust*), dan angka 3 untuk suplai tekanan
+B. Angka 1 (P) untuk saluran suplai udara bertekanan, angka 2 (B) dan 4 (A) untuk saluran keluaran ke aktuator, serta angka 3 (S) dan 5 (R) untuk saluran pembuangan (*exhaust*)
+C. Angka 12 dan 14 untuk saluran suplai utama dari kompresor
+D. Angka 95 dan 96 untuk saluran masuk udara menuju silinder
+E. Angka A1 dan A2 untuk lubang pembuangan udara ke atmosfer
+Ringkasan Materi & Latihan Soal ASAS MKK TOI Kelas XI • SMK Negeri 2 Kendal Page 14 of 15
+
+||||V. Kunci Jawaban Latihan Soal (Nomor 1 – 40)|||||||
+|---|---|---|---|---|---|---|---|---|---|
+|No.|Jawab|No.|Jawab|No.|Jawab|No.|Jawab|No.|Jawab|
+|1|B|9|B|17|B|25|B|33|B|
+|2|B|10|B|18|B|26|B|34|B|
+|3|B|11|B|19|B|27|B|35|B|
+|4|B|12|A|20|B|28|B|36|B|
+|5|A|13|B|21|B|29|B|37|B|
+|6|B|14|B|22|B|30|B|38|B|
+|7|B|15|B|23|B|31|B|39|B|
+|8|B|16|B|24|B|32|B|40|B|
+
+Ringkasan Materi & Latihan Soal ASAS MKK TOI Kelas XI • SMK Negeri 2 Kendal Page 15 of 15

@@ -15,6 +15,7 @@ function loadContent() {
 }
 
 const expected = {
+  "konsentrasi-keahlian": "Ringkasan Materi & Latihan Soal MKK TOI Kelas XI.pdf",
   "bahasa-indonesia": "Ringkasan Materi & Latihan Soal Bahasa Indonesia Kelas XI.txt",
   "bahasa-inggris": "Ringkasan Materi & Latihan Soal Bahasa Inggris Kelas XI Semester Gasal.pdf",
   "pendidikan-pancasila": "Ringkasan Materi & Latihan Soal Pendidikan Pancasila Kelas XI.txt",

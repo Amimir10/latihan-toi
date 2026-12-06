@@ -1,102 +1,146 @@
 window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
   "konsentrasi-keahlian": {
-    "status": "tersedia",
-    "sumber": "Disusun dari PDF sumber: Ringkasan Materi & Latihan Soal MKK Teknik Otomasi Industri Kelas XI (SMK Negeri 2 Kendal).",
-    "topik": [
-      {
-        "id": "pemrograman-mikrokontroler-arduino",
-        "nama": "Pemrograman Mikrokontroler Arduino",
-        "indikatorKisi": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
-      },
-      {
-        "id": "rangkaian-kendali-elektromekanik-plc",
-        "nama": "Rangkaian Kendali Elektromekanik & PLC",
-        "indikatorKisi": [18, 19, 20, 21, 22, 23, 24, 25, 26, 27]
-      },
-      {
-        "id": "sistem-pneumatik-industri",
-        "nama": "Sistem Pneumatik Industri",
-        "indikatorKisi": [28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]
-      }
-    ],
-    "materiRingkas": [
+  "status": "tersedia",
+  "sumber": "Disusun dari PDF sumber: Ringkasan Materi & Latihan Soal MKK TOI Kelas XI.pdf.",
+  "topik": [
+    "Pemrograman Mikrokontroler Arduino",
+    "Rangkaian Kendali Elektromekanik & PLC",
+    "Sistem Pneumatik Industri"
+  ],
+  "materiRingkas": [
+    {
+      "judul": "Pemrograman Mikrokontroler Arduino",
+      "isi": "Membahas fungsi delay(ms) untuk jeda waktu, analogWrite() untuk PWM 8-bit (0-255) pengatur kecerahan/kecepatan, troubleshooting LED (polaritas, pinMode, resistor 220-330Ω), pembacaan sensor analog (analogRead 0-1023) dan digital (digitalRead), input push button (INPUT_PULLUP), kontrol motor servo (Servo.h, attach(), write()), driver motor DC H-Bridge L293D (Enable, IN1/IN2, pengereman dinamis), serta sensor jarak ultrasonik HC-SR04."
+    },
+    {
+      "judul": "Rangkaian Kendali Elektromekanik & PLC",
+      "isi": "Membahas Magnetic Contactor (koil A1-A2, kontak utama 1-2, 3-4, 5-6, kontak bantu NO 13-14 untuk pengunci/self-holding paralel START, kontak NC 21-22 untuk interlock/pengunci silang seri koil), Thermal Overload Relay (TOR 95-96 NC beban lebih), konfigurasi motor 3 fasa Hubungan Bintang (Star/Y), serta analisis gangguan system failure PLC."
+    },
+    {
+      "judul": "Sistem Pneumatik Industri",
+      "isi": "Membahas Air Service Unit FRL (Filter, Regulator, Lubricator), Katup Kontrol Arah 3/2 dan 5/2, Katup Kontrol Kecepatan One-Way Flow Control (Throttle Valve), Katup Logika AND dan OR, Quick Exhaust Valve, Time Delay Valve, silinder kerja tunggal & ganda, serta roller limit switch untuk urutan otomatis A+ B+ A- B-."
+    }
+  ],
+  "mindMap": {
+    "pusat": "MKK Teknik Otomasi Industri",
+    "cabang": [
       {
         "judul": "Pemrograman Mikrokontroler Arduino",
-        "isi": "Membahas fungsi delay(ms) untuk jeda waktu, analogWrite() untuk PWM 8-bit (0-255) pengatur kecerahan/kecepatan, troubleshooting LED (polaritas, pinMode, resistor 220-330Ω), pembacaan sensor analog (analogRead 0-1023) dan digital (digitalRead), input push button (INPUT_PULLUP), kontrol motor servo (Servo.h, attach(), write()), driver motor DC H-Bridge L293D (Enable, IN1/IN2, pengereman dinamis), serta sensor jarak ultrasonik HC-SR04."
+        "topik": "Pemrograman Mikrokontroler Arduino",
+        "anak": [
+          "delay() & PWM analogWrite()",
+          "Troubleshooting LED",
+          "analogRead() & digitalRead()",
+          "Push Button INPUT_PULLUP",
+          "Motor Servo (Servo.h)",
+          "Driver Motor DC L293D",
+          "Sensor HC-SR04"
+        ]
       },
       {
-        "judul": "Rangkaian Kendali Elektromekanik & PLC",
-        "isi": "Membahas Magnetic Contactor (koil A1-A2, kontak utama 1-2, 3-4, 5-6, kontak bantu NO 13-14 untuk pengunci/self-holding paralel START, kontak NC 21-22 untuk interlock/pengunci silang seri koil), Thermal Overload Relay (TOR 95-96 NC beban lebih), konfigurasi motor 3 fasa Hubungan Bintang (Star/Y), serta analisis gangguan system failure PLC."
+        "judul": "Rangkaian Kendali & PLC",
+        "topik": "Rangkaian Kendali Elektromekanik & PLC",
+        "anak": [
+          "Magnetic Contactor",
+          "Self-Holding & Interlock",
+          "Thermal Overload Relay (TOR)",
+          "Hubungan Bintang (Star/Y)",
+          "System Failure PLC"
+        ]
       },
       {
         "judul": "Sistem Pneumatik Industri",
-        "isi": "Membahas Air Service Unit FRL (Filter, Regulator, Lubricator), Katup Kontrol Arah 3/2 dan 5/2, Katup Kontrol Kecepatan One-Way Flow Control (Throttle Valve), Katup Logika AND dan OR, Quick Exhaust Valve, Time Delay Valve, silinder kerja tunggal & ganda, serta roller limit switch untuk urutan otomatis A+ B+ A- B-."
+        "topik": "Sistem Pneumatik Industri",
+        "anak": [
+          "Unit FRL (Filter, Regulator, Lubricator)",
+          "Katup 3/2 & 5/2",
+          "Katup Logika AND & OR",
+          "Quick Exhaust & Flow Control",
+          "Silinder Kerja Tunggal & Ganda",
+          "Roller Limit Switch (A+ B+ A- B-)"
+        ]
       }
-    ],
-    "mindMap": {
-      "pusat": "MKK Teknik Otomasi Industri",
-      "cabang": [
-        {
-          "id": "mm-toi-1",
-          "judul": "Pemrograman Mikrokontroler Arduino",
-          "anak": [
-            {"id": "mm-toi-1-1", "judul": "delay() & PWM analogWrite()", "anak": []},
-            {"id": "mm-toi-1-2", "judul": "Troubleshooting LED", "anak": []},
-            {"id": "mm-toi-1-3", "judul": "analogRead() & digitalRead()", "anak": []},
-            {"id": "mm-toi-1-4", "judul": "Push Button INPUT_PULLUP", "anak": []},
-            {"id": "mm-toi-1-5", "judul": "Motor Servo (Servo.h)", "anak": []},
-            {"id": "mm-toi-1-6", "judul": "Driver Motor DC L293D", "anak": []},
-            {"id": "mm-toi-1-7", "judul": "Sensor HC-SR04", "anak": []}
-          ]
-        },
-        {
-          "id": "mm-toi-2",
-          "judul": "Rangkaian Kendali & PLC",
-          "anak": [
-            {"id": "mm-toi-2-1", "judul": "Magnetic Contactor", "anak": []},
-            {"id": "mm-toi-2-2", "judul": "Self-Holding & Interlock", "anak": []},
-            {"id": "mm-toi-2-3", "judul": "Thermal Overload Relay (TOR)", "anak": []},
-            {"id": "mm-toi-2-4", "judul": "Hubungan Bintang (Star/Y)", "anak": []},
-            {"id": "mm-toi-2-5", "judul": "System Failure PLC", "anak": []}
-          ]
-        },
-        {
-          "id": "mm-toi-3",
-          "judul": "Sistem Pneumatik Industri",
-          "anak": [
-            {"id": "mm-toi-3-1", "judul": "Unit FRL (Filter, Regulator, Lubricator)", "anak": []},
-            {"id": "mm-toi-3-2", "judul": "Katup 3/2 & 5/2", "anak": []},
-            {"id": "mm-toi-3-3", "judul": "Katup Logika AND & OR", "anak": []},
-            {"id": "mm-toi-3-4", "judul": "Quick Exhaust & Flow Control", "anak": []},
-            {"id": "mm-toi-3-5", "judul": "Silinder Kerja Tunggal & Ganda", "anak": []},
-            {"id": "mm-toi-3-6", "judul": "Roller Limit Switch (A+ B+ A- B-)", "anak": []}
-          ]
-        }
-      ]
-    },
-    "flashcards": [
-      {"id": "toi-f1", "topik": "Pemrograman Mikrokontroler Arduino", "jenis": "Pengertian", "pertanyaan": "Fungsi analogWrite() pada Arduino", "jawaban": "Mengatur sinyal PWM 8-bit (0-255) untuk kecerahan LED atau kecepatan motor."},
-      {"id": "toi-f2", "topik": "Pemrograman Mikrokontroler Arduino", "jenis": "Pengertian", "pertanyaan": "Fungsi pin Enable (EN1/EN2) pada IC L293D", "jawaban": "Mengaktifkan kanal driver motor dan mengatur kecepatan jika diberi sinyal PWM."},
-      {"id": "toi-f3", "topik": "Pemrograman Mikrokontroler Arduino", "jenis": "Pengertian", "pertanyaan": "Kondisi Both Inputs HIGH pada L293D", "jawaban": "Kedua terminal motor berpotensi sama, menyebabkan pengereman dinamis cepat."},
-      {"id": "toi-f4", "topik": "Rangkaian Kendali Elektromekanik & PLC", "jenis": "Pengertian", "pertanyaan": "Pemasangan Self-Holding (Pengunci)", "jawaban": "Kontak bantu NO (13-14) kontaktor dipasang paralel dengan tombol START."},
-      {"id": "toi-f5", "topik": "Rangkaian Kendali Elektromekanik & PLC", "jenis": "Pengertian", "pertanyaan": "Pemasangan Interlock (Pengunci Silang)", "jawaban": "Kontak bantu NC kontaktor dipasang seri dengan koil kontaktor lawan agar tidak menyala bersamaan."},
-      {"id": "toi-f6", "topik": "Sistem Pneumatik Industri", "jenis": "Pengertian", "pertanyaan": "Fungsi Katup Two-Pressure Valve (AND)", "jawaban": "Keluaran aktif hanya jika kedua masukan (X dan Y) mendapat tekanan bersamaan (pengaman dua tangan)."},
-      {"id": "toi-f7", "topik": "Sistem Pneumatik Industri", "jenis": "Pengertian", "pertanyaan": "Fungsi Katup Shuttle Valve (OR)", "jawaban": "Keluaran aktif jika salah satu atau kedua masukan mendapat tekanan (kendali dari dua lokasi)."}
-    ],
-    "poinPenting": [
-      {"id": "toi-p1", "topik": "Pemrograman Mikrokontroler Arduino", "teks": "Kuasai fungsi Servo.write(sudut) dan pulseIn(echoPin, HIGH) untuk sensor HC-SR04.", "wajib": true},
-      {"id": "toi-p2", "topik": "Rangkaian Kendali & PLC", "teks": "Ingat penomoran kontak bantu: NO (13-14) untuk pengunci, NC (21-22) untuk interlock.", "wajib": true},
-      {"id": "toi-p3", "topik": "Sistem Pneumatik Industri", "teks": "Katup 3/2 untuk silinder kerja tunggal, katup 5/2 untuk silinder kerja ganda.", "wajib": true}
-    ],
-    "istilahPenting": [
-      {"istilah": "PWM", "arti": "Pulse Width Modulation, teknik modulasi lebar pulsa (0-255) untuk mensimulasikan tegangan analog."},
-      {"istilah": "Self-Holding", "arti": "Pengunci, pemasangan kontak bantu NO paralel dengan tombol START agar koil tetap aktif."},
-      {"istilah": "Interlock", "arti": "Pengunci silang, pemasangan kontak NC seri dengan koil lawan untuk mencegah kerja bersamaan."},
-      {"istilah": "Two-Pressure Valve", "arti": "Katup logika AND pneumatik yang memerlukan kedua input aktif untuk mengeluarkan output."},
-      {"istilah": "Shuttle Valve", "arti": "Katup logika OR pneumatik yang mengeluarkan output jika salah satu input aktif."}
     ]
   },
-
+  "flashcards": [
+    {
+      "id": "toi-f1",
+      "topik": "Pemrograman Mikrokontroler Arduino",
+      "jenis": "Pengertian",
+      "pertanyaan": "Fungsi analogWrite() pada Arduino",
+      "jawaban": "Mengatur sinyal PWM 8-bit (0-255) untuk kecerahan LED atau kecepatan motor."
+    },
+    {
+      "id": "toi-f2",
+      "topik": "Pemrograman Mikrokontroler Arduino",
+      "jenis": "Pengertian",
+      "pertanyaan": "Fungsi pin Enable (EN1/EN2) pada IC L293D",
+      "jawaban": "Mengaktifkan kanal driver motor dan mengatur kecepatan jika diberi sinyal PWM."
+    },
+    {
+      "id": "toi-f3",
+      "topik": "Pemrograman Mikrokontroler Arduino",
+      "jenis": "Pengertian",
+      "pertanyaan": "Kondisi Both Inputs HIGH pada L293D",
+      "jawaban": "Kedua terminal motor berpotensi sama, menyebabkan pengereman dinamis cepat."
+    },
+    {
+      "id": "toi-f4",
+      "topik": "Rangkaian Kendali Elektromekanik & PLC",
+      "jenis": "Pengertian",
+      "pertanyaan": "Pemasangan Self-Holding (Pengunci)",
+      "jawaban": "Kontak bantu NO (13-14) kontaktor dipasang paralel dengan tombol START."
+    },
+    {
+      "id": "toi-f5",
+      "topik": "Rangkaian Kendali Elektromekanik & PLC",
+      "jenis": "Pengertian",
+      "pertanyaan": "Pemasangan Interlock (Pengunci Silang)",
+      "jawaban": "Kontak bantu NC kontaktor dipasang seri dengan koil kontaktor lawan agar tidak menyala bersamaan."
+    },
+    {
+      "id": "toi-f6",
+      "topik": "Sistem Pneumatik Industri",
+      "jenis": "Pengertian",
+      "pertanyaan": "Fungsi Katup Two-Pressure Valve (AND)",
+      "jawaban": "Keluaran aktif hanya jika kedua masukan (X dan Y) mendapat tekanan bersamaan (pengaman dua tangan)."
+    },
+    {
+      "id": "toi-f7",
+      "topik": "Sistem Pneumatik Industri",
+      "jenis": "Pengertian",
+      "pertanyaan": "Fungsi Katup Shuttle Valve (OR)",
+      "jawaban": "Keluaran aktif jika salah satu atau kedua masukan mendapat tekanan (kendali dari dua lokasi)."
+    }
+  ],
+  "poinPenting": [
+    "Kuasai fungsi Servo.write(sudut) dan pulseIn(echoPin, HIGH) untuk sensor HC-SR04.",
+    "Ingat penomoran kontak bantu: NO (13-14) untuk pengunci, NC (21-22) untuk interlock.",
+    "Katup 3/2 untuk silinder kerja tunggal, katup 5/2 untuk silinder kerja ganda."
+  ],
+  "istilahPenting": [
+    {
+      "istilah": "PWM",
+      "arti": "Pulse Width Modulation, teknik modulasi lebar pulsa (0-255) untuk mensimulasikan tegangan analog."
+    },
+    {
+      "istilah": "Self-Holding",
+      "arti": "Pengunci, pemasangan kontak bantu NO paralel dengan tombol START agar koil tetap aktif."
+    },
+    {
+      "istilah": "Interlock",
+      "arti": "Pengunci silang, pemasangan kontak NC seri dengan koil lawan untuk mencegah kerja bersamaan."
+    },
+    {
+      "istilah": "Two-Pressure Valve",
+      "arti": "Katup logika AND pneumatik yang memerlukan kedua input aktif untuk mengeluarkan output."
+    },
+    {
+      "istilah": "Shuttle Valve",
+      "arti": "Katup logika OR pneumatik yang mengeluarkan output jika salah satu input aktif."
+    }
+  ]
+},
   "bahasa-jawa": {
     "status": "tersedia",
     "sumber": "Disusun dari PDF sumber: Ringkasan Materi Bahasa Jawa Kelas XI.txt.",
@@ -1854,764 +1898,843 @@ window.STUDY_CONTENT = Object.assign(window.STUDY_CONTENT || {}, {
         "id": "toi-1",
         "no": 1,
         "topik": "Pemrograman Mikrokontroler Arduino",
-        "subtopik": "Subtopik 1",
+        "subtopik": "Pemrograman Mikrokontroler Arduino - Soal 1",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 1 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Perhatikan potongan kode program Arduino berikut! digitalWrite(8, HIGH); delay(2500); digitalWrite(8, LOW); delay(1500); Jika program tersebut dijalankan pada rangkaian LED di pin 8, analisis durasi kerja LED dalam satu siklus penuh adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 1",
-            "B": "Pilihan jawaban B untuk soal nomor 1 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 1",
-            "D": "Pilihan jawaban D untuk soal nomor 1",
-            "E": "Pilihan jawaban E untuk soal nomor 1"
+            "A": "LED menyala selama 25 detik dan mati selama 15 detik",
+            "B": "LED menyala selama 2,5 detik dan mati selama 1,5 detik dengan total siklus 4 detik",
+            "C": "LED menyala selama 1,5 detik dan mati selama 2,5 detik",
+            "D": "LED berkedip sebanyak 2.500 kali dalam satu detik",
+            "E": "LED menyala terus-menerus selama 4.000 detik tanpa padam"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 1: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Pemrograman Mikrokontroler Arduino."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-2",
         "no": 2,
         "topik": "Pemrograman Mikrokontroler Arduino",
-        "subtopik": "Subtopik 2",
+        "subtopik": "Pemrograman Mikrokontroler Arduino - Soal 2",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 2 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Untuk membaca nilai keluaran sensor yang menghasilkan sinyal tegangan kontinu (seperti sensor suhu LM35, potensiometer, atau sensor cahaya LDR) pada papan Arduino Uno, jenis pin input yang harus digunakan adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 2",
-            "B": "Pilihan jawaban B untuk soal nomor 2 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 2",
-            "D": "Pilihan jawaban D untuk soal nomor 2",
-            "E": "Pilihan jawaban E untuk soal nomor 2"
+            "A": "Pin Digital Output (D0–D13)",
+            "B": "Pin Analog Input (A0–A5) menggunakan instruksi analogRead()",
+            "C": "Pin Power 3.3V dan VIN",
+            "D": "Pin AREF dan RESET",
+            "E": "Pin Komunikasi TX dan RX saja"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 2: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Pemrograman Mikrokontroler Arduino."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-3",
         "no": 3,
         "topik": "Pemrograman Mikrokontroler Arduino",
-        "subtopik": "Subtopik 3",
+        "subtopik": "Pemrograman Mikrokontroler Arduino - Soal 3",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 3 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Seorang siswa merangkai tombol tekan (push button) pada pin 2 Arduino tanpa menggunakan resistor eksternal (memanfaatkan resistor internal mikrokontroler). Baris kode yang tepat pada fungsi void setup() untuk mengonfigurasi pin tombol tersebut adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 3",
-            "B": "Pilihan jawaban B untuk soal nomor 3 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 3",
-            "D": "Pilihan jawaban D untuk soal nomor 3",
-            "E": "Pilihan jawaban E untuk soal nomor 3"
+            "A": "pinMode(2, OUTPUT);",
+            "B": "pinMode(2, INPUT_PULLUP);",
+            "C": "digitalWrite(2, INPUT);",
+            "D": "analogRead(2, PULLUP);",
+            "E": "attachInterrupt(2, HIGH);"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 3: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Pemrograman Mikrokontroler Arduino."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-4",
         "no": 4,
         "topik": "Pemrograman Mikrokontroler Arduino",
-        "subtopik": "Subtopik 4",
+        "subtopik": "Pemrograman Mikrokontroler Arduino - Soal 4",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 4 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Sebuah program pengendalian LED berhasil diunggah (Done uploading) tanpa pesan kesalahan pada Arduino IDE, tetapi LED pada breadboard sama sekali tidak menyala. Langkah analisis troubleshooting yang paling tepat dilakukan pertama kali adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 4",
-            "B": "Pilihan jawaban B untuk soal nomor 4 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 4",
-            "D": "Pilihan jawaban D untuk soal nomor 4",
-            "E": "Pilihan jawaban E untuk soal nomor 4"
+            "A": "mengganti kabel USB komputer dengan kabel daya AC 220V",
+            "B": "memeriksa polaritas kaki LED (anoda ke sinyal/resistor dan katoda ke GND) serta memastikan deklarasi pinMode(..., OUTPUT) sesuai dengan pin fisik yang terpasang",
+            "C": "menghapus seluruh baris perintah void loop() pada program",
+            "D": "mengubah nilai baud rate Serial Monitor menjadi 115200 bps",
+            "E": "melepas resistor pembatas arus dan menghubungkan LED langsung ke pin VIN"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 4: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Pemrograman Mikrokontroler Arduino."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-5",
         "no": 5,
         "topik": "Pemrograman Mikrokontroler Arduino",
-        "subtopik": "Subtopik 5",
+        "subtopik": "Pemrograman Mikrokontroler Arduino - Soal 5",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 5 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Kode program yang paling tepat untuk membuat LED yang terhubung ke pin 10 menyala selama 1 detik kemudian mati selama 0,5 detik secara berulang adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 5",
-            "B": "Pilihan jawaban B untuk soal nomor 5 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 5",
-            "D": "Pilihan jawaban D untuk soal nomor 5",
-            "E": "Pilihan jawaban E untuk soal nomor 5"
+            "A": "digitalWrite(10, HIGH); delay(1000); digitalWrite(10, LOW); delay(500);",
+            "B": "digitalWrite(10, LOW); delay(1000); digitalWrite(10, HIGH); delay(500);",
+            "C": "analogWrite(10, 1); delay(1000); analogWrite(10, 0); delay(500);",
+            "D": "digitalRead(10, HIGH); delay(1); digitalRead(10, LOW); delay(0.5);",
+            "E": "pinMode(10, HIGH); delay(1000); pinMode(10, LOW); delay(500);"
         },
-        "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 5: Kunci jawaban adalah B.",
-        "hints": [],
+        "answer": "A",
+        "explanation": "Kunci jawaban resmi: A.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Pemrograman Mikrokontroler Arduino."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-6",
         "no": 6,
         "topik": "Pemrograman Mikrokontroler Arduino",
-        "subtopik": "Subtopik 6",
+        "subtopik": "Pemrograman Mikrokontroler Arduino - Soal 6",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 6 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Dalam pengendalian tingkat kecerahan LED menggunakan sinyal PWM (Pulse Width Modulation) melalui instruksi analogWrite(pin, nilai) pada Arduino Uno, nilai maksimal yang menghasilkan kecerahan 100% adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 6",
-            "B": "Pilihan jawaban B untuk soal nomor 6 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 6",
-            "D": "Pilihan jawaban D untuk soal nomor 6",
-            "E": "Pilihan jawaban E untuk soal nomor 6"
+            "A": "100",
+            "B": "255",
+            "C": "512",
+            "D": "1023",
+            "E": "4095"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 6: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Pemrograman Mikrokontroler Arduino."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-7",
         "no": 7,
         "topik": "Pemrograman Mikrokontroler Arduino",
-        "subtopik": "Subtopik 7",
+        "subtopik": "Pemrograman Mikrokontroler Arduino - Soal 7",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 7 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Jika objek motor servo telah dideklarasikan dengan nama servoLengan, perintah kode program Arduino yang digunakan untuk memutar poros motor servo ke posisi sudut 135 derajat adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 7",
-            "B": "Pilihan jawaban B untuk soal nomor 7 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 7",
-            "D": "Pilihan jawaban D untuk soal nomor 7",
-            "E": "Pilihan jawaban E untuk soal nomor 7"
+            "A": "servoLengan.attach(135);",
+            "B": "servoLengan.write(135);",
+            "C": "analogWrite(servoLengan, 135);",
+            "D": "servoLengan.read(135);",
+            "E": "digitalWrite(servoLengan, 135);"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 7: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Pemrograman Mikrokontroler Arduino."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-8",
         "no": 8,
         "topik": "Pemrograman Mikrokontroler Arduino",
-        "subtopik": "Subtopik 8",
+        "subtopik": "Pemrograman Mikrokontroler Arduino - Soal 8",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 8 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Perintah yang tepat pada bagian void setup() untuk menginisialisasi objek motor servo bernama servoPintu yang dihubungkan pada pin digital 9 Arduino adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 8",
-            "B": "Pilihan jawaban B untuk soal nomor 8 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 8",
-            "D": "Pilihan jawaban D untuk soal nomor 8",
-            "E": "Pilihan jawaban E untuk soal nomor 8"
+            "A": "servoPintu.write(9);",
+            "B": "servoPintu.attach(9);",
+            "C": "pinMode(servoPintu, 9);",
+            "D": "Servo.begin(9);",
+            "E": "servoPintu.connect(9);"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 8: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Pemrograman Mikrokontroler Arduino."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-9",
         "no": 9,
         "topik": "Pemrograman Mikrokontroler Arduino",
-        "subtopik": "Subtopik 9",
+        "subtopik": "Pemrograman Mikrokontroler Arduino - Soal 9",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 9 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Perbedaan utama antara motor servo dan motor DC standar dalam aplikasi kendali berbasis Arduino adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 9",
-            "B": "Pilihan jawaban B untuk soal nomor 9 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 9",
-            "D": "Pilihan jawaban D untuk soal nomor 9",
-            "E": "Pilihan jawaban E untuk soal nomor 9"
+            "A": "motor servo hanya dapat berputar searah jarum jam, sedangkan motor DC dapat berputar dua arah",
+            "B": "motor servo memiliki sistem umpan balik (closed-loop) untuk mengatur dan mengunci sudut posisi secara presisi, sedangkan motor DC berputar kontinu 360° yang diatur kecepatan dan arahnya",
+            "C": "motor servo menggunakan tegangan AC 220V, sedangkan motor DC menggunakan tegangan DC 5V",
+            "D": "motor servo tidak memerlukan sinyal kontrol, sedangkan motor DC memerlukan sinyal PWM",
+            "E": "motor servo berputar lebih dari 10.000 rpm tanpa beban, sedangkan motor DC tidak dapat berputar"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 9: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Pemrograman Mikrokontroler Arduino."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-10",
         "no": 10,
         "topik": "Pemrograman Mikrokontroler Arduino",
-        "subtopik": "Subtopik 10",
+        "subtopik": "Pemrograman Mikrokontroler Arduino - Soal 10",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 10 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Sebelum menggunakan perintah-perintah pengendalian motor servo pada pemrograman Arduino IDE, baris pustaka (library) standar yang wajib disertakan di bagian paling atas kode program adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 10",
-            "B": "Pilihan jawaban B untuk soal nomor 10 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 10",
-            "D": "Pilihan jawaban D untuk soal nomor 10",
-            "E": "Pilihan jawaban E untuk soal nomor 10"
+            "A": "#include <LiquidCrystal.h>",
+            "B": "#include <Servo.h>",
+            "C": "#include <Stepper.h>",
+            "D": "#include <SPI.h>",
+            "E": "#include <Wire.h>"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 10: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Pemrograman Mikrokontroler Arduino."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-11",
         "no": 11,
         "topik": "Pemrograman Mikrokontroler Arduino",
-        "subtopik": "Subtopik 11",
+        "subtopik": "Pemrograman Mikrokontroler Arduino - Soal 11",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 11 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Pada rangkaian pengendali motor DC menggunakan IC driver L293D, fungsi utama pin Enable (EN1 atau EN2) terhadap kerja motor DC adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 11",
-            "B": "Pilihan jawaban B untuk soal nomor 11 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 11",
-            "D": "Pilihan jawaban D untuk soal nomor 11",
-            "E": "Pilihan jawaban E untuk soal nomor 11"
+            "A": "membalik polaritas kutub positif dan negatif baterai",
+            "B": "mengaktifkan atau menonaktifkan kanal driver motor serta mengatur kecepatan putar motor jika diberi sinyal PWM",
+            "C": "mengukur suhu kerja IC L293D saat beban penuh",
+            "D": "menyimpan program cadangan apabila Arduino mengalami reset",
+            "E": "mengubah tegangan DC menjadi tegangan AC tiga fasa"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 11: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Pemrograman Mikrokontroler Arduino."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-12",
         "no": 12,
         "topik": "Pemrograman Mikrokontroler Arduino",
-        "subtopik": "Subtopik 12",
+        "subtopik": "Pemrograman Mikrokontroler Arduino - Soal 12",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 12 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Prinsip perubahan arah putaran motor DC berdasarkan kombinasi sinyal logika pada pin input IN1 dan IN2 driver IC L293D (dengan kondisi pin Enable berlogika HIGH) adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 12",
-            "B": "Pilihan jawaban B untuk soal nomor 12 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 12",
-            "D": "Pilihan jawaban D untuk soal nomor 12",
-            "E": "Pilihan jawaban E untuk soal nomor 12"
+            "A": "motor berputar CW jika IN1 = HIGH dan IN2 = LOW, serta berbalik arah (CCW) jika IN1 = LOW dan IN2 = HIGH",
+            "B": "motor berputar CW jika IN1 = LOW dan IN2 = LOW, serta berbalik arah jika IN1 = HIGH dan IN2 = HIGH",
+            "C": "arah putaran motor hanya ditentukan oleh besar kecilnya tegangan pada pin GND",
+            "D": "motor selalu berputar searah jarum jam tanpa dipengaruhi kondisi logika IN1 dan IN2",
+            "E": "perubahan arah putaran terjadi otomatis setiap 5 detik tanpa sinyal kontrol"
         },
-        "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 12: Kunci jawaban adalah B.",
-        "hints": [],
+        "answer": "A",
+        "explanation": "Kunci jawaban resmi: A.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Pemrograman Mikrokontroler Arduino."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-13",
         "no": 13,
         "topik": "Pemrograman Mikrokontroler Arduino",
-        "subtopik": "Subtopik 13",
+        "subtopik": "Pemrograman Mikrokontroler Arduino - Soal 13",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 13 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Ketika pin Enable aktif (HIGH) pada driver motor tipe H-Bridge (IC L293D), kondisi logika \"both inputs HIGH\" (IN1 = HIGH dan IN2 = HIGH) akan menyebabkan motor DC mengalami ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 13",
-            "B": "Pilihan jawaban B untuk soal nomor 13 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 13",
-            "D": "Pilihan jawaban D untuk soal nomor 13",
-            "E": "Pilihan jawaban E untuk soal nomor 13"
+            "A": "putaran maksimum ke arah kanan secara terus-menerus",
+            "B": "pengereman dinamis (electric brake / stop) karena kedua terminal motor berada pada potensial tegangan yang sama",
+            "C": "kerusakan permanen pada kumparan rotor motor",
+            "D": "putaran bolak-balik secara acak dengan kecepatan tinggi",
+            "E": "penurunan tegangan sumber daya Arduino hingga mati total"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 13: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Pemrograman Mikrokontroler Arduino."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-14",
         "no": 14,
         "topik": "Pemrograman Mikrokontroler Arduino",
-        "subtopik": "Subtopik 14",
+        "subtopik": "Pemrograman Mikrokontroler Arduino - Soal 14",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 14 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Fungsi pin TRIG (Trigger) pada sensor jarak ultrasonik HC-SR04 dalam proses pengukuran jarak adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 14",
-            "B": "Pilihan jawaban B untuk soal nomor 14 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 14",
-            "D": "Pilihan jawaban D untuk soal nomor 14",
-            "E": "Pilihan jawaban E untuk soal nomor 14"
+            "A": "menerima pantulan gelombang ultrasonik dari objek di depannya",
+            "B": "menerima pulsa pemicu (HIGH selama 10 µs) dari mikrokontroler untuk memancarkan gelombang suara ultrasonik",
+            "C": "menyuplai tegangan negatif ke rangkaian sensor",
+            "D": "menampilkan hasil pengukuran jarak langsung ke layar LCD",
+            "E": "mengatur sensitivitas cahaya di sekitar sensor"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 14: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Pemrograman Mikrokontroler Arduino."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-15",
         "no": 15,
         "topik": "Pemrograman Mikrokontroler Arduino",
-        "subtopik": "Subtopik 15",
+        "subtopik": "Pemrograman Mikrokontroler Arduino - Soal 15",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 15 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Sebuah sistem palang pintu otomatis menggunakan sensor HC-SR04 dengan logika program: if (jarak <= 15) { servoPalang.write(90); } else { servoPalang.write(0); } Berdasarkan logika program tersebut, perilaku sistem saat kendaraan mendekat pada jarak 10 cm di depan sensor adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 15",
-            "B": "Pilihan jawaban B untuk soal nomor 15 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 15",
-            "D": "Pilihan jawaban D untuk soal nomor 15",
-            "E": "Pilihan jawaban E untuk soal nomor 15"
+            "A": "palang pintu tetap tertutup pada posisi sudut 0°",
+            "B": "palang pintu terbuka dengan menggerakkan motor servo ke posisi sudut 90°",
+            "C": "sensor HC-SR04 berhenti memancarkan gelombang ultrasonik",
+            "D": "motor servo berputar 360° secara terus-menerus",
+            "E": "palang pintu menutup dan mengunci pada sudut 180°"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 15: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Pemrograman Mikrokontroler Arduino."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-16",
         "no": 16,
         "topik": "Pemrograman Mikrokontroler Arduino",
-        "subtopik": "Subtopik 16",
+        "subtopik": "Pemrograman Mikrokontroler Arduino - Soal 16",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 16 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Fungsi instruksi pulseIn(echoPin, HIGH) pada pemrograman sensor ultrasonik HC-SR04 adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 16",
-            "B": "Pilihan jawaban B untuk soal nomor 16 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 16",
-            "D": "Pilihan jawaban D untuk soal nomor 16",
-            "E": "Pilihan jawaban E untuk soal nomor 16"
+            "A": "mengirimkan pulsa tegangan tinggi ke pin TRIG selama 1 detik",
+            "B": "mengukur lamanya durasi waktu (dalam mikrodetik) pin ECHO berlogika HIGH sejak gelombang dipancarkan hingga pantulannya diterima kembali",
+            "C": "mengonversi satuan sentimeter menjadi meter secara otomatis",
+            "D": "mengaktifkan mode hemat daya pada papan Arduino",
+            "E": "menghapus data jarak sebelumnya dari memori EEPROM"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 16: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Pemrograman Mikrokontroler Arduino."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-17",
         "no": 17,
         "topik": "Pemrograman Mikrokontroler Arduino",
-        "subtopik": "Subtopik 17",
+        "subtopik": "Pemrograman Mikrokontroler Arduino - Soal 17",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 17 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Fungsi utama sensor ultrasonik dalam sistem otomasi industri maupun robotika adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 17",
-            "B": "Pilihan jawaban B untuk soal nomor 17 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 17",
-            "D": "Pilihan jawaban D untuk soal nomor 17",
-            "E": "Pilihan jawaban E untuk soal nomor 17"
+            "A": "mendeteksi perubahan suhu ruangan dalam ruang tertutup",
+            "B": "mengukur jarak atau mendeteksi keberadaan objek tanpa kontak fisik menggunakan pantulan gelombang suara berfrekuensi tinggi",
+            "C": "mengukur besarnya kuat arus listrik yang mengalir pada motor 3 fasa",
+            "D": "mengidentifikasi warna benda yang melintas di atas konveyor",
+            "E": "mengatur tekanan udara pada saluran kompresor pneumatik"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 17: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Pemrograman Mikrokontroler Arduino."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-18",
         "no": 18,
         "topik": "Rangkaian Kendali Elektromekanik & PLC",
-        "subtopik": "Subtopik 18",
+        "subtopik": "Rangkaian Kendali Elektromekanik & PLC - Soal 18",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 18 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Fungsi utama komponen Magnetic Contactor (Kontaktor Magnet) dalam sistem kontrol motor listrik tiga fasa adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 18",
-            "B": "Pilihan jawaban B untuk soal nomor 18 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 18",
-            "D": "Pilihan jawaban D untuk soal nomor 18",
-            "E": "Pilihan jawaban E untuk soal nomor 18"
+            "A": "menurunkan tegangan jaringan 380V menjadi 12V DC",
+            "B": "sebagai sakelar elektromekanik untuk menghubungkan dan memutus arus listrik berdaya besar ke beban secara otomatis dan aman dari jarak jauh",
+            "C": "mengubah frekuensi arus listrik untuk mengatur kecepatan motor induksi",
+            "D": "melindungi instalasi rumah tangga dari sambaran petir",
+            "E": "menyimpan energi listrik cadangan saat sumber PLN padam"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 18: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Rangkaian Kendali Elektromekanik & PLC."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-19",
         "no": 19,
         "topik": "Rangkaian Kendali Elektromekanik & PLC",
-        "subtopik": "Subtopik 19",
+        "subtopik": "Rangkaian Kendali Elektromekanik & PLC - Soal 19",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 19 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Pada rangkaian kendali motor listrik dengan sistem pengunci (self-holding), apabila kontak bantu NO (13–14) pada magnetic contactor mengalami kerusakan (tidak mau terhubung saat koil aktif), dampak yang terjadi pada sistem adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 19",
-            "B": "Pilihan jawaban B untuk soal nomor 19 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 19",
-            "D": "Pilihan jawaban D untuk soal nomor 19",
-            "E": "Pilihan jawaban E untuk soal nomor 19"
+            "A": "motor listrik tetap berputar terus meskipun tombol STOP ditekan",
+            "B": "motor hanya berputar selama tombol START ditekan dan langsung mati seketika saat tombol START dilepas",
+            "C": "terjadi hubung singkat langsung antara fasa R dan fasa S",
+            "D": "koil kontaktor terbakar akibat kelebihan tegangan",
+            "E": "lampu indikator gangguan (trip) menyala terus-menerus"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 19: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Rangkaian Kendali Elektromekanik & PLC."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-20",
         "no": 20,
         "topik": "Rangkaian Kendali Elektromekanik & PLC",
-        "subtopik": "Subtopik 20",
+        "subtopik": "Rangkaian Kendali Elektromekanik & PLC - Soal 20",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 20 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Pada diagram rangkaian daya sistem kendali motor listrik tiga fasa, kontak utama pada magnetic contactor diidentifikasi melalui simbol tiga buah sakelar terbuka yang bergerak serentak dengan penomoran terminal standar yaitu ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 20",
-            "B": "Pilihan jawaban B untuk soal nomor 20 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 20",
-            "D": "Pilihan jawaban D untuk soal nomor 20",
-            "E": "Pilihan jawaban E untuk soal nomor 20"
+            "A": "13–14, 23–24, dan 33–34",
+            "B": "1–2, 3–4, dan 5–6 (atau L1–T1, L2–T2, L3–T3)",
+            "C": "21–22, 31–32, dan 41–42",
+            "D": "A1–A2 dan 95–96",
+            "E": "U2–V2 dan W1–W2"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 20: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Rangkaian Kendali Elektromekanik & PLC."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-21",
         "no": 21,
         "topik": "Rangkaian Kendali Elektromekanik & PLC",
-        "subtopik": "Subtopik 21",
+        "subtopik": "Rangkaian Kendali Elektromekanik & PLC - Soal 21",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 21 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Saat sebuah sistem otomasi berbasis PLC sedang beroperasi, indikator LED SF / ERROR pada unit CPU PLC tiba-tiba menyala merah dan seluruh aktuator output berhenti merespons meskipun LED indikator input menyala saat sensor aktif. Analisis penyebab paling tepat dari kondisi system failure tersebut adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 21",
-            "B": "Pilihan jawaban B untuk soal nomor 21 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 21",
-            "D": "Pilihan jawaban D untuk soal nomor 21",
-            "E": "Pilihan jawaban E untuk soal nomor 21"
+            "A": "lampu indikator input PLC mengalami putus filamen",
+            "B": "terjadi kesalahan eksekusi program internal (watchdog/runtime error) atau gangguan perangkat keras modul I/O yang menghentikan siklus pemindaian (scan cycle) output CPU",
+            "C": "tombol START pada panel operator ditekan terlalu lama",
+            "D": "kabel komunikasi komputer tidak terpasang saat PLC dijalankan",
+            "E": "tegangan baterai cadangan jam internal PLC dalam kondisi penuh"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 21: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Rangkaian Kendali Elektromekanik & PLC."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-22",
         "no": 22,
         "topik": "Rangkaian Kendali Elektromekanik & PLC",
-        "subtopik": "Subtopik 22",
+        "subtopik": "Rangkaian Kendali Elektromekanik & PLC - Soal 22",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 22 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Pada kotak terminal motor induksi tiga fasa terdapat enam buah baut terminal bertanda U1, V1, W1 di baris bawah dan W2, U2, V2 di baris atas. Konfigurasi pengkabelan yang tepat untuk membentuk hubungan bintang (star connection) adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 22",
-            "B": "Pilihan jawaban B untuk soal nomor 22 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 22",
-            "D": "Pilihan jawaban D untuk soal nomor 22",
-            "E": "Pilihan jawaban E untuk soal nomor 22"
+            "A": "menghubungkan vertikal U1–W2, V1–U2, dan W1–V2 dengan pelat penghubung",
+            "B": "menghubungkan singkat (jumper) terminal W2 – U2 – V2 menjadi satu titik netral, dan menghubungkan sumber tegangan 3 fasa (R, S, T) ke terminal U1, V1, W1",
+            "C": "menghubungkan fasa R ke U1 dan U2 secara bersamaan",
+            "D": "membiarkan terminal U2, V2, W2 terbuka tanpa terhubung ke apa pun",
+            "E": "menghubungkan seluruh terminal U1, V1, W1, U2, V2, W2 menjadi satu titik"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 22: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Rangkaian Kendali Elektromekanik & PLC."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-23",
         "no": 23,
         "topik": "Rangkaian Kendali Elektromekanik & PLC",
-        "subtopik": "Subtopik 23",
+        "subtopik": "Rangkaian Kendali Elektromekanik & PLC - Soal 23",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 23 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Dalam diagram rangkaian kendali motor listrik, komponen pengendali yang bekerja secara otomatis memutus rangkaian kontrol apabila terjadi arus beban lebih (overload) pada motor dengan kontak bantu bernomor standar 95–96 (NC) dan 97–98 (NO) adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 23",
-            "B": "Pilihan jawaban B untuk soal nomor 23 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 23",
-            "D": "Pilihan jawaban D untuk soal nomor 23",
-            "E": "Pilihan jawaban E untuk soal nomor 23"
+            "A": "Miniature Circuit Breaker (MCB)",
+            "B": "Thermal Overload Relay (TOR)",
+            "C": "Push Button Emergency Stop",
+            "D": "Pilot Lamp Indikator",
+            "E": "Selector Switch Manual-Auto"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 23: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Rangkaian Kendali Elektromekanik & PLC."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-24",
         "no": 24,
         "topik": "Rangkaian Kendali Elektromekanik & PLC",
-        "subtopik": "Subtopik 24",
+        "subtopik": "Rangkaian Kendali Elektromekanik & PLC - Soal 24",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 24 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Fungsi terminal A1 dan A2 pada badan komponen Magnetic Contactor adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 24",
-            "B": "Pilihan jawaban B untuk soal nomor 24 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 24",
-            "D": "Pilihan jawaban D untuk soal nomor 24",
-            "E": "Pilihan jawaban E untuk soal nomor 24"
+            "A": "saluran masuk dan keluar arus utama 3 fasa menuju motor listrik",
+            "B": "terminal sumber tegangan rangkaian kendali untuk mengaktifkan kumparan elektromagnetik (coil) kontaktor",
+            "C": "kontak bantu pengunci rangkaian lampu indikator",
+            "D": "terminal pembumian (grounding) bodi kontaktor",
+            "E": "titik pengujian tahanan isolasi kumparan motor"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 24: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Rangkaian Kendali Elektromekanik & PLC."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-25",
         "no": 25,
         "topik": "Rangkaian Kendali Elektromekanik & PLC",
-        "subtopik": "Subtopik 25",
+        "subtopik": "Rangkaian Kendali Elektromekanik & PLC - Soal 25",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 25 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Prinsip kerja rangkaian pengendali bergantian (interlock) pada sistem kendali motor listrik putar kanan-kiri (Forward–Reverse) menggunakan dua kontaktor (K1 dan K2) agar tidak dapat bekerja secara bersamaan adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 25",
-            "B": "Pilihan jawaban B untuk soal nomor 25 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 25",
-            "D": "Pilihan jawaban D untuk soal nomor 25",
-            "E": "Pilihan jawaban E untuk soal nomor 25"
+            "A": "memasang kontak bantu NO milik K1 secara paralel dengan koil K2",
+            "B": "memasang kontak bantu NC milik K1 secara seri sebelum koil K2, dan kontak bantu NC milik K2 secara seri sebelum koil K1",
+            "C": "menghubungkan terminal A1 K1 langsung dengan terminal A1 K2",
+            "D": "menggunakan satu tombol START untuk mengaktifkan K1 dan K2 serentak",
+            "E": "menghubungkan kedua kontaktor ke sumber tegangan yang berbeda fasa"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 25: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Rangkaian Kendali Elektromekanik & PLC."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-26",
         "no": 26,
         "topik": "Rangkaian Kendali Elektromekanik & PLC",
-        "subtopik": "Subtopik 26",
+        "subtopik": "Rangkaian Kendali Elektromekanik & PLC - Soal 26",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 26 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Cara pemasangan kontak bantu NO (13–14) pada rangkaian pengendali elektromagnetik agar magnetic contactor dapat melakukan fungsi pengunci (self-holding) dengan benar adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 26",
-            "B": "Pilihan jawaban B untuk soal nomor 26 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 26",
-            "D": "Pilihan jawaban D untuk soal nomor 26",
-            "E": "Pilihan jawaban E untuk soal nomor 26"
+            "A": "dipasang secara seri dengan tombol tekan STOP (NC)",
+            "B": "dipasang secara paralel dengan tombol tekan START (NO)",
+            "C": "dipasang secara seri dengan lampu indikator gangguan",
+            "D": "dipasang secara paralel dengan kumparan koil A1–A2",
+            "E": "dipasang langsung pada salah satu fasa rangkaian daya utama"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 26: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Rangkaian Kendali Elektromekanik & PLC."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-27",
         "no": 27,
         "topik": "Rangkaian Kendali Elektromekanik & PLC",
-        "subtopik": "Subtopik 27",
+        "subtopik": "Rangkaian Kendali Elektromekanik & PLC - Soal 27",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 27 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Perhatikan urutan komponen pada satu jalur rangkaian kendali motor Direct On-Line (DOL) berikut: Sumber Fasa → MCB 1 Fasa → Kontak NC TOR (95–96) → Tombol NC (Stop) → [Tombol NO (Start) // Kontak NO K1 (13–14)] → Koil Kontaktor (A1–A2) → Netral. Berdasarkan susunan rangkaian tersebut, jumlah minimal komponen utama yang dibutuhkan pada panel kendali (di luar kabel dan terminal) adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 27",
-            "B": "Pilihan jawaban B untuk soal nomor 27 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 27",
-            "D": "Pilihan jawaban D untuk soal nomor 27",
-            "E": "Pilihan jawaban E untuk soal nomor 27"
+            "A": "2 komponen (MCB dan Kontaktor)",
+            "B": "4 komponen (MCB 1 Fasa, Thermal Overload Relay, 2 buah Push Button, dan Magnetic Contactor)",
+            "C": "6 komponen (2 Kontaktor, 2 TOR, dan 2 Timer)",
+            "D": "3 komponen (MCB 3 Fasa, Transformator, dan Sakelar Tukar)",
+            "E": "5 komponen (3 Kontaktor, 1 PLC, dan 1 Inverter VSD)"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 27: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Rangkaian Kendali Elektromekanik & PLC."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-28",
         "no": 28,
         "topik": "Sistem Pneumatik Industri",
-        "subtopik": "Subtopik 28",
+        "subtopik": "Sistem Pneumatik Industri - Soal 28",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 28 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Komponen utama dalam sistem pneumatik yang berfungsi mengubah energi fluida udara bertekanan menjadi energi mekanik berupa gerakan lurus bolak-balik (linier) adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 28",
-            "B": "Pilihan jawaban B untuk soal nomor 28 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 28",
-            "D": "Pilihan jawaban D untuk soal nomor 28",
-            "E": "Pilihan jawaban E untuk soal nomor 28"
+            "A": "Kompresor udara (Air Compressor)",
+            "B": "Silinder pneumatik (Pneumatic Cylinder / Linear Actuator)",
+            "C": "Air Filter dan Regulator",
+            "D": "Silencer (peredam suara buang)",
+            "E": "Manometer (pengukur tekanan)"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 28: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Sistem Pneumatik Industri."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-29",
         "no": 29,
         "topik": "Sistem Pneumatik Industri",
-        "subtopik": "Subtopik 29",
+        "subtopik": "Sistem Pneumatik Industri - Soal 29",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 29 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Pada sebuah rangkaian kontrol pneumatik menggunakan katup logika Two-Pressure Valve (Katup AND) dengan dua saluran masukan X dan Y serta satu saluran keluaran A, analisis hubungan antara masukan dan keluaran (output) pneumatik yang tepat adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 29",
-            "B": "Pilihan jawaban B untuk soal nomor 29 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 29",
-            "D": "Pilihan jawaban D untuk soal nomor 29",
-            "E": "Pilihan jawaban E untuk soal nomor 29"
+            "A": "udara keluaran A akan mengalir apabila salah satu masukan X atau Y diberi tekanan udara",
+            "B": "udara keluaran A hanya akan mengalir apabila kedua masukan X dan Y mendapat tekanan udara secara bersamaan",
+            "C": "udara keluaran A selalu mengalir meskipun kedua masukan X dan Y tidak bertekanan",
+            "D": "udara keluaran A terputus apabila kedua masukan X dan Y ditekan serentak",
+            "E": "tekanan udara pada keluaran A menjadi dua kali lipat lebih besar dari kompresor"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 29: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Sistem Pneumatik Industri."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-30",
         "no": 30,
         "topik": "Sistem Pneumatik Industri",
-        "subtopik": "Subtopik 30",
+        "subtopik": "Sistem Pneumatik Industri - Soal 30",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 30 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Apabila sebuah silinder kerja tunggal (Single Acting Cylinder) perlu dikendalikan dari dua lokasi tombol tekan yang berbeda (ditekan dari tombol A atau tombol B silinder dapat maju), jenis katup logika penghubung yang harus dipasang sebelum silinder adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 30",
-            "B": "Pilihan jawaban B untuk soal nomor 30 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 30",
-            "D": "Pilihan jawaban D untuk soal nomor 30",
-            "E": "Pilihan jawaban E untuk soal nomor 30"
+            "A": "Two-Pressure Valve (Katup logika AND)",
+            "B": "Shuttle Valve (Katup logika OR)",
+            "C": "Quick Exhaust Valve (Katup buang cepat)",
+            "D": "Time Delay Valve (Katup tunda waktu)",
+            "E": "Pressure Relief Valve (Katup pembatas tekanan)"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 30: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Sistem Pneumatik Industri."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-31",
         "no": 31,
         "topik": "Sistem Pneumatik Industri",
-        "subtopik": "Subtopik 31",
+        "subtopik": "Sistem Pneumatik Industri - Soal 31",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 31 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Fungsi utama rangkaian Air Service Unit (FRL: Filter, Regulator, Lubricator) yang dipasang pada saluran masuk sistem pneumatik adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 31",
-            "B": "Pilihan jawaban B untuk soal nomor 31 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 31",
-            "D": "Pilihan jawaban D untuk soal nomor 31",
-            "E": "Pilihan jawaban E untuk soal nomor 31"
+            "A": "menaikkan tekanan udara dari 1 bar menjadi 100 bar",
+            "B": "menyaring kotoran/uap air, mengatur kestabilan tekanan kerja, dan memberikan pelumasan kabut oli pada udara bertekanan",
+            "C": "mengubah sinyal listrik PLC menjadi tekanan udara",
+            "D": "mendinginkan suhu udara luar sebelum masuk ke tangki kompresor",
+            "E": "membuang seluruh udara bertekanan kembali ke atmosfer"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 31: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Sistem Pneumatik Industri."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-32",
         "no": 32,
         "topik": "Sistem Pneumatik Industri",
-        "subtopik": "Subtopik 32",
+        "subtopik": "Sistem Pneumatik Industri - Soal 32",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 32 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Fungsi katup kontrol arah (Directional Control Valve) tipe 3/2 dalam sistem pneumatik dasar adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 32",
-            "B": "Pilihan jawaban B untuk soal nomor 32 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 32",
-            "D": "Pilihan jawaban D untuk soal nomor 32",
-            "E": "Pilihan jawaban E untuk soal nomor 32"
+            "A": "mengendalikan arah gerak maju dan mundur silinder kerja ganda secara langsung",
+            "B": "mengendalikan silinder kerja tunggal (Single Acting Cylinder) atau berfungsi sebagai katup pemberi sinyal (pilot signal)",
+            "C": "mengatur kecepatan aliran udara buang pada kedua sisi silinder",
+            "D": "menahan tekanan udara agar tidak kembali ke tangki kompresor",
+            "E": "mengukur besarnya debit udara yang mengalir per menit"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 32: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Sistem Pneumatik Industri."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-33",
         "no": 33,
         "topik": "Sistem Pneumatik Industri",
-        "subtopik": "Subtopik 33",
+        "subtopik": "Sistem Pneumatik Industri - Soal 33",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 33 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Untuk mengendalikan gerakan maju (extend) dan gerakan mundur (retract) pada sebuah Silinder Kerja Ganda (Double Acting Cylinder) secara langsung, katup kontrol arah yang paling tepat digunakan adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 33",
-            "B": "Pilihan jawaban B untuk soal nomor 33 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 33",
-            "D": "Pilihan jawaban D untuk soal nomor 33",
-            "E": "Pilihan jawaban E untuk soal nomor 33"
+            "A": "Katup 2/2 Normally Closed",
+            "B": "Katup 5/2 (atau 4/2) penggerak ganda/tunggal",
+            "C": "Katup 3/2 pengembali pegas",
+            "D": "Katup satu arah (Non-Return Valve)",
+            "E": "Katup pembatas tekanan (Sequence Valve)"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 33: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Sistem Pneumatik Industri."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-34",
         "no": 34,
         "topik": "Sistem Pneumatik Industri",
-        "subtopik": "Subtopik 34",
+        "subtopik": "Sistem Pneumatik Industri - Soal 34",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 34 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Fungsi pemasangan katup One-Way Flow Control Valve (Throttle Valve) pada saluran udara menuju silinder pneumatik adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 34",
-            "B": "Pilihan jawaban B untuk soal nomor 34 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 34",
-            "D": "Pilihan jawaban D untuk soal nomor 34",
-            "E": "Pilihan jawaban E untuk soal nomor 34"
+            "A": "menghentikan gerakan piston secara mendadak di tengah langkah",
+            "B": "mengatur kecepatan gerakan maju atau mundur batang piston silinder dengan menyempitkan laju aliran udara pada satu arah",
+            "C": "meningkatkan gaya dorong maksimum piston silinder",
+            "D": "mengubah gerak lurus silinder menjadi gerak putar",
+            "E": "menghilangkan suara bising dari lubang pembuangan katup"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 34: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Sistem Pneumatik Industri."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-35",
         "no": 35,
         "topik": "Sistem Pneumatik Industri",
-        "subtopik": "Subtopik 35",
+        "subtopik": "Sistem Pneumatik Industri - Soal 35",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 35 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Dalam perancangan sistem otomasi pemindahan benda kerja, seorang teknisi memasang komponen Quick Exhaust Valve (Katup Buang Cepat) tepat pada saluran keluaran silinder pneumatik. Analisis tujuan fungsional pemasangan katup tersebut adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 35",
-            "B": "Pilihan jawaban B untuk soal nomor 35 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 35",
-            "D": "Pilihan jawaban D untuk soal nomor 35",
-            "E": "Pilihan jawaban E untuk soal nomor 35"
+            "A": "memperlambat gerakan maju piston agar tidak membentur benda kerja",
+            "B": "mempercepat kecepatan gerakan kembali (retract) batang piston dengan membuang udara sisa langsung ke atmosfer tanpa melewati katup utama",
+            "C": "mencegah udara bertekanan masuk ke dalam ruang silinder",
+            "D": "menunda gerakan silinder selama 10 detik setelah tombol ditekan",
+            "E": "mendeteksi posisi akhir batang piston saat mencapai langkah maksimum"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 35: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Sistem Pneumatik Industri."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-36",
         "no": 36,
         "topik": "Sistem Pneumatik Industri",
-        "subtopik": "Subtopik 36",
+        "subtopik": "Sistem Pneumatik Industri - Soal 36",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 36 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Pada mesin pengepres (stamping) pneumatik yang mengutamakan keselamatan kerja operator, digunakan dua buah katup tombol tekan 3/2 yang dihubungkan ke sebuah Two-Pressure Valve. Analisis fungsi keselamatan dari konfigurasi rangkaian ini adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 36",
-            "B": "Pilihan jawaban B untuk soal nomor 36 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 36",
-            "D": "Pilihan jawaban D untuk soal nomor 36",
-            "E": "Pilihan jawaban E untuk soal nomor 36"
+            "A": "mesin dapat dioperasikan cukup dengan menekan salah satu tombol menggunakan satu tangan",
+            "B": "memaksa operator menggunakan kedua tangannya secara bersamaan untuk menekan kedua tombol sehingga tangan terhindar dari area kerja silinder pengepres",
+            "C": "silinder pengepres akan bergerak turun secara otomatis setiap 5 detik tanpa ditekan",
+            "D": "tekanan udara otomatis terputus apabila kedua tombol ditekan bersamaan",
+            "E": "operator dapat mengunci tombol tekan agar mesin bekerja terus-menerus"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 36: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Sistem Pneumatik Industri."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-37",
         "no": 37,
         "topik": "Sistem Pneumatik Industri",
-        "subtopik": "Subtopik 37",
+        "subtopik": "Sistem Pneumatik Industri - Soal 37",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 37 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Sebuah rangkaian sekuensial pneumatik dirancang untuk bekerja otomatis berulang dengan siklus A+ B+ A- B- menggunakan Roller Limit Switch (a0, a1, b0, b1). Jika setelah silinder A bergerak maju penuh (A+) ternyata silinder B tidak mau bergerak maju (B+), analisis komponen yang paling mungkin mengalami gangguan atau pergeseran posisi adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 37",
-            "B": "Pilihan jawaban B untuk soal nomor 37 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 37",
-            "D": "Pilihan jawaban D untuk soal nomor 37",
-            "E": "Pilihan jawaban E untuk soal nomor 37"
+            "A": "Roller limit switch a0 (sensor posisi awal silinder A)",
+            "B": "Roller limit switch a1 (sensor posisi akhir langkah maju silinder A)",
+            "C": "Roller limit switch b1 (sensor posisi akhir langkah maju silinder B)",
+            "D": "Katup pembuangan utama pada kompresor",
+            "E": "Pelumas oli pada tabung lubricator"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 37: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Sistem Pneumatik Industri."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-38",
         "no": 38,
         "topik": "Sistem Pneumatik Industri",
-        "subtopik": "Subtopik 38",
+        "subtopik": "Sistem Pneumatik Industri - Soal 38",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 38 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Dalam rangkaian kendali Elektropneumatik, komponen yang berfungsi sebagai penghubung antara sinyal elektrik (dari tombol, relai, atau output PLC 24 VDC) dengan sistem pneumatik untuk menggeser posisi katup kontrol arah adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 38",
-            "B": "Pilihan jawaban B untuk soal nomor 38 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 38",
-            "D": "Pilihan jawaban D untuk soal nomor 38",
-            "E": "Pilihan jawaban E untuk soal nomor 38"
+            "A": "Roller lever valve mekanik",
+            "B": "Kumparan solenoid pada Solenoid Valve",
+            "C": "Air reservoir (tangki udara)",
+            "D": "Manometer tekanan diferensial",
+            "E": "Silinder kerja tunggal pegas"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 38: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Sistem Pneumatik Industri."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-39",
         "no": 39,
         "topik": "Sistem Pneumatik Industri",
-        "subtopik": "Subtopik 39",
+        "subtopik": "Sistem Pneumatik Industri - Soal 39",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 39 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Fungsi komponen Time Delay Valve (Katup Tunda Waktu) pada rangkaian kontrol pneumatik murni adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 39",
-            "B": "Pilihan jawaban B untuk soal nomor 39 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 39",
-            "D": "Pilihan jawaban D untuk soal nomor 39",
-            "E": "Pilihan jawaban E untuk soal nomor 39"
+            "A": "mempercepat aliran udara menuju aktuator tanpa hambatan",
+            "B": "menunda penerusan sinyal tekanan udara menuju katup kontrol utama selama selang waktu tertentu yang dapat diatur",
+            "C": "membuang kandungan air yang terjebak di dalam pipa pneumatik",
+            "D": "menghentikan suplai udara apabila tekanan melebihi batas maksimal",
+            "E": "mengubah aliran udara kontinu menjadi pulsa getaran cepat"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 39: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Sistem Pneumatik Industri."
+        ],
         "keyTerms": []
     },
     {
         "id": "toi-40",
         "no": 40,
         "topik": "Sistem Pneumatik Industri",
-        "subtopik": "Subtopik 40",
+        "subtopik": "Sistem Pneumatik Industri - Soal 40",
         "level": "Pilihan Ganda",
-        "question": "Pertanyaan latihan nomor 40 untuk mata pelajaran MKK Teknik Otomasi Industri Kelas XI.",
+        "question": "Pada simbol standar katup pneumatik sesuai standar ISO 1219, penomoran lubang saluran kerja utama (ports) yang benar adalah ....",
         "options": {
-            "A": "Pilihan jawaban A untuk soal nomor 40",
-            "B": "Pilihan jawaban B untuk soal nomor 40 (Kunci Utama)",
-            "C": "Pilihan jawaban C untuk soal nomor 40",
-            "D": "Pilihan jawaban D untuk soal nomor 40",
-            "E": "Pilihan jawaban E untuk soal nomor 40"
+            "A": "Angka 1 untuk saluran pembuangan (exhaust), dan angka 3 untuk suplai tekanan",
+            "B": "Angka 1 (P) untuk saluran suplai udara bertekanan, angka 2 (B) dan 4 (A) untuk saluran keluaran ke aktuator, serta angka 3 (S) dan 5 (R) untuk saluran pembuangan (exhaust)",
+            "C": "Angka 12 dan 14 untuk saluran suplai utama dari kompresor",
+            "D": "Angka 95 dan 96 untuk saluran masuk udara menuju silinder",
+            "E": "Angka A1 dan A2 untuk lubang pembuangan udara ke atmosfer"
         },
         "answer": "B",
-        "explanation": "Pembahasan resmi soal nomor 40: Kunci jawaban adalah B.",
-        "hints": [],
+        "explanation": "Kunci jawaban resmi: B.",
+        "hints": [
+            "Perhatikan prinsip dasar materi Sistem Pneumatik Industri."
+        ],
         "keyTerms": []
     }
 ],
-
   "matematika": [
     {
       "id": "matematika-1",
